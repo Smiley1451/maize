@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import APP_NAME, APP_VERSION, API_PREFIX, API_KEY, CORS_ORIGINS, MAX_BATCH_ROWS, PROJECT_ROOT
 from app.core.logging_setup import logger
-from app.api import routes_health, routes_models, routes_predict, routes_data, routes_analytics, routes_info, routes_project
+from app.api import routes_health, routes_models, routes_predict, routes_data, routes_analytics, routes_info, routes_project, routes_chat
 
 
 @asynccontextmanager
@@ -48,6 +48,7 @@ app.include_router(routes_predict.router, prefix=API_PREFIX)
 app.include_router(routes_data.router, prefix=API_PREFIX)
 app.include_router(routes_analytics.router, prefix=API_PREFIX)
 app.include_router(routes_project.router, prefix=API_PREFIX)
+app.include_router(routes_chat.router, prefix=API_PREFIX)
 
 
 @app.middleware("http")

@@ -3,7 +3,7 @@ param(
     [ValidateSet('menu','start','start-bg','test','smoke','verify','install','status','openapi','docs')]
     [string]$Action = 'menu',
     [string]$ApiHost = '127.0.0.1',
-    [int]$Port = 8000
+    [int]$Port = 9095
 )
 $ErrorActionPreference = 'Stop'
 $Base = Split-Path -Parent $MyInvocation.MyCommand.Path

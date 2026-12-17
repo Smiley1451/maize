@@ -1,0 +1,605 @@
+\documentclass[12pt,a4paper]{report}
+
+% ============================================================================
+% PACKAGES
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx} % Times New Roman style font standard for academic reports
+\usepackage[top=1in, bottom=1in, left=1.25in, right=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black,
+    plainpages=false,
+    pdftitle={Summer Internship Report - Maize AI/ML Digitalization Project},
+    pdfauthor={Anand Junjharawad, Shrikant}
+}
+
+\setlength{\headheight}{15pt}
+
+% Line spacing 1.5 as per standard VTU/RVCE format
+\onehalfspacing
+
+% Chapter formatting
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\centering}
+  {\chaptertitlename\ \thechapter}{14pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{25pt}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
+
+% Header and Footer setup for main matter
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform}}
+\fancyhead[R]{\small\textit{Dept. of CSE, RVCE}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Plain style for chapter first pages
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+}
+
+\begin{document}
+
+% ============================================================================
+% COVER PAGE (Matches Format for Internship report.docx)
+% ============================================================================
+\begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+    
+    % Top RVCE Banner
+    \includegraphics[width=0.95\textwidth]{images/image1.png}\par
+    \vspace{0.8cm}
+    
+    {\large\bfseries Summer Internship Report\par}
+    {\large\bfseries on\par}
+    \vspace{0.3cm}
+    {\Large\bfseries ``MAIZE AI/ML DIGITALIZATION AND PREDICTIVE BREEDING INTELLIGENCE PLATFORM''\par}
+    \vspace{0.3cm}
+    {\large\bfseries CS376SI\par}
+    \vspace{0.6cm}
+    
+    {\large\bfseries Submitted by\par}
+    \vspace{0.3cm}
+    \begin{tabular}{ll}
+        \textbf{Anand Junjharawad} & \textbf{USN: 1RV23CS033} \\
+        \textbf{Shrikant} & \textbf{USN: 1RV23CS233} \\
+    \end{tabular}\par
+    \vspace{0.8cm}
+    
+    {\large Submitted in\par}
+    {\large partial fulfillment for the award of degree\par}
+    {\large of\par}
+    \vspace{0.2cm}
+    {\Large\bfseries BACHELOR OF ENGINEERING\par}
+    {\large in\par}
+    {\large\bfseries Computer Science and Engineering\par}
+    \vspace{0.8cm}
+    
+    {\large\bfseries DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING\par}
+    \vspace{0.8cm}
+    {\Large\bfseries 2026--27\par}
+    
+    \vfill
+    % Bottom RSST Banner
+    \includegraphics[width=\textwidth]{images/image2.png}\par
+\end{titlepage}
+
+% ============================================================================
+% RVCE CERTIFICATE PAGE (Matches Format for Internship report.docx)
+% ============================================================================
+\newpage
+\thispagestyle{empty}
+\begin{center}
+    {\Large\bfseries RV COLLEGE OF ENGINEERING\textsuperscript{\textregistered}}\par
+    {\small\bfseries (Autonomous Institution Affiliated to Visvesvaraya Technological University, Belagavi)}\par
+    \vspace{0.15cm}
+    {\large\bfseries Department of COMPUTER SCIENCE AND ENGINEERING}\par
+    {\small\bfseries Bengaluru -- 560059}\par
+    \vspace{0.3cm}
+    \includegraphics[width=2.6cm]{images/image3.png}\par
+    \vspace{0.3cm}
+    {\Large\bfseries \underline{CERTIFICATE}}\par
+\end{center}
+
+\vspace{0.3cm}
+\noindent
+Certified that the Internship work titled \textbf{``Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform''} carried out by \textbf{Anand Junjharawad (USN: 1RV23CS033)} and \textbf{Shrikant (USN: 1RV23CS233)}, bonafide students, submitted in partial fulfilment for the award of Bachelor of Engineering in Computer Science and Engineering of RV College of Engineering\textsuperscript{\textregistered}, Bengaluru, affiliated to Visvesvaraya Technological University, Belagavi, during the year 2026--27. It is certified that all corrections/suggestions indicated for internal assessment have been incorporated in the report deposited in the departmental library. The Internship report has been approved as it satisfies the academic requirement in respect of internship work prescribed for the said degree.
+
+\vspace{0.8cm}
+\noindent\textbf{Evaluation Committee Member/s}\\
+{\footnotesize (Name, Signature)}\\[0.4cm]
+1. \rule{7cm}{0.4pt}\\[0.5cm]
+2. \rule{7cm}{0.4pt}
+
+\vspace{1.0cm}
+\begin{center}
+\begin{tabular}{p{6.5cm} p{6.5cm}}
+    \centering\textbf{Head of Department} & \centering\textbf{Dean CSE Cluster} \tabularnewline
+    \centering Professor and Head & \centering Department of CSE \tabularnewline
+    \centering \textbf{Department of CSE} & \centering RV College of Engineering \tabularnewline
+    \centering RV College of Engineering & \tabularnewline
+\end{tabular}
+\end{center}
+
+\vspace{1.0cm}
+\noindent
+\begin{tabular}{p{7.5cm} p{5.5cm}}
+    \textbf{Name of the External Examiners} & \textbf{Signature with Date} \\[0.5cm]
+    1. \rule{6cm}{0.4pt} & \rule{4.5cm}{0.4pt} \\[0.6cm]
+    2. \rule{6cm}{0.4pt} & \rule{4.5cm}{0.4pt} \\
+\end{tabular}
+
+% ============================================================================
+% FRONT MATTER (Roman Numerals)
+% ============================================================================
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+% --- (i) Certificate from Industry/Organization ---
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Certificate from Industry/Organization}
+\begin{center}
+    {\Large\bfseries CERTIFICATE FROM INDUSTRY / ORGANIZATION}
+\end{center}
+\vspace{0.3cm}
+\noindent
+The official internship completion certificates issued by the \textbf{BOSTON-RVCE Centre of Excellence in AI Research and Business Solutions}, RV College of Engineering, Bengaluru (12 weeks, 20th August to 21st November, 2026) for \textbf{Anand Junjharawad (1RV23CS033)} and \textbf{Shrikant (1RV23CS233)} are attached on the following pages.
+
+\includepdf[pages=1,pagecommand={\thispagestyle{plain}}]{certificates/anand_certificate.pdf}
+\includepdf[pages=1,pagecommand={\thispagestyle{plain}}]{certificates/shrikant_certificate.pdf}
+
+% --- (ii) Acknowledgement ---
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Acknowledgement}
+\begin{center}
+    {\Large\bfseries ACKNOWLEDGEMENT}
+\end{center}
+\vspace{0.5cm}
+
+We take this opportunity to express our sincere gratitude to all those who guided, supported, and encouraged us throughout the successful completion of our 12-week Summer Internship at the \textbf{BOSTON-RVCE Centre of Excellence in AI Research and Business Solutions}, RV College of Engineering, Bengaluru.
+
+First and foremost, we are deeply grateful to \textbf{Dr. K. N. Subramanya}, Principal, RV College of Engineering, for providing world-class research infrastructure and fostering an ecosystem of innovation and industry collaboration on campus.
+
+We express our heartfelt thanks to the \textbf{Head of the Department of Computer Science and Engineering} and the \textbf{Dean, CSE Cluster}, RV College of Engineering, for their continuous encouragement, academic support, and for facilitating this internship opportunity.
+
+We extend our sincere gratitude to \textbf{Dr. Somesh Nandi}, Internship Co-ordinator, and \textbf{Dr. Deepamala N}, Program Co-ordinator (CS-AIML), for their invaluable guidance, periodic reviews, and constructive feedback throughout the internship period from 20th August to 21st November, 2026.
+
+We are also thankful to the mentors, researchers, and technical staff at the \textbf{BOSTON-RVCE Centre of Excellence in AI Research and Business Solutions} for providing domain insights, computational resources, and real-world agricultural research datasets that enabled us to build an end-to-end, leakage-safe Maize AI/ML Digitalization Platform.
+
+Finally, we thank our parents, faculty members, and peers in the Department of Computer Science and Engineering for their unwavering moral support and motivation.
+
+\vspace{1.5cm}
+\noindent
+\begin{flushright}
+\begin{tabular}{ll}
+    \textbf{Anand Junjharawad} & \textbf{1RV23CS033} \\
+    \textbf{Shrikant} & \textbf{1RV23CS233} \\
+\end{tabular}
+\end{flushright}
+
+% --- (iii) Executive Summary ---
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Executive Summary}
+\begin{center}
+    {\Large\bfseries EXECUTIVE SUMMARY}
+\end{center}
+\vspace{0.5cm}
+
+Agricultural research institutions generate vast volumes of field-trial observations, pathology ratings, and annual crop reports stored in unstructured PDF documents. Extracting actionable breeding intelligence from these records requires rigorous digitization, unit harmonization, and leakage-safe machine learning pipelines. During our twelve-week internship (20th August to 21st November, 2026) at the \textbf{BOSTON-RVCE Centre of Excellence in AI Research and Business Solutions}, we designed and implemented the \textbf{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform}.
+
+The project encompasses an end-to-end 21-phase software and machine learning architecture:
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Digitization, Validation, and Normalization (Phases 00--06, 10--11):} Automated extraction and schema standardization of four primary maize research documents covering Rabi Grain Yield, Turcicum Leaf Blight (TLB), Sorghum Downy Mildew (SDM), and Annual Report records. A critical data-readiness audit uncovered and resolved mixed yield units (\texttt{t/ha} vs.\ \texttt{kg/ha}) and excluded statistical summary rows prior to modeling.
+    \item \textbf{Leakage-Safe Supervised Modeling and Tuning (Phases 07--08, 12--14):} Thirty-one baseline models across seven algorithm families (DummyMean, Ridge, Logistic Regression, SVM, Random Forest, Extra Trees, Gradient Boosting, HistGradientBoosting, and XGBoost) were benchmarked using strict \textbf{GroupKFold by normalized genotype identity} and \textbf{Leave-One-Experiment-Out (LOEO)} validation. Biological interaction features—Anthesis-Silking Interval (ASI), Ear Placement Ratio, and Grain Filling Duration—were engineered to boost predictive fidelity. \textbf{Extra Trees Regressor} achieved the best 5-fold cross-validated yield performance ($\text{RMSE} = 1,645.59\text{ kg/ha}$, $R^2 = 0.5651$) and SDM PDI performance ($\text{MAE} = 15.50$, $\text{Test } R^2 = 0.3885$). \textbf{Ridge Regression} achieved the lowest TLB score error ($\text{MAE} = 0.8050$), while \textbf{Random Forest Classifier} led TLB reaction classification ($\text{Macro-F1} = 0.4916$).
+    \item \textbf{Unsupervised Breeding Intelligence and Explainability (Phases 15--17):} Principal Component Analysis (capturing $47.14\%$ variance in PC1--PC2), K-Means clustering, and Multi-Objective Pareto Optimization across 106 cross-domain matched genotypes isolated \textbf{14 Pareto-optimal hybrids} (led by \texttt{IMHSB 20R-11} at $15,400\text{ kg/ha}$ yield and \texttt{ADV 7733} at $13,110\text{ kg/ha}$). Permutation importance confirmed plant height and plant stand as primary yield drivers.
+    \item \textbf{Production Serving and Grounded AI Assistant (Phases 18--21):} The selected models were packaged into a reusable prediction engine exposed via a versioned \textbf{FastAPI backend} (port 9095, passing 83/83 automated tests) and integrated with a \textbf{TF-IDF + LLM AI Research Assistant} capable of grounded, citation-backed retrieval over all project PDFs, CSVs, and model outputs.
+\end{enumerate}
+
+% --- Table of Contents, List of Figures, List of Tables ---
+\cleardoublepage
+\tableofcontents
+
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
+
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Tables}
+\listoftables
+
+% ============================================================================
+% MAIN MATTER (Arabic Numerals)
+% ============================================================================
+\cleardoublepage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% ============================================================================
+% CHAPTER 1: PROFILE OF THE ORGANIZATION
+% ============================================================================
+\chapter{Profile of the Organization}
+
+The internship was carried out at the \textbf{Center of Excellence in RVCE--BOSTON AI Research and Business Solutions}, located within the campus of \textbf{RV College of Engineering\textsuperscript{\textregistered} (RVCE)}, Bengaluru. Inaugurated on August 25, 2022, in strategic collaboration with \textbf{Boston Ltd., UK}, the Center of Excellence (CoE) serves as an industry--academia hub dedicated to advancing Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) research into deployable business and scientific solutions.
+
+\section{Organizational Structure}
+The CoE operates through a collaborative governance model combining RVCE's academic leadership with Boston Ltd.'s global enterprise AI expertise:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Executive Patronage:} Led by the Principal of RVCE and senior leadership from Boston Ltd., UK, overseeing strategic research alignment and industry partnerships.
+    \item \textbf{Academic \& Program Coordination:} Managed by the Program Co-ordinator (CS-AIML) and Internship Co-ordinator, who align student research tracks, curriculum integration, and industry problem statements.
+    \item \textbf{Research \& Development Teams:} Composed of faculty mentors, domain specialists, and student interns organized into project pods tackling AgriTech, Computer Vision, FinTech, BioTech, and Industrial AI.
+\end{itemize}
+
+\section{Products}
+The CoE develops and delivers specialized AI/ML intellectual property, software prototypes, and educational offerings:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Enterprise AI \& ML Prototypes:} Custom predictive maintenance pipelines, computer vision inspection systems, and domain-specific decision-support platforms (such as the Maize AI/ML Digitalization Platform developed during this internship).
+    \item \textbf{6-Month Data Science Certification Program:} A structured, career-oriented blended program covering the complete data science lifecycle, MLOps, and hands-on proficiency across 10+ enterprise AI tools.
+    \item \textbf{Benchmark Datasets \& Analytical Pipelines:} Curated, validated, and reproducible data pipelines for academic and industrial partners.
+\end{itemize}
+
+\section{Services}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Applied AI/ML Research \& Consulting:} End-to-end formulation, modeling, and validation of machine learning solutions for industrial manufacturing, automotive, healthcare, and agricultural partners.
+    \item \textbf{High-Performance Compute Enablement:} Providing access to specialized AI acceleration hardware for deep learning training and inference benchmarking.
+    \item \textbf{Student Internships \& Skill Development:} Structured 12-week and long-term internship pathways equipping Computer Science and AI/ML undergraduates with production engineering experience.
+\end{itemize}
+
+\section{Business Partners}
+The RVCE--BOSTON CoE maintains active R\&D collaborations with leading technology and industrial organizations, including:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Boston Ltd., UK:} Founding technology partner providing server infrastructure and global AI solutions expertise.
+    \item \textbf{Toyota Industries Engine India Pvt.\ Ltd.:} Machine learning solutions for GD engine drilling operations.
+    \item \textbf{Saint-Gobain Gyproc:} Predictive ML models for moisture correction factors in industrial manufacturing.
+    \item \textbf{Qualcomm India:} Embedded AI optimization on Qualcomm Hexagon Vector Extensions (HVX).
+    \item \textbf{Bullwork Mobility:} Deep learning models for automated plant health monitoring.
+    \item \textbf{M.R.\ Ambedkar Dental College:} Machine learning and deep learning applications in clinical dentistry.
+\end{itemize}
+
+\section{Financials}
+As an academic--industry Center of Excellence embedded within an autonomous engineering institution, the CoE operates on a sustainable institutional and sponsored-research funding model. Capital expenditure for high-end AI server infrastructure (including Graphcore POD4 systems) is supported through joint institutional investment and industry partnership grants from Boston Ltd.\ and consulting engagements, while operational sustainability is reinforced through funded R\&D projects and professional certification programs.
+
+\section{Manpower}
+The human resource ecosystem of the CoE comprises:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Faculty Investigators \& Coordinators:} Professors from the Departments of CSE and AI \& ML providing scientific rigor and methodological oversight.
+    \item \textbf{Industry Mentors \& Solution Architects:} Experts from Boston Ltd.\ and partner enterprises guiding production standards and MLOps practices.
+    \item \textbf{Student Interns \& Research Fellows:} Undergraduate and postgraduate engineers executing data engineering, model training, API development, and validation workflows.
+\end{itemize}
+
+\section{Societal Concerns}
+The CoE prioritizes AI research that addresses high-impact societal challenges:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Food Security \& Sustainable Agriculture (AgriTech):} Digitizing crop breeding records and accelerating disease-resistant, high-yield hybrid selection (directly addressed by our Maize AI/ML Digitalization Project).
+    \item \textbf{Healthcare Accessibility:} Applying diagnostic ML/DL to dental and biomedical imaging.
+    \item \textbf{Clean Mobility \& Industrial Safety:} Supporting electric agricultural machinery (Bullwork Mobility) and defect-free precision manufacturing.
+\end{itemize}
+
+\section{Professional Practices}
+All projects executed at the CoE adhere to strict engineering and scientific standards:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Data Integrity \& Traceability:} Preserving raw source documents alongside immutable audit trails and validation flags.
+    \item \textbf{Leakage-Safe Validation:} Enforcing grouped cross-validation and explicit reporting of generalization limits rather than fabricating synthetic targets.
+    \item \textbf{Reproducible MLOps:} Modular script pipelines, automated regression testing, versioned REST APIs, and comprehensive documentation.
+\end{itemize}
+
+% ============================================================================
+% CHAPTER 2: ACTIVITIES OF THE DEPARTMENT
+% ============================================================================
+\chapter{Activities of the Department}
+
+The \textbf{Department of Computer Science and Engineering} at RV College of Engineering\textsuperscript{\textregistered}, in synergy with the \textbf{BOSTON-RVCE Centre of Excellence in AI Research and Business Solutions}, conducts a wide spectrum of academic, research, and industry-aligned activities designed to bridge foundational computer science with production AI systems.
+
+\section{AI Compute Infrastructure \& Laboratory Activities}
+The CoE houses a high-performance \textbf{Graphcore POD4 server} capable of delivering \textbf{1-PetaFLOP of AI computing power}, enabling large-scale experimentation across Computer Vision, Natural Language Processing (NLP), AgriTech, FinTech, and BioTech. Within this environment, students and faculty engage in:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Applied Data Science Lifecycle Workshops:} Hands-on training covering raw data ingestion, exploratory data analysis, feature engineering, model selection, and MLOps deployment.
+    \item \textbf{Interdisciplinary Research Pods:} Collaborative teams working on real-world datasets—spanning agricultural field trials, industrial sensor telemetry, and medical diagnostics.
+    \item \textbf{API \& Microservice Engineering:} Exposing trained ML models via production-ready frameworks such as FastAPI, Docker, and automated test suites.
+\end{itemize}
+
+\section{Alignment with the 12-Week Summer Internship}
+During the 12-week internship period (20th August to 21st November, 2026), our team participated in weekly technical reviews, milestone audits, and architecture discussions led by the CoE coordinators. The department's emphasis on algorithmic rigor, software modularity, and empirical validation directly shaped our approach to transforming raw maize breeding PDFs into a verified, production-grade AI/ML platform.
+
+% ============================================================================
+% CHAPTER 3: TASKS PERFORMED
+% ============================================================================
+\chapter{Tasks Performed}
+
+\section{Summary of the Tasks Performed During the Internship}
+
+Over the 12-week internship, we architected, implemented, and verified the \textbf{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform} across 21 structured phases. Figure~\ref{fig:arch} illustrates the end-to-end system flow from raw PDF digitization to FastAPI serving and grounded AI assistance.
+
+\begin{figure}[H]
+    \centering
+    \fbox{\parbox{0.92\textwidth}{
+        \centering\small
+        \textbf{Phase 00--05: Digitization \& Master Data} $\longrightarrow$ \textbf{Phase 06, 10--12: Leakage-Safe Splits \& LOEO} \\
+        $\downarrow$ \\
+        \textbf{Phase 07--08, 13--14: Yield, TLB \& SDM ML Models} $\longrightarrow$ \textbf{Phase 15--17: PCA, Pareto \& Explainability} \\
+        $\downarrow$ \\
+        \textbf{Phase 18--19: Prediction Engine \& FastAPI (Port 9095)} $\longrightarrow$ \textbf{Phase 21: TF-IDF + LLM Research Assistant}
+    }}
+    \caption{End-to-End Architecture of the Maize AI/ML Digitalization Platform}
+    \label{fig:arch}
+\end{figure}
+
+\subsection{Document Digitization, Validation, and Normalization (Phases 00--06, 10--11)}
+Four primary agricultural research PDFs were ingested and converted into structured, relational CSV datasets:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Source Documents:} \texttt{TLB\_Rabi\_2022\_23}, \texttt{SDM\_Rabi\_2022\_23}, \texttt{Rabi\_Yield\_2022\_23}, and \texttt{Annual\_Report\_2023\_24}.
+    \item \textbf{Unit Re-Audit Safeguard:} During initial modeling readiness audits, a critical unit discrepancy was discovered where yield observations mixed \texttt{t/ha} and \texttt{kg/ha}, and statistical summary rows (\texttt{C.V.}, \texttt{C.D.}, \texttt{General Mean}) were interspersed with genotype rows. We rebuilt the strict production datasets (\texttt{YIELD\_PRODUCTION\_STRICT.csv}, \texttt{TLB\_PRODUCTION\_STRICT.csv}, \texttt{SDM\_PRODUCTION\_STRICT.csv}) directly from source-preserved values, standardizing all yield targets to $\text{kg/ha}$.
+    \item \textbf{Genotype Identity Resolution:} Normalized genotype names across trials, yielding \textbf{106 exact normalized genotype matches} spanning Yield ($N=117$ rows, 111 genotypes across 8 experiments), TLB ($N=109$ rows), and SDM ($N=111$ rows).
+\end{itemize}
+
+\subsection{Feature Schema and Biological Feature Engineering}
+All supervised models consume seven core agronomic traits, with missing-value imputation and scaling encapsulated inside scikit-learn pipelines fitted strictly on training folds:
+\begin{enumerate}[leftmargin=*]
+    \item \texttt{days\_to\_50\_percent\_pollen\_shedding} (Anthesis date, days)
+    \item \texttt{days\_to\_50\_percent\_silking} (Female flowering date, days)
+    \item \texttt{days\_to\_75\_percent\_dry\_husk} (Physiological maturity, days)
+    \item \texttt{plant\_height} (cm) and \texttt{ear\_height} (cm)
+    \item \texttt{plant\_stand} (Plant population count) and \texttt{shelling\_percentage} (\%)
+\end{enumerate}
+In Phases 13--18, three domain-specific biological interaction features were engineered:
+\begin{align}
+    \text{Anthesis-Silking Interval (ASI)} &= \text{days\_to\_silking} - \text{days\_to\_pollen\_shedding} \\
+    \text{Ear Placement Ratio} &= \frac{\text{ear\_height}}{\text{plant\_height}} \\
+    \text{Grain Filling Duration} &= \text{days\_to\_75\_dry\_husk} - \text{days\_to\_silking}
+\end{align}
+
+\subsection{Supervised Machine Learning Models \& Evaluation (Phases 07--08, 12--14)}
+A total of \textbf{50 serialized \texttt{.joblib} model artifacts} were generated across 31 distinct baseline algorithms, 5 Stage-06 grid-search tuned models, and 5 final selected production models. All evaluations enforced \textbf{GroupKFold by genotype identity} to prevent genotype memorization leakage.
+
+\subsubsection{Grain Yield Regression ($\text{kg/ha}$)}
+Table~\ref{tab:yield_adv} presents the 5-fold GroupKFold performance of the advanced yield models. \textbf{Extra Trees Regressor} was selected as the production winner ($\text{RMSE} = 1,645.59\text{ kg/ha}$, $R^2 = 0.5651$) because its randomized split thresholds prevent overfitting on modest field trial sizes ($N=117$) while capturing non-linear height-to-yield ceilings. Table~\ref{tab:yield_base} shows the Stage 02 holdout baseline comparison.
+
+\begin{table}[H]
+\centering
+\caption{Advanced Grain Yield Regression Performance (Phase 13, 5-Fold GroupKFold)}
+\label{tab:yield_adv}
+\begin{tabular}{@{}clcccc@{}}
+\toprule
+\textbf{Rank} & \textbf{Model Architecture} & \textbf{Mean MAE} & \textbf{Mean RMSE} & \textbf{Mean $R^2$} & \textbf{Status} \\
+\midrule
+1 & \textbf{Extra Trees Regressor} & 1,328.25 & \textbf{1,645.59} & 0.5651 & \textbf{Selected Production} \\
+2 & Ridge Regression & \textbf{1,320.74} & 1,651.31 & \textbf{0.5674} & Runner-up \\
+3 & Random Forest Regressor & 1,347.11 & 1,705.67 & 0.5336 & Candidate \\
+4 & XGBoost Regressor & 1,368.87 & 1,750.73 & 0.4978 & Candidate \\
+5 & HistGradientBoosting & 1,449.60 & 1,833.71 & 0.4738 & Candidate \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Baseline Grain Yield Models (Stage 02 Independent Holdout Test Split)}
+\label{tab:yield_base}
+\begin{tabular}{@{}clcccccc@{}}
+\toprule
+\textbf{Rank} & \textbf{Model Name} & \textbf{Test MAE} & \textbf{Test RMSE} & \textbf{Test $R^2$} & \textbf{Val MAE} & \textbf{Val RMSE} & \textbf{Val $R^2$} \\
+\midrule
+1 & Ridge Regression & \textbf{1,474.30} & \textbf{1,854.21} & \textbf{0.5203} & 1,451.73 & 1,873.90 & 0.2020 \\
+2 & Extra Trees & 1,815.57 & 2,171.61 & 0.3420 & \textbf{1,104.34} & \textbf{1,520.17} & \textbf{0.4749} \\
+3 & Random Forest & 1,787.91 & 2,181.12 & 0.3362 & 1,311.70 & 1,783.11 & 0.2775 \\
+4 & Gradient Boosting & 1,889.39 & 2,262.49 & 0.2858 & 1,529.28 & 2,172.00 & -0.0720 \\
+5 & XGBoost & 1,907.17 & 2,305.71 & 0.2582 & 1,284.14 & 1,754.08 & 0.3008 \\
+6 & HistGradientBoosting & 2,049.32 & 2,389.99 & 0.2030 & 1,372.88 & 1,740.27 & 0.3118 \\
+7 & DummyMean Baseline & 2,047.75 & 2,737.76 & -0.0458 & 1,675.71 & 2,109.65 & -0.0114 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Turcicum Leaf Blight (TLB) Regression \& Classification}
+For continuous TLB severity scoring (1--9 scale), \textbf{Ridge Regression} was selected ($\text{MAE} = 0.8050$, $\text{RMSE} = 0.9875$) because $L_2$ regularization filters out visual evaluator noise on the narrow rating scale. For categorical TLB reaction classification, \textbf{Random Forest Classifier} achieved the highest 5-fold Macro-F1 ($0.4916$) and Balanced Accuracy ($49.67\%$).
+
+\begin{table}[H]
+\centering
+\caption{TLB Regression (5-Fold GroupKFold) and Classification Performance}
+\label{tab:tlb_perf}
+\begin{tabular}{@{}clcccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{5-Fold MAE / Acc} & \textbf{5-Fold RMSE / Bal. Acc} & \textbf{5-Fold $R^2$ / Macro-F1} & \textbf{Status} \\
+\midrule
+TLB Reg. & \textbf{Ridge Regression} & \textbf{0.8050} & \textbf{0.9875} & -0.3733 & \textbf{Selected} \\
+TLB Reg. & Random Forest & 0.8288 & 1.0008 & -0.4087 & Candidate \\
+TLB Reg. & HistGradientBoosting & 0.8361 & 1.0328 & -0.4969 & Candidate \\
+TLB Reg. & Extra Trees & 0.8858 & 1.0683 & -0.6042 & Candidate \\
+\midrule
+TLB Clf. & \textbf{Random Forest} & \textbf{52.42\%} & \textbf{49.67\%} & \textbf{0.4916} & \textbf{Selected} \\
+TLB Clf. & Extra Trees & 49.57\% & 46.18\% & 0.4537 & Candidate \\
+TLB Clf. & SVM & 47.71\% & 47.00\% & 0.4413 & Candidate \\
+TLB Clf. & Logistic Regression & 44.11\% & 44.51\% & 0.4171 & Candidate \\
+TLB Clf. & HistGradientBoosting & 40.39\% & 39.09\% & 0.3765 & Candidate \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Sorghum Downy Mildew (SDM) Regression \& Classification}
+SDM Percent Disease Index (PDI, 0--100\%) exhibits a strong bimodal distribution (resistant lines near $0\text{--}10\%$ vs.\ susceptible lines near $60\text{--}100\%$). \textbf{Extra Trees Regressor} was the only model maintaining positive $R^2$ in both 5-fold CV ($+0.0578$) and holdout test ($+0.3885$, $\text{MAE} = 13.14$). For SDM classification, \textbf{Extra Trees Classifier} achieved $90.99\%$ 5-fold accuracy ($94.44\%$ test accuracy, $0.8182$ test Macro-F1), paired with a class-balanced Random Forest fallback to counter severe susceptible-class imbalance.
+
+\begin{table}[H]
+\centering
+\caption{SDM Regression (5-Fold GroupKFold) and Classification Performance}
+\label{tab:sdm_perf}
+\begin{tabular}{@{}clcccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{5-Fold MAE / Acc} & \textbf{5-Fold RMSE / Bal. Acc} & \textbf{5-Fold $R^2$ / Macro-F1} & \textbf{Status} \\
+\midrule
+SDM Reg. & \textbf{Extra Trees} & \textbf{15.50} & \textbf{21.43} & \textbf{+0.0578} & \textbf{Selected} \\
+SDM Reg. & Random Forest & 15.60 & 21.84 & +0.0249 & Candidate \\
+SDM Reg. & Ridge Regression & 15.95 & 22.49 & -0.0293 & Candidate \\
+SDM Reg. & HistGradientBoosting & 16.75 & 23.27 & -0.1215 & Candidate \\
+\midrule
+SDM Clf. & \textbf{Extra Trees} & \textbf{90.99\%} & 40.00\% & \textbf{0.3818} & \textbf{Selected} \\
+SDM Clf. & Random Forest & 90.08\% & 39.50\% & 0.3484 & Balanced Fallback \\
+SDM Clf. & HistGradientBoosting & 90.08\% & 39.50\% & 0.3484 & Candidate \\
+SDM Clf. & SVM & 72.96\% & \textbf{47.78\%} & 0.3033 & Candidate \\
+SDM Clf. & Logistic Regression & 58.62\% & 47.53\% & 0.2761 & Candidate \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Grid Search Hyperparameter Tuning (Stage 06)}
+Table~\ref{tab:tuning} summarizes the optimal hyperparameters discovered via group-aware cross-validation.
+
+\begin{table}[H]
+\centering
+\caption{Stage 06 Group-Aware Hyperparameter Tuning Results}
+\label{tab:tuning}
+\begin{tabular}{@{}llcl@{}}
+\toprule
+\textbf{Target} & \textbf{Estimator} & \textbf{Best CV Score} & \textbf{Optimal Hyperparameters} \\
+\midrule
+Yield Reg. & Random Forest & RMSE: 2,272.10 & \texttt{n\_estimators=150, max\_depth=5, min\_samples\_leaf=4, max\_features=0.6} \\
+TLB Reg. & Extra Trees & RMSE: 0.9221 & \texttt{n\_estimators=250, max\_depth=12, min\_samples\_leaf=4} \\
+TLB Clf. & Random Forest & Bal. Acc: 48.82\% & \texttt{n\_estimators=350, max\_depth=None, min\_samples\_leaf=4} \\
+SDM Reg. & Extra Trees & RMSE: 23.87 & \texttt{n\_estimators=150, max\_depth=12, min\_samples\_leaf=2} \\
+SDM Clf. & Random Forest & Bal. Acc: 39.47\% & \texttt{n\_estimators=250, max\_depth=5, class\_weight='balanced\_subsample'} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Unsupervised Breeding Intelligence, Pareto Screening \& Explainability (Phases 15--17)}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{PCA \& Clustering:} Principal Component Analysis captured $27.32\%$ variance on PC1 (biomass/stature) and $19.81\%$ on PC2 (flowering phenology), totaling $47.14\%$ cumulative variance (Figure~\ref{fig:pca}). K-Means clustering achieved peak silhouette scores at $k=6$ ($0.2661$) and $k=2$ ($0.2048$).
+    \item \textbf{Pareto Frontier Screening:} Multi-objective optimization across 106 matched genotypes isolated \textbf{14 Pareto-efficient hybrids} balancing high yield with TLB and SDM resistance (Table~\ref{tab:pareto}).
+    \item \textbf{Permutation Explainability:} Grouped permutation analysis identified \texttt{plant\_height} and \texttt{plant\_stand} as top yield predictors (Figure~\ref{fig:yield_imp}), \texttt{shelling\_percentage} and flowering dates for TLB (Figure~\ref{fig:tlb_imp}), and \texttt{plant\_stand} for SDM (Figure~\ref{fig:sdm_imp}).
+    \item \textbf{Weather Readiness Safeguard (Phase 16):} Reported \texttt{REFERENCE\_WEATHER\_ONLY} explicitly rather than fabricating synthetic experiment-day weather labels.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{images/PCA_PC1_PC2.png}
+    \caption{PCA Biplot (PC1 vs.\ PC2) of Maize Genotypes Across Multi-Trait Phenotypes}
+    \label{fig:pca}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{images/YIELD_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for Grain Yield Regression}
+    \label{fig:yield_imp}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{images/TLB_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for TLB Disease Regression}
+    \label{fig:tlb_imp}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{images/SDM_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for SDM Disease Regression}
+    \label{fig:sdm_imp}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Top Pareto-Optimal Maize Genotypes Identified by Multi-Trait Screening}
+\label{tab:pareto}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Genotype} & \textbf{Yield ($\text{kg/ha}$)} & \textbf{TLB Score (1--9)} & \textbf{SDM PDI (\%)} & \textbf{Breeding Index} \\
+\midrule
+IMHSB 20R-11 & \textbf{15,400.0} & 2.5 & 67.5 & \textbf{92.69} \\
+ADV 7733 & 13,110.0 & 2.1 & 60.0 & 90.80 \\
+BS 652 & 12,460.0 & 3.0 & 54.0 & 84.79 \\
+BH 417182 & 13,990.0 & 4.1 & 58.1 & 76.30 \\
+BH 417206 & 14,740.0 & 4.3 & 55.2 & 75.83 \\
+TMMH 2882 & 11,700.0 & 3.8 & \textbf{9.3} & 75.00 \\
+KMH 8333 & 9,020.0 & 4.0 & \textbf{3.6} & 56.37 \\
+VAH 20001 & 6,740.0 & \textbf{1.5} & 100.0 & 39.86 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{FastAPI Backend \& Grounded AI Research Assistant (Phases 18--21)}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Phase 18--19 Prediction Backend:} Built a versioned FastAPI service running on port \texttt{9095} exposing endpoints for single/batch predictions (\texttt{/api/v1/predict/all}), genotype lookups, cluster analytics, and explainability artifacts. All \textbf{83 automated API and smoke tests passed} with zero failures.
+    \item \textbf{Phase 21 AI Research Assistant:} Implemented a local TF-IDF retriever and structured CSV tool router integrated with Groq/Ollama/OpenAI LLM synthesis and deterministic offline fallback, enforcing source-path citations for every response.
+\end{itemize}
+
+% ============================================================================
+% CHAPTER 4: REFLECTIONS
+% ============================================================================
+\chapter{Reflections}
+
+\section{Technical Knowledge Acquired}
+Through the 12-week internship at the BOSTON-RVCE Centre of Excellence, we gained deep practical mastery across the full machine learning lifecycle:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Scientific Data Auditing \& Leakage Prevention:} Recognizing how subtle unit mismatches (\texttt{t/ha} vs.\ \texttt{kg/ha}) and genotype duplicates corrupt model metrics, and enforcing strict GroupKFold and Leave-One-Experiment-Out (LOEO) validation.
+    \item \textbf{Model Selection Under Small-$N$ \& Class Imbalance:} Understanding why variance-reducing randomized ensembles (Extra Trees) and $L_2$-regularized linear models (Ridge) outperform deep boosting on noisy, small-sample agricultural trials, and why Balanced Accuracy and Macro-F1 must supersede raw accuracy.
+    \item \textbf{Production Backend \& Retrieval-Augmented Generation:} Designing schema-validated REST APIs in FastAPI, packaging \texttt{.joblib} pipelines, and building grounded TF-IDF + LLM assistants with verifiable citations.
+\end{itemize}
+
+\section{Soft Skills Acquired}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Collaborative Engineering:} Coordinating modular drop-in phases (Phases 00--21) as a two-member engineering team with clear interface contracts and reproducible PowerShell runners.
+    \item \textbf{Scientific Communication \& Integrity:} Translating complex agronomic metrics and negative cross-environment $R^2$ findings into transparent, decision-ready documentation without overclaiming generalization.
+    \item \textbf{Time \& Milestone Management:} Delivering verified, tested software artifacts on schedule across a structured 12-week internship timeline.
+\end{itemize}
+
+% ============================================================================
+% REFERENCES AND ANNEXURES
+% ============================================================================
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{References and Annexures}
+\chapter*{References and Annexures}
+
+\section*{References}
+\begin{enumerate}[leftmargin=*]
+    \item RV College of Engineering, \textit{Center of Excellence in RVCE--BOSTON AI Research and Business Solutions}, Bengaluru. Available: \url{https://rvce.edu.in/department/ai_ml/coe_center_of_excellence_in_rvce_boston_ai_research_and_business_solutions/}
+    \item Pedregosa, F., et al., ``Scikit-learn: Machine Learning in Python,'' \textit{Journal of Machine Learning Research}, vol. 12, pp. 2825--2830, 2011.
+    \item Chen, T., \& Guestrin, C., ``XGBoost: A Scalable Tree Boosting System,'' \textit{Proc. 22nd ACM SIGKDD}, pp. 785--794, 2016.
+    \item Geurts, P., Ernst, D., \& Wehenkel, L., ``Extremely Randomized Trees,'' \textit{Machine Learning}, vol. 63, no. 1, pp. 3--42, 2006.
+    \item Maize Research Trial Source Documents (\texttt{00\_SOURCE\_DOCUMENTS/}): \textit{TLB\_Rabi\_2022\_23.pdf}, \textit{SDM\_Rabi\_2022\_23.pdf}, \textit{Rabi\_Yield\_2022\_23.pdf}, and \textit{Annual\_Report\_2023\_24.pdf}.
+    \item Ramírez, S., \textit{FastAPI: High-performance web framework for building APIs with Python 3.8+}. Available: \url{https://fastapi.tiangolo.com/}
+\end{enumerate}
+
+\section*{Annexure A: Project Directory \& Model Artifact Summary}
+\begin{itemize}[leftmargin=*]
+    \item \texttt{08\_AUTOMATED\_PIPELINE/}: 9-stage automated ML pipeline with logs, tuned models, and verification reports.
+    \item \texttt{10\_12\_NEXT\_PHASES/}: Genotype identity review, strict production datasets, and LOEO generalization validation.
+    \item \texttt{MAIZE\_PHASES\_13\_15\_DROP\_IN/}: Advanced yield/disease models and multi-trait Pareto breeding intelligence.
+    \item \texttt{MAIZE\_PHASES\_16\_18\_DROP\_IN/}: Weather-readiness audit, permutation explainability, and runtime prediction engine.
+    \item \texttt{19\_FASTAPI\_BACKEND/}: Production FastAPI server (port 9095), OpenAPI schema, and \texttt{PERFORMANCE\_MATRIX.md}.
+    \item \texttt{MAIZE\_PHASE21\_AI\_RESEARCH\_ASSISTANT\_DROP\_IN\_V2/}: Grounded TF-IDF + LLM research assistant.
+\end{itemize}
+
+\end{document}

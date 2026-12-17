@@ -1,0 +1,32 @@
+\contentsline {chapter}{Certificate from Industry/Organization}{iii}{section*.1}%
+\contentsline {chapter}{Acknowledgement}{vi}{section*.2}%
+\contentsline {chapter}{Executive Summary}{vii}{section*.3}%
+\contentsline {chapter}{List of Figures}{xi}{section*.5}%
+\contentsline {chapter}{List of Tables}{xii}{section*.7}%
+\contentsline {chapter}{\numberline {1}Profile of the Organization}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Organizational Structure}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Products}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Services}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Business Partners}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Financials}{2}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Manpower}{3}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Societal Concerns}{3}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Professional Practices}{3}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Activities of the Department}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}AI Compute Infrastructure \& Laboratory Activities}{4}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Alignment with the 12-Week Summer Internship}{4}{section.2.2}%
+\contentsline {chapter}{\numberline {3}Tasks Performed}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Summary of the Tasks Performed During the Internship}{5}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Document Digitization, Validation, and Normalization (Phases 00--06, 10--11)}{5}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Feature Schema and Biological Feature Engineering}{6}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Supervised Machine Learning Models \& Evaluation (Phases 07--08, 12--14)}{6}{subsection.3.1.3}%
+\contentsline {subsubsection}{Grain Yield Regression ($\text {kg/ha}$)}{6}{subsubsection*.10}%
+\contentsline {subsubsection}{Turcicum Leaf Blight (TLB) Regression \& Classification}{7}{subsubsection*.13}%
+\contentsline {subsubsection}{Sorghum Downy Mildew (SDM) Regression \& Classification}{7}{subsubsection*.15}%
+\contentsline {subsubsection}{Grid Search Hyperparameter Tuning (Stage 06)}{8}{subsubsection*.17}%
+\contentsline {subsection}{\numberline {3.1.4}Unsupervised Breeding Intelligence, Pareto Screening \& Explainability (Phases 15--17)}{8}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {3.1.5}FastAPI Backend \& Grounded AI Research Assistant (Phases 18--21)}{11}{subsection.3.1.5}%
+\contentsline {chapter}{\numberline {4}Reflections}{12}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Technical Knowledge Acquired}{12}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Soft Skills Acquired}{12}{section.4.2}%
+\contentsline {chapter}{References and Annexures}{13}{section*.24}%

@@ -1,0 +1,433 @@
+\chapter{Tasks Performed}
+\sloppy
+
+This chapter presents the complete technical execution of the \textbf{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform} over the 12-week internship. It provides an in-depth account of the problem formulation, document digitization and unit harmonization, biological feature engineering, mathematical foundations and rank-ordered benchmarks of all 31 supervised algorithms (50 serialized \texttt{.joblib} artifacts), Leave-One-Experiment-Out generalization analysis, unsupervised breeding intelligence, permutation explainability with all generated diagnostic plots, and production deployment via FastAPI and a grounded AI Research Assistant.
+
+\section{Summary of Tasks Performed}
+The internship was executed across 21 modular, reproducible phases grouped into five major engineering milestones:
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Weeks 1--3 (Phases 00--06): Digitization, Validation \& Normalization.} Ingested four source maize research PDFs (\texttt{TLB\_Rabi\_2022\_23.pdf}, \texttt{SDM\_Rabi\_2022\_23.pdf}, \texttt{Rabi\_Yield\_2022\_23.pdf}, and \texttt{Annual\_Report\_2023\_24.pdf}), extracted structured trial tables, resolved duplicate/alias genotype names, and constructed grouped train/validation/test splits.
+    \item \textbf{Weeks 4--6 (Phases 07--12): Readiness Audit, Baseline Modeling \& LOEO Validation.} Uncovered and corrected yield unit inconsistencies (\texttt{t/ha} vs.\ \texttt{kg/ha}), excluded summary statistics from target rows, benchmarked 31 baseline models across 9 automated pipeline stages, and executed \gls{loeo} generalization tests.
+    \item \textbf{Weeks 7--9 (Phases 13--15): Feature Engineering \& Breeding Intelligence.} Engineered biological interaction features (\gls{asi}, Ear Placement Ratio, Grain Filling Duration), selected optimal production models via 5-fold GroupKFold, and ran \gls{pca}, K-Means clustering, and Multi-Objective Pareto screening across 106 cross-domain matched genotypes.
+    \item \textbf{Weeks 10--11 (Phases 16--18): Weather Gatekeeping, Explainability \& Runtime Engine.} Implemented weather-disease readiness auditing (\texttt{REFERENCE\_WEATHER\_ONLY} safeguard), grouped permutation feature importance across regression and classification tasks, error analysis, and a unified prediction engine.
+    \item \textbf{Week 12 (Phases 19 \& 21): FastAPI Backend \& Grounded AI Assistant.} Deployed a versioned REST \gls{api} on port \texttt{9095} (passing 83/83 automated tests) and integrated a local \gls{tfidf} + LLM research assistant with verifiable source citations.
+\end{enumerate}
+
+\section{Problem Statement and Goals}
+Agricultural breeding trials generate critical multi-trait observations (grain yield, flowering dates, plant architecture, and disease resistance) locked inside unstructured PDF tables. Direct ingestion into \gls{ml} pipelines fails due to: (i) mixed measurement units (\texttt{t/ha} and \texttt{kg/ha}) within the same domain, (ii) interspersed statistical summary rows (\texttt{C.V.}, \texttt{C.D.}, \texttt{General Mean}, \texttt{Location Mean}) that corrupt genotype-level targets, (iii) genotype name variations across trials causing severe data leakage if split randomly, and (iv) extreme class imbalance in disease reaction categories.
+
+Our goal was to engineer an end-to-end, reproducible, leakage-safe platform that:
+\begin{itemize}[leftmargin=*]
+    \item Standardizes and audits multi-trial maize records without mutating raw source data.
+    \item Trains, tunes, and rigorously benchmarks regression and classification models for \textbf{Grain Yield}, \textbf{\gls{tlb}}, and \textbf{\gls{sdm}}.
+    \item Identifies elite Pareto-optimal breeding hybrids balancing yield and dual-disease resistance.
+    \item Serves real-time predictions and grounded research Q\&A through a tested \gls{api}.
+\end{itemize}
+
+\section{Implementation Details}
+
+\subsection{System Architecture}
+Figure~\ref{fig:sys_arch} illustrates the 21-phase data-to-deployment architecture.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        block/.style={rectangle, draw, rounded corners=3pt, text width=13.2cm, align=center, minimum height=0.95cm, font=\small, inner sep=6pt}
+    ]
+        \node[block, fill=gray!10] (p1) {\textbf{Phases 00--06 \& 10--11:} PDF Digitization $\rightarrow$ Validation $\rightarrow$ Unit Re-Audit (\texttt{kg/ha}) $\rightarrow$ Strict Genotype Splits};
+        \node[block, fill=gray!15, below=0.55cm of p1] (p2) {\textbf{Phases 07--08 \& 12--14:} 31 Baseline Models, GroupKFold \& LOEO Validation, Stage 06 Tuning, Biological Features};
+        \node[block, fill=gray!10, below=0.55cm of p2] (p3) {\textbf{Phases 15--17:} PCA, K-Means Clustering, 14 Pareto Hybrids, Weather Gatekeeper, Permutation Explainability};
+        \node[block, fill=gray!15, below=0.55cm of p3] (p4) {\textbf{Phases 18--21:} Runtime Engine $\rightarrow$ FastAPI Backend (Port 9095, 83/83 Tests) $\rightarrow$ TF-IDF + LLM Assistant};
+        \draw[->, thick] (p1) -- (p2);
+        \draw[->, thick] (p2) -- (p3);
+        \draw[->, thick] (p3) -- (p4);
+    \end{tikzpicture}
+    \caption{End-to-End Architecture of the Maize AI/ML Digitalization Platform}
+    \label{fig:sys_arch}
+\end{figure}
+
+\subsection{Dataset Harmonization and Biological Feature Engineering}
+From the four source PDFs in \texttt{00\_SOURCE\_DOCUMENTS/}, strict production datasets were reconstructed in Phase~11 directly from source-preserved \texttt{value} and \texttt{unit} fields:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Yield Production Dataset (\texttt{YIELD\_PRODUCTION\_STRICT.csv}):} $N=117$ plot-level observations covering 111 distinct genotypes across 8 experiments, with all valid \texttt{t/ha} entries converted to $\text{kg/ha}$ and unknown units excluded.
+    \item \textbf{TLB Production Dataset (\texttt{TLB\_PRODUCTION\_STRICT.csv}):} $N=109$ observations scored on the 1--9 visual Turcicum Leaf Blight severity scale and mapped to reaction classes (\texttt{R}, \texttt{MR}, \texttt{MS}).
+    \item \textbf{SDM Production Dataset (\texttt{SDM\_PRODUCTION\_STRICT.csv}):} $N=111$ observations recorded as Sorghum Downy Mildew \gls{pdi} ($0\text{--}100\%$) and mapped to reaction classes (\texttt{R}, \texttt{MR}, \texttt{MS}, \texttt{S}).
+    \item \textbf{Cross-Domain Genotype Linkage:} Exact normalized genotype-name matching linked \textbf{106 common genotypes} across Yield, \gls{tlb}, and \gls{sdm} trials for multi-trait breeding intelligence.
+\end{itemize}
+
+Seven primary agronomic traits form the standardized input schema, with median imputation and feature scaling encapsulated inside \texttt{scikit-learn} \texttt{Pipeline} objects fitted strictly on training folds:
+\begin{enumerate}[leftmargin=*]
+    \item \texttt{days\_to\_50\_percent\_pollen\_shedding} (Anthesis date in days)
+    \item \texttt{days\_to\_50\_percent\_silking} (Female flowering date in days)
+    \item \texttt{days\_to\_75\_percent\_dry\_husk} (Physiological maturity in days)
+    \item \texttt{plant\_height} (Stature from base to tassel tip, cm) and \texttt{ear\_height} (Primary cob height, cm)
+    \item \texttt{plant\_stand} (Plant population count) and \texttt{shelling\_percentage} (Grain-to-cob weight ratio, \%)
+\end{enumerate}
+
+In Phases 13--18, three domain-specific biological interaction features were engineered to capture drought-stress synchrony, lodging susceptibility, and grain-filling window:
+\begin{align}
+    \text{ASI} &= \text{days\_to\_50\_percent\_silking} - \text{days\_to\_50\_percent\_pollen\_shedding} \\
+    \text{Ear Placement Ratio} &= \frac{\text{ear\_height}}{\text{plant\_height}} \\
+    \text{Grain Filling Duration} &= \text{days\_to\_75\_percent\_dry\_husk} - \text{days\_to\_50\_percent\_silking}
+\end{align}
+
+\subsection{Model Families, Mathematical Formulations, and Selection Rationale}
+Across the project, \textbf{50 serialized \texttt{.joblib} model artifacts} were generated (31 baseline models, 5 Stage~06 tuned models, 5 packaged fallback models, 5 Phase~13/14 selected production models, and 4 initial diagnostic models):
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Ridge Regression:} Minimizes $\|\mathbf{y} - \mathbf{X}\mathbf{w}\|_2^2 + \alpha\|\mathbf{w}\|_2^2$ (with penalty \gls{alpha}). In multi-trait crop datasets, flowering dates are highly collinear; $L_2$ regularization stabilizes coefficient weights and acts as a noise filter on narrow visual rating scales such as \gls{tlb}.
+    \item \textbf{Random Forest \cite{breiman2001random} \& Extra Trees \cite{geurts2006extremely}:} Bagged ensembles of decision trees. While Random Forest searches greedily for optimal split cut-points, Extra Trees selects thresholds uniformly at random from each feature's empirical range. On modest field trial sizes ($N \approx 110\text{--}117$), Extra Trees drastically lowers variance, resists field-noise overfitting, and models non-linear yield plateaus cleanly.
+    \item \textbf{Gradient Boosting, HistGradientBoosting \& XGBoost \cite{chen2016xgboost}:} Sequential additive ensembles minimizing regularized second-order loss $\mathcal{L} + \sum_k \Omega(f_k)$. While effective on large tabular datasets, sequential residual fitting can amplify observational noise in small agronomic trials.
+    \item \textbf{\gls{svm} \& Logistic Regression:} Maximum-margin RBF kernel hyperplanes ($K(\mathbf{x},\mathbf{x}') = \exp(-\gamma\|\mathbf{x}-\mathbf{x}'\|^2)$) and multinomial softmax classifiers for categorical disease reaction screening.
+\end{itemize}
+
+\subsection{Evaluation Metrics Explained}
+Regression models were evaluated using \gls{mae}, \gls{rmse}, and \gls{r2}:
+\begin{equation}
+    \text{MAE} = \frac{1}{N}\sum_{i=1}^{N}|y_i - \hat{y}_i|, \quad
+    \text{RMSE} = \sqrt{\frac{1}{N}\sum_{i=1}^{N}(y_i - \hat{y}_i)^2}, \quad
+    R^2 = 1 - \frac{\sum_{i=1}^{N}(y_i - \hat{y}_i)^2}{\sum_{i=1}^{N}(y_i - \bar{y})^2}
+\end{equation}
+\gls{mae} measures average linear deviation in original units ($\text{kg/ha}$, score, or \%), whereas \gls{rmse} penalizes large outlier errors quadratically. Classification models were evaluated via Confusion Matrices, Raw Accuracy, \textbf{Balanced Accuracy}, and \textbf{Macro-F1} to prevent majority-class dominance (as $>85\%$ of \gls{sdm} entries fall into the Susceptible class):
+\begin{equation}
+    \text{Balanced Accuracy} = \frac{1}{K}\sum_{k=1}^{K}\frac{\text{TP}_k}{\text{TP}_k + \text{FN}_k}, \qquad
+    \text{Macro-F1} = \frac{1}{K}\sum_{k=1}^{K}\frac{2\,\text{TP}_k}{2\,\text{TP}_k + \text{FP}_k + \text{FN}_k}
+\end{equation}
+
+\subsection{Rank-Ordered Model Performance Results}
+
+\subsubsection{Grain Yield Regression ($\text{kg/ha}$)}
+\textbf{Extra Trees Regressor} was selected as the production yield model ($\text{RMSE} = 1,645.59\text{ kg/ha}$, $R^2 = 0.5651$) due to its superior variance reduction on small field trial counts and non-linear height-to-yield modeling. Tables~\ref{tab:yield_adv} and~\ref{tab:yield_base} summarize the 5-fold GroupKFold and Stage~02 holdout benchmarks.
+
+\begin{table}[H]
+\centering
+\caption{Advanced Grain Yield Regression Performance (Phase 13, 5-Fold GroupKFold)}
+\label{tab:yield_adv}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcccc@{}}
+\toprule
+\textbf{Rank} & \textbf{Model Architecture} & \textbf{Mean MAE} & \textbf{Mean RMSE} & \textbf{Mean $R^2$} & \textbf{Status} \\
+\midrule
+1 & \textbf{Extra Trees Regressor} & 1,328.25 & \textbf{1,645.59} & 0.5651 & \textbf{Selected Production} \\
+2 & Ridge Regression & \textbf{1,320.74} & 1,651.31 & \textbf{0.5674} & Runner-up \\
+3 & Random Forest Regressor & 1,347.11 & 1,705.67 & 0.5336 & Candidate \\
+4 & XGBoost Regressor & 1,368.87 & 1,750.73 & 0.4978 & Candidate \\
+5 & HistGradientBoosting & 1,449.60 & 1,833.71 & 0.4738 & Candidate \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Baseline Grain Yield Models (Stage 02 Independent Holdout Test Split)}
+\label{tab:yield_base}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcccccc@{}}
+\toprule
+\textbf{Rank} & \textbf{Model Name} & \textbf{Test MAE} & \textbf{Test RMSE} & \textbf{Test $R^2$} & \textbf{Val MAE} & \textbf{Val RMSE} & \textbf{Val $R^2$} \\
+\midrule
+1 & Ridge Regression & \textbf{1,474.30} & \textbf{1,854.21} & \textbf{0.5203} & 1,451.73 & 1,873.90 & 0.2020 \\
+2 & Extra Trees & 1,815.57 & 2,171.61 & 0.3420 & \textbf{1,104.34} & \textbf{1,520.17} & \textbf{0.4749} \\
+3 & Random Forest & 1,787.91 & 2,181.12 & 0.3362 & 1,311.70 & 1,783.11 & 0.2775 \\
+4 & Gradient Boosting & 1,889.39 & 2,262.49 & 0.2858 & 1,529.28 & 2,172.00 & -0.0720 \\
+5 & XGBoost & 1,907.17 & 2,305.71 & 0.2582 & 1,284.14 & 1,754.08 & 0.3008 \\
+6 & HistGradientBoosting & 2,049.32 & 2,389.99 & 0.2030 & 1,372.88 & 1,740.27 & 0.3118 \\
+7 & DummyMean Baseline & 2,047.75 & 2,737.76 & -0.0458 & 1,675.71 & 2,109.65 & -0.0114 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsubsection{Turcicum Leaf Blight (TLB) Regression \& Classification}
+For continuous \gls{tlb} scoring (1--9), \textbf{Ridge Regression} achieved the lowest cross-validated error ($\text{MAE} = 0.8050$, $\text{RMSE} = 0.9875$) by filtering human evaluator subjectivity. For categorical \gls{tlb} reactions, \textbf{Random Forest Classifier} led 5-fold validation with $52.42\%$ accuracy and $0.4916$ Macro-F1 (Table~\ref{tab:tlb_all}), while Stage~03 holdout benchmarks are detailed in Table~\ref{tab:tlb_base}.
+
+\begin{table}[H]
+\centering
+\caption{TLB Regression and Classification Performance (Phase 14, 5-Fold GroupKFold)}
+\label{tab:tlb_all}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAE / Acc.} & \textbf{RMSE / Bal. Acc.} & \textbf{$R^2$ / Macro-F1} & \textbf{Status} \\
+\midrule
+TLB Reg. & \textbf{Ridge Regression} & \textbf{0.8050} & \textbf{0.9875} & -0.3733 & \textbf{Selected} \\
+TLB Reg. & Random Forest & 0.8288 & 1.0008 & -0.4087 & Candidate \\
+TLB Reg. & HistGradientBoosting & 0.8361 & 1.0328 & -0.4969 & Candidate \\
+TLB Reg. & Extra Trees & 0.8858 & 1.0683 & -0.6042 & Candidate \\
+\midrule
+TLB Clf. & \textbf{Random Forest} & \textbf{52.42\%} & \textbf{49.67\%} & \textbf{0.4916} & \textbf{Selected} \\
+TLB Clf. & Extra Trees & 49.57\% & 46.18\% & 0.4537 & Candidate \\
+TLB Clf. & SVM & 47.71\% & 47.00\% & 0.4413 & Candidate \\
+TLB Clf. & Logistic Regression & 44.11\% & 44.51\% & 0.4171 & Candidate \\
+TLB Clf. & HistGradientBoosting & 40.39\% & 39.09\% & 0.3765 & Candidate \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Baseline TLB Regression and Classification (Stage 03 Independent Holdout Test Split)}
+\label{tab:tlb_base}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model Name} & \textbf{Test MAE / Acc.} & \textbf{Test RMSE / Bal. Acc.} & \textbf{Test $R^2$ / Macro-F1} & \textbf{Val MAE / Acc.} & \textbf{Val RMSE / Bal. Acc.} & \textbf{Val $R^2$ / Macro-F1} \\
+\midrule
+TLB Reg. & Extra Trees & \textbf{0.7162} & 0.8979 & 0.0373 & 0.9276 & 1.1255 & -0.1812 \\
+TLB Reg. & HistGradientBoosting & 0.7293 & \textbf{0.8874} & \textbf{0.0596} & 0.8800 & 1.1475 & -0.2279 \\
+TLB Reg. & Random Forest & 0.7358 & 0.9056 & 0.0208 & 0.9116 & 1.1237 & -0.1775 \\
+TLB Reg. & DummyMean & 0.7495 & 0.9157 & -0.0012 & 0.8808 & \textbf{1.0617} & \textbf{-0.0512} \\
+TLB Reg. & Gradient Boosting & 0.7528 & 0.8902 & 0.0536 & 0.9092 & 1.1708 & -0.2783 \\
+TLB Reg. & XGBoost & 0.7762 & 0.8913 & 0.0515 & \textbf{0.8706} & 1.1194 & -0.1685 \\
+TLB Reg. & Ridge Regression & 0.8391 & 1.0282 & -0.2625 & 0.8739 & 1.0739 & -0.0754 \\
+\midrule
+TLB Clf. & SVM & \textbf{68.42\%} & \textbf{74.60\%} & \textbf{0.6707} & 25.00\% & 26.67\% & 0.1667 \\
+TLB Clf. & Random Forest & 63.16\% & 65.61\% & 0.6053 & 31.25\% & 24.44\% & 0.2389 \\
+TLB Clf. & Extra Trees & 57.89\% & 60.85\% & 0.5619 & 43.75\% & 37.78\% & 0.3385 \\
+TLB Clf. & HistGradientBoosting & 52.63\% & 57.14\% & 0.5094 & 25.00\% & 20.74\% & 0.1859 \\
+TLB Clf. & Logistic Regression & 52.63\% & 49.74\% & 0.4952 & \textbf{50.00\%} & \textbf{38.52\%} & \textbf{0.3852} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsubsection{Sorghum Downy Mildew (SDM) Regression \& Classification}
+\textbf{Extra Trees Regressor} was the sole model sustaining positive $R^2$ for bimodal \gls{sdm} \gls{pdi} across both 5-fold \gls{cv} ($+0.0578$, $\text{MAE} = 15.50$) and holdout test ($+0.3885$, $\text{MAE} = 13.14$). For \gls{sdm} classification, \textbf{Extra Trees Classifier} achieved $90.99\%$ 5-fold accuracy ($94.44\%$ test accuracy, $0.8182$ test Macro-F1), supported by a class-balanced Random Forest fallback (Tables~\ref{tab:sdm_all} and~\ref{tab:sdm_base}).
+
+\begin{table}[H]
+\centering
+\caption{SDM Regression and Classification Performance (Phase 14, 5-Fold GroupKFold)}
+\label{tab:sdm_all}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAE / Acc.} & \textbf{RMSE / Bal. Acc.} & \textbf{$R^2$ / Macro-F1} & \textbf{Status} \\
+\midrule
+SDM Reg. & \textbf{Extra Trees} & \textbf{15.50} & \textbf{21.43} & \textbf{+0.0578} & \textbf{Selected} \\
+SDM Reg. & Random Forest & 15.60 & 21.84 & +0.0249 & Candidate \\
+SDM Reg. & Ridge Regression & 15.95 & 22.49 & -0.0293 & Candidate \\
+SDM Reg. & HistGradientBoosting & 16.75 & 23.27 & -0.1215 & Candidate \\
+\midrule
+SDM Clf. & \textbf{Extra Trees} & \textbf{90.99\%} & 40.00\% & \textbf{0.3818} & \textbf{Selected} \\
+SDM Clf. & Random Forest & 90.08\% & 39.50\% & 0.3484 & Balanced Fallback \\
+SDM Clf. & HistGradientBoosting & 90.08\% & 39.50\% & 0.3484 & Candidate \\
+SDM Clf. & SVM & 72.96\% & \textbf{47.78\%} & 0.3033 & Candidate \\
+SDM Clf. & Logistic Regression & 58.62\% & 47.53\% & 0.2761 & Candidate \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Baseline SDM Regression and Classification (Stage 03 Independent Holdout Test Split)}
+\label{tab:sdm_base}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\textbf{Task} & \textbf{Model Name} & \textbf{Test MAE / Acc.} & \textbf{Test RMSE / Bal. Acc.} & \textbf{Test $R^2$ / Macro-F1} & \textbf{Val MAE / Acc.} & \textbf{Val RMSE / Bal. Acc.} & \textbf{Val $R^2$ / Macro-F1} \\
+\midrule
+SDM Reg. & Extra Trees & \textbf{13.14} & \textbf{23.24} & \textbf{0.3885} & \textbf{21.66} & \textbf{31.48} & \textbf{0.1127} \\
+SDM Reg. & Gradient Boosting & 15.51 & 23.81 & 0.3579 & 25.34 & 33.92 & -0.0304 \\
+SDM Reg. & XGBoost & 14.77 & 23.97 & 0.3495 & 25.74 & 34.42 & -0.0613 \\
+SDM Reg. & Random Forest & 15.23 & 24.79 & 0.3039 & 24.56 & 34.86 & -0.0884 \\
+SDM Reg. & HistGradientBoosting & 17.07 & 27.43 & 0.1479 & 25.52 & 36.22 & -0.1751 \\
+SDM Reg. & Ridge Regression & 17.15 & 28.10 & 0.1061 & 26.72 & 36.79 & -0.2119 \\
+SDM Reg. & DummyMean & 19.42 & 29.79 & -0.0049 & 28.13 & 38.33 & -0.3161 \\
+\midrule
+SDM Clf. & Extra Trees & \textbf{94.44\%} & 75.00\% & \textbf{0.8182} & \textbf{70.59\%} & \textbf{41.67\%} & \textbf{0.4383} \\
+SDM Clf. & Random Forest & 88.89\% & 50.00\% & 0.4706 & 64.71\% & 30.56\% & 0.2619 \\
+SDM Clf. & SVM & 83.33\% & \textbf{100.00\%} & 0.4000 & 52.94\% & 38.89\% & 0.3175 \\
+SDM Clf. & Logistic Regression & 77.78\% & \textbf{100.00\%} & 0.3908 & 41.18\% & 36.67\% & 0.2054 \\
+SDM Clf. & HistGradientBoosting & 83.33\% & 50.00\% & 0.3030 & 64.71\% & 30.56\% & 0.2619 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsubsection{Grid Search Tuning \& Leave-One-Experiment-Out Generalization}
+Table~\ref{tab:tuning} records Stage~06 tuning results. Under Phase~12 \gls{loeo} validation across 8 Yield experiments and 3 Disease experiments (Table~\ref{tab:loeo}), Yield $R^2$ dropped from $+0.7141$ (GroupKFold) to negative values, demonstrating that single-season models cannot extrapolate to unseen environments without multi-year, multi-location trials.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Stage 06 Group-Aware Hyperparameter Tuning Results}
+\label{tab:tuning}
+\begin{tabular}{@{}lllp{5.8cm}@{}}
+\toprule
+\textbf{Target} & \textbf{Estimator} & \textbf{Best CV Score} & \textbf{Optimal Hyperparameters} \\
+\midrule
+Yield Reg. & Random Forest & RMSE: 2,272.10 & \raggedright\arraybackslash\texttt{n\_estimators=150, max\_depth=5, min\_samples\_leaf=4, max\_features=0.6} \\
+TLB Reg. & Extra Trees & RMSE: 0.9221 & \raggedright\arraybackslash\texttt{n\_estimators=250, max\_depth=12, min\_samples\_leaf=4} \\
+TLB Clf. & Random Forest & Bal. Acc: 48.82\% & \raggedright\arraybackslash\texttt{n\_estimators=350, max\_depth=None, min\_samples\_leaf=4} \\
+SDM Reg. & Extra Trees & RMSE: 23.87 & \raggedright\arraybackslash\texttt{n\_estimators=150, max\_depth=12, min\_samples\_leaf=2} \\
+SDM Clf. & Random Forest & Bal. Acc: 39.47\% & \raggedright\arraybackslash\texttt{n\_estimators=250, max\_depth=5, class\_weight='balanced\_subsample'} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Phase 12 Generalization Comparison: GroupKFold (Genotype) vs.\ Leave-One-Experiment-Out}
+\label{tab:loeo}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Domain} & \textbf{Best Model} & \textbf{GroupKFold (5-Fold)} & \textbf{LOEO (Experiment Holdout)} & \textbf{Folds} & \textbf{Scientific Implication} \\
+\midrule
+Yield Reg. & Extra Trees & MAE: 1,492.52, $R^2$: +0.7141 & MAE: 2,965.54, $R^2$: $< 0$ & 8 & Strong intra-trial fit; site-shift blocks transfer \\
+TLB Reg. & Ridge & MAE: 0.7942, RMSE: 0.9720 & MAE: 0.8127, RMSE: 0.9898 & 3 & Stable MAE across experiments \\
+SDM Reg. & Extra Trees / Ridge & MAE: 14.90, $R^2$: +0.0803 & MAE: 16.29 (Ridge), $R^2$: $< 0$ & 3 & Disease pressure varies by trial site \\
+TLB Clf. & Extra Trees / SVM & Bal. Acc: 50.45\% & Bal. Acc: 37.85\% (SVM) & 3 & Multi-environment training data required \\
+SDM Clf. & Random Forest & Bal. Acc: 39.50\% & Bal. Acc: 57.97\% & 3 & Severe susceptible-class imbalance \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Unsupervised Breeding Intelligence, Pareto Screening \& Explainability}
+\gls{pca} captured $27.32\%$ variance on PC1 and $19.81\%$ on PC2 ($47.14\%$ cumulative, Figure~\ref{fig:pca}). K-Means clustering peaked at $k=6$ ($s(i)=0.2661$) and $k=2$ ($s(i)=0.2048$, using Silhouette score \gls{sil}, Table~\ref{tab:pca_kmeans}). Multi-objective Pareto screening across 106 matched genotypes isolated \textbf{14 non-dominated elite hybrids} balancing high yield with \gls{tlb} and \gls{sdm} resistance (Table~\ref{tab:pareto}).
+
+\begin{table}[H]
+\centering
+\caption{PCA Explained Variance Ratios and K-Means Silhouette Scores}
+\label{tab:pca_kmeans}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcc|lcc@{}}
+\toprule
+\textbf{Principal Component} & \textbf{Variance Ratio} & \textbf{Cumulative} & \textbf{Clusters ($k$)} & \textbf{Silhouette Score} & \textbf{Interpretation} \\
+\midrule
+PC1 (Biomass / Stature) & 0.2732 (27.32\%) & 27.32\% & $k=2$ & 0.2360 & Compact/early vs.\ tall/late \\
+PC2 (Flowering Phenology) & 0.1981 (19.81\%) & 47.14\% & $k=3$ & 0.2558 & Intermediate vigor group \\
+PC3 & 0.1271 (12.71\%) & 59.85\% & $k=4$ & 0.2386 & Sub-cluster split \\
+PC4 & 0.1082 (10.82\%) & 70.66\% & $k=5$ & 0.2360 & Fine-grained trait grouping \\
+PC5 & 0.0992 (9.92\%) & 80.59\% & $\mathbf{k=6}$ & \textbf{0.2661} & Peak Silhouette separation \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Complete 14 Pareto-Optimal Maize Genotypes Identified by Multi-Trait Screening}
+\label{tab:pareto}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clccccc@{}}
+\toprule
+\textbf{Rank} & \textbf{Genotype} & \textbf{Yield ($\text{kg/ha}$)} & \textbf{TLB Score (1--9)} & \textbf{SDM PDI (\%)} & \textbf{Breeding Index} & \textbf{Trait Profile} \\
+\midrule
+1 & \textbf{IMHSB 20R-11} & \textbf{15,400.0} & 2.5 (MS) & 67.5 (S) & \textbf{92.69} & Yield Leader \\
+2 & \textbf{ADV 7733} & 13,110.0 & 2.1 (R) & 60.0 (S) & 90.80 & High Yield + TLB Resistance \\
+3 & \textbf{BS 652} & 12,460.0 & 3.0 (MS) & 54.0 (S) & 84.79 & Balanced Performer \\
+4 & \textbf{BH 417182} & 13,990.0 & 4.1 (MR) & 58.1 (S) & 76.30 & High Yield \\
+5 & \textbf{BH 417206} & 14,740.0 & 4.3 (MS) & 55.2 (S) & 75.83 & High Yield Hybrid \\
+6 & \textbf{TMMH 2882} & 11,700.0 & 3.8 (MS) & \textbf{9.3 (R)} & 75.00 & Yield + Strong SDM Resistance \\
+7 & \textbf{SYN 227808} & 11,140.0 & \textbf{1.9 (MS)} & 100.0 (S) & 69.22 & High TLB Resistance \\
+8 & \textbf{IMHP 2101} & 9,415.0 & \textbf{1.8 (MR)} & 100.0 (S) & 59.67 & High TLB Resistance \\
+9 & \textbf{ADV 7559} & 7,410.0 & 2.8 (R) & 20.0 (MR) & 59.55 & Dual Moderate Resistance \\
+10 & \textbf{IMH 2-22R-9} & 8,250.0 & \textbf{1.6 (MR)} & 96.4 (S) & 57.78 & Top TLB Resistance \\
+11 & \textbf{KMH 8333} & 9,020.0 & 4.0 (MR) & \textbf{3.6 (R)} & 56.37 & Elite SDM Resistance \\
+12 & \textbf{SMH 6333} & 9,340.0 & 5.7 (MS) & \textbf{4.2 (R)} & 53.89 & Elite SDM Resistance \\
+13 & \textbf{ADV 7251} & 8,190.0 & 3.7 (MR) & 36.3 (MS) & 53.18 & Dual Moderate Resistance \\
+14 & \textbf{VAH 20001} & 6,740.0 & \textbf{1.5 (MS)} & 100.0 (S) & 39.86 & Elite TLB Resistance Donor \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/PCA_PC1_PC2.png}
+    \caption{PCA Biplot (PC1 vs.\ PC2) of Maize Genotypes Across Multi-Trait Phenotypes}
+    \label{fig:pca}
+\end{figure}
+
+As shown in Figure~\ref{fig:pca}, the first two principal components separate the 106 cross-domain matched genotypes along two orthogonal biological axes: \textbf{PC1} ($27.32\%$ variance) reflects overall vegetative vigor, plant height, and biomass accumulation, whereas \textbf{PC2} ($19.81\%$ variance) captures flowering phenology and maturity duration. Hybrids positioned in the high-PC1 region exhibit stronger yield potential, while Pareto-optimal selections (Table~\ref{tab:pareto}) such as \texttt{IMHSB 20R-11} and \texttt{ADV 7733} combine favorable vigor with low disease vulnerability.
+
+\subsubsection{Grouped Permutation Explainability Across All Tasks}
+Grouped permutation importance (Table~\ref{tab:perm_imp} and Figures~\ref{fig:yield_imp}--\ref{fig:sdm_clf_imp}) measures the increase in out-of-fold prediction error when each feature is randomly shuffled across genotype-grouped validation folds. Unlike tree-impurity scores, permutation importance is unbiased toward high-cardinality continuous variables and directly reflects generalization impact.
+
+\begin{table}[htbp]
+\centering
+\caption{Top Predictor Features by Grouped Permutation Importance (Stage 07)}
+\label{tab:perm_imp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llclcl@{}}
+\toprule
+\textbf{Domain} & \textbf{Rank 1 Feature} & \textbf{Mean $\Delta$ Error} & \textbf{Rank 2 Feature} & \textbf{Mean $\Delta$ Error} & \textbf{Agronomic Insight} \\
+\midrule
+Grain Yield & \texttt{plant\_height} & $+1,407.17\text{ kg/ha}$ & \texttt{plant\_stand} & $+505.41\text{ kg/ha}$ & Vigor \& stand density dictate ear mass \\
+TLB Disease & \texttt{shelling\_percentage} & $+0.1128$ score & \texttt{days\_to\_silking} & $+0.0760$ score & Maturity timing shifts blight window \\
+SDM Disease & \texttt{plant\_stand} & $+14.90$ PDI & \texttt{shelling\_percentage} & $+10.81$ PDI & Dense canopy traps humidity for mildew \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/YIELD_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for Grain Yield Regression}
+    \label{fig:yield_imp}
+\end{figure}
+
+In Grain Yield regression (Figure~\ref{fig:yield_imp}), \texttt{plant\_stand} and \texttt{plant\_height} emerge as the two dominant predictors, confirming that plot-level population survival and vegetative stature drive harvestable cob biomass. Engineered features such as \texttt{ear\_height\_ratio} ($+67.20\text{ kg/ha}$) and \texttt{days\_to\_75\_percent\_dry\_husk} ($+62.81\text{ kg/ha}$) provide secondary refinement by capturing lodging stability and grain-filling duration.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/TLB_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for TLB Disease Regression}
+    \label{fig:tlb_imp}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/TLB_CLASSIFICATION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for TLB Disease Classification}
+    \label{fig:tlb_clf_imp}
+\end{figure}
+
+For Turcicum Leaf Blight (Figures~\ref{fig:tlb_imp} and~\ref{fig:tlb_clf_imp}), \texttt{shelling\_percentage} and flowering phenology (\texttt{days\_to\_50\_percent\_silking} and \texttt{days\_to\_50\_percent\_pollen\_shedding}) rank highest. Biologically, late-flowering genotypes experience prolonged exposure to cool, humid late-season conditions that favor \textit{Exserohilum turcicum} lesion expansion, while severe foliar blight reduces photosynthetic assimilate partitioning into the grain, lowering shelling percentage.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/SDM_REGRESSION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for SDM Disease Regression}
+    \label{fig:sdm_imp}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Figures/SDM_CLASSIFICATION_IMPORTANCE.png}
+    \caption{Grouped Permutation Feature Importance for SDM Disease Classification}
+    \label{fig:sdm_clf_imp}
+\end{figure}
+
+For Sorghum Downy Mildew (Figures~\ref{fig:sdm_imp} and~\ref{fig:sdm_clf_imp}), \texttt{plant\_stand} is the primary driver ($\Delta = +14.90$ PDI), followed by \texttt{shelling\_percentage} ($\Delta = +10.81$ PDI). Dense plant stands restrict airflow and trap nocturnal moisture within the whorl, accelerating systemic oomycete infection and reducing final cob fill.
+
+\subsection{Production FastAPI Backend \& Grounded AI Assistant (Phases 18--21)}
+The Phase~18 prediction engine and Phase~19 FastAPI backend \cite{fastapi_docs} expose a unified, versioned REST interface on port \texttt{9095} (Figure~\ref{fig:api_rag}). Key route groups include:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Prediction Endpoints:} \texttt{POST /api/v1/predict/yield}, \texttt{/predict/tlb}, \texttt{/predict/sdm}, \texttt{/predict/all}, and \texttt{/predict/batch-csv}, performing automatic biological feature engineering and range-flag checks without clipping predictions.
+    \item \textbf{Research Data \& Analytics:} \texttt{GET /api/v1/genotypes}, \texttt{/clusters/data}, \texttt{/explainability/\{model\_key\}}, and \texttt{/model-metrics}, passing all \textbf{83 automated unit and smoke tests} (\texttt{0} failures).
+    \item \textbf{Phase 21 Grounded AI Assistant:} Uses local \gls{tfidf} lexical/semantic indexing over all project PDFs, CSVs, and logs combined with a structured CSV query router, optional Groq/Ollama/OpenAI LLM synthesis (\texttt{POST /api/v1/chat}), and deterministic offline fallback with explicit file-path and row citations.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={rectangle, draw, rounded corners=3pt, text width=4.0cm, align=center, minimum height=1.0cm, font=\small, inner sep=5pt}
+    ]
+        \node[box, fill=gray!10] (client) {\textbf{Frontend / Client}\\Swagger UI, CSV Batch or Chat};
+        \node[box, fill=gray!15, right=0.9cm of client] (api) {\textbf{FastAPI (Port 9095)}\\83/83 Verified Routes};
+        \node[box, fill=gray!10, above right=0.5cm and 0.9cm of api] (pred) {\textbf{Phase 18 Engine}\\5 Selected \texttt{.joblib} Models};
+        \node[box, fill=gray!10, below right=0.5cm and 0.9cm of api] (rag) {\textbf{Phase 21 Assistant}\\TF-IDF + CSV + LLM};
+        \draw[->, thick] (client) -- (api);
+        \draw[->, thick] (api) -- (pred);
+        \draw[->, thick] (api) -- (rag);
+    \end{tikzpicture}
+    \caption{Production FastAPI Serving and Grounded AI Research Assistant Architecture}
+    \label{fig:api_rag}
+\end{figure}

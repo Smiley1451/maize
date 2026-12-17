@@ -19,5 +19,7 @@ def test_61_every_openapi_route_has_explicit_coverage(client):
         ("GET", "/api/v1/weather/status"), ("GET", "/api/v1/explainability/{model_key}"),
         ("GET", "/api/v1/model-metrics"), ("GET", "/api/v1/dataset-summary/{domain}"),
         ("GET", "/api/v1/project/verification"), ("GET", "/api/v1/project/files"),
+        ("POST", "/api/v1/chat"), ("POST", "/api/v1/assistant/chat"),
+        ("GET", "/api/v1/chat/status"), ("GET", "/api/v1/assistant/status"),
     }
     assert routes == expected

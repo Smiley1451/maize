@@ -514,18 +514,11 @@ function Test-WindowsTerminal {
 function Start-ServiceTabs {
     param([switch]$Force)
 
-    Write-Section 'OPEN SERVICE TABS : FASTAPI + AI ASSISTANT'
+    Write-Section 'OPEN SERVICE TABS : FASTAPI (Integrated AI Bot)'
 
     if (-not $Runner19) { throw 'Missing Phase 19 runner; cannot open FastAPI tab.' }
-    if (-not $Runner21) { throw 'Missing Phase 21 runner; cannot open AI assistant tab.' }
 
     $phase19Root = Split-Path -Parent $Runner19
-    $phase21Root = Split-Path -Parent $Runner21
-    $chatScript = Join-Path $phase21Root 'scripts\run_chat.py'
-
-    if (-not (Test-Path -LiteralPath $chatScript)) {
-        throw "Interactive assistant script not found: $chatScript"
-    }
 
     # Windows Terminal can target a specific window. Using -w -1 guarantees
     # that these services are created in a NEW Windows Terminal window instead
@@ -540,18 +533,17 @@ function Start-ServiceTabs {
         New-Item -ItemType Directory -Force -Path $serviceDir | Out-Null
 
         $fastLauncher = Join-Path $serviceDir 'START_FASTAPI.cmd'
-        $aiLauncher = Join-Path $serviceDir 'START_AI_ASSISTANT.cmd'
 
         $fastCmd = @(
             '@echo off',
             'setlocal',
-            'title MAIZE FASTAPI',
+            'title MAIZE FASTAPI (Integrated AI)',
             ('cd /d "{0}"' -f $phase19Root),
             'echo ============================================================',
-            'echo MAIZE FASTAPI',
+            'echo MAIZE FASTAPI (Integrated AI Bot)',
             'echo ============================================================',
             'echo.',
-            'echo Starting FastAPI backend...',
+            'echo Starting FastAPI backend with integrated AI assistant...',
             'echo.',
             ('"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File "{0}" -Action start' -f $Runner19),
             'echo.',
@@ -561,30 +553,7 @@ function Start-ServiceTabs {
             'pause'
         ) -join "`r`n"
 
-        $aiCmd = @(
-            '@echo off',
-            'setlocal',
-            'title MAIZE AI ASSISTANT',
-            ('set "PYTHONPATH={0};{1}"' -f $phase21Root,$Root),
-            'set "LOKY_MAX_CPU_COUNT=4"',
-            'set "PYTHONUTF8=1"',
-            ('cd /d "{0}"' -f $Root),
-            'echo ============================================================',
-            'echo MAIZE AI ASSISTANT',
-            'echo ============================================================',
-            'echo.',
-            'echo Starting interactive AI assistant...',
-            'echo.',
-            ('"{0}" -u "{1}"' -f $PythonExe,$chatScript),
-            'echo.',
-            'echo ============================================================',
-            'echo AI assistant process ended.',
-            'echo ============================================================',
-            'pause'
-        ) -join "`r`n"
-
         Set-Content -LiteralPath $fastLauncher -Value $fastCmd -Encoding ASCII
-        Set-Content -LiteralPath $aiLauncher -Value $aiCmd -Encoding ASCII
 
         # Start one NEW Windows Terminal window containing exactly two tabs.
         # The backtick before the semicolon is important when invoking wt.exe
@@ -599,17 +568,11 @@ function Start-ServiceTabs {
             'new-tab',
             '--title','MAIZE FASTAPI',
             '--suppressApplicationTitle',
-            'cmd.exe','/k',$fastLauncher,
-            ';',
-            'new-tab',
-            '--title','MAIZE AI ASSISTANT',
-            '--suppressApplicationTitle',
-            'cmd.exe','/k',$aiLauncher
+            'cmd.exe','/k',$fastLauncher
         )
 
-        Write-Log 'Launching a NEW Windows Terminal window with two service tabs...' Cyan
-        Write-Log '  [1] MAIZE FASTAPI' Green
-        Write-Log '  [2] MAIZE AI ASSISTANT' Green
+        Write-Log 'Launching a NEW Windows Terminal window with the FastAPI service tab...' Cyan
+        Write-Log '  [1] MAIZE FASTAPI (Integrated AI)' Green
 
         & $wt.Source @wtArgs
         $wtCode = $LASTEXITCODE
@@ -634,14 +597,6 @@ function Start-ServiceTabs {
         '-NoExit',
         '-File',$Runner19,
         '-Action','start'
-    ) -WindowStyle Normal | Out-Null
-
-    $aiCommand = "`$env:PYTHONPATH='$phase21Root;$Root'; `$env:LOKY_MAX_CPU_COUNT='4'; `$env:PYTHONUTF8='1'; Set-Location -LiteralPath '$Root'; & '$PythonExe' -u '$chatScript'"
-    Start-Process -FilePath $WindowsPowerShellExe -ArgumentList @(
-        '-NoProfile',
-        '-ExecutionPolicy','Bypass',
-        '-NoExit',
-        '-Command',$aiCommand
     ) -WindowStyle Normal | Out-Null
 
     Start-Sleep -Seconds 2

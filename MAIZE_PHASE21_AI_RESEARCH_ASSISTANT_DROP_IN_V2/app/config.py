@@ -1,6 +1,11 @@
 from __future__ import annotations
 from pathlib import Path
 import json, os
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+except ImportError:
+    pass
 
 HERE = Path(__file__).resolve().parent
 ASSISTANT_ROOT = HERE.parent

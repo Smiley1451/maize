@@ -1,0 +1,68 @@
+\chapter{Profile of the Organization}
+
+The \textbf{Center of Excellence in RVCE--BOSTON AI Research and Business Solutions} is a premier academic--industry research hub established at RV College of Engineering\textsuperscript{\textregistered} (RVCE), Bengaluru, in strategic partnership with \textbf{Boston Ltd., UK}. Inaugurated on August 25, 2022, the \gls{coe} bridges theoretical computer science education with real-world enterprise deployment across \gls{ai}, \gls{ml}, and \gls{dl}. Equipped with high-performance Graphcore POD4 computing infrastructure, the centre executes applied research across AgriTech, Computer Vision, FinTech, BioTech, and Industrial Manufacturing while mentoring undergraduate engineers through structured internships.
+
+\section{Organizational Structure}
+The \gls{coe} operates under a collaborative academic--industry governance framework jointly overseen by RV College of Engineering and Boston Ltd., UK. Strategic direction is provided by the Principal of RVCE and executive leadership from Boston Ltd., ensuring that research initiatives align with both academic rigor and industrial applicability. Day-to-day operations are coordinated by the Program Co-ordinator (CS--AIML) and the Internship Co-ordinator, who supervise specialized project pods composed of faculty investigators, domain specialists, and student interns from Computer Science and allied engineering departments.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=1.1cm and 1.2cm,
+        box/.style={rectangle, draw, rounded corners=3pt, text width=4.4cm, align=center, minimum height=0.9cm, font=\small}
+    ]
+        \node[box, fill=gray!15] (top) {\textbf{Executive Patronage}\\Principal, RVCE \& Leadership, Boston Ltd.\ UK};
+        \node[box, fill=gray!10, below=0.9cm of top] (coord) {\textbf{CoE Governance}\\Program Co-ordinator (CS-AIML) \& Internship Co-ordinator};
+        \node[box, below left=1.0cm and 0.6cm of coord] (infra) {\textbf{AI Compute \& MLOps Pod}\\Graphcore POD4, FastAPI \& Model Serving};
+        \node[box, below right=1.0cm and 0.6cm of coord] (research) {\textbf{Applied Research Pods}\\AgriTech, Vision, FinTech \& BioTech};
+        \draw[->, thick] (top) -- (coord);
+        \draw[->, thick] (coord) -| (infra);
+        \draw[->, thick] (coord) -| (research);
+    \end{tikzpicture}
+    \caption{Organizational Structure of the BOSTON--RVCE Centre of Excellence}
+    \label{fig:org_struct}
+\end{figure}
+
+\section{Products}
+The \gls{coe} develops research-grade software prototypes, enterprise \gls{ai} pipelines, and structured technical training programs:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Domain-Specific Predictive Platforms:} End-to-end \gls{ml} systems for agriculture, manufacturing, and healthcare, including the \textit{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform}.
+    \item \textbf{6-Month Data Science Certification Program:} A blended, career-oriented curriculum covering the full data science lifecycle, \gls{mlops}, and hands-on proficiency across more than ten enterprise \gls{ai} tools.
+    \item \textbf{Curated Benchmark Datasets:} Validated, leakage-safe datasets and reproducible extraction pipelines generated from raw industrial and agricultural records.
+\end{itemize}
+
+\section{Services}
+The centre delivers specialized consulting, compute enablement, and talent-development services:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Applied AI/ML Consulting:} Problem formulation, model benchmarking, and deployment for industrial partners seeking predictive analytics and automation.
+    \item \textbf{High-Performance Deep Learning Compute:} Access to a 1-PetaFLOP Graphcore POD4 AI server for compute-intensive training and inference experiments.
+    \item \textbf{Structured Internships \& Live Project Training:} Twelve-week and semester-long industry-mentored internships that immerse students in real-world engineering workflows.
+\end{itemize}
+
+\section{Business Partners}
+The RVCE--BOSTON \gls{coe} collaborates with prominent industry and research institutions to solve real-world engineering challenges:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Boston Ltd., UK:} Founding technology partner providing enterprise server hardware and global AI solution expertise.
+    \item \textbf{Toyota Industries Engine India Pvt.\ Ltd.:} Machine learning implementation for GD engine drilling operations.
+    \item \textbf{Saint-Gobain Gyproc:} Predictive \gls{ml} models for moisture correction factors in manufacturing processes.
+    \item \textbf{Qualcomm India:} Optimization and deployment research on Qualcomm Hexagon Vector Extensions (HVX).
+    \item \textbf{Bullwork Mobility:} Deep learning models for automated plant health monitoring in electric agricultural vehicles.
+    \item \textbf{M.R.\ Ambedkar Dental College:} Diagnostic \gls{ml} and \gls{dl} applications in clinical dentistry.
+\end{itemize}
+
+\section{Financials}
+As an institutional--industry \gls{coe} embedded within an autonomous engineering university, the centre operates on a joint capital and sponsored-research funding model. Major hardware investments---including the Graphcore POD4 AI cluster---are supported through strategic partnership grants from Boston Ltd.\ and institutional R\&D allocations from RVCE. Ongoing operational expenses, research fellowships, and project infrastructure are sustained through industry consulting engagements and professional Data Science certification programs.
+
+\section{Manpower}
+The \gls{coe} brings together a multidisciplinary team comprising senior faculty investigators from the Departments of Computer Science \& Engineering and AI \& ML, dedicated program and internship coordinators, visiting industry mentors from Boston Ltd.\ and partner enterprises, and cohorts of undergraduate and postgraduate student interns working in collaborative two- to four-member engineering pods.
+
+\section{Societal Concerns}
+Societal impact is central to the centre's mission. In \textbf{AgriTech and Food Security}, the \gls{coe} supports sustainable crop improvement and plant health monitoring---exemplified by our Maize Digitalization project, which accelerates the identification of high-yielding, disease-resistant maize hybrids. Beyond agriculture, the centre advances \textbf{clinical healthcare diagnostics} (with M.R.\ Ambedkar Dental College) and \textbf{clean electric mobility} (with Bullwork Mobility) to foster environmentally responsible technological growth.
+
+\section{Professional Practices}
+The \gls{coe} enforces rigorous engineering and scientific governance across all projects:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Traceability \& Data Governance:} Raw source documents are preserved immutably alongside explicit validation flags and unit-audit logs.
+    \item \textbf{Scientific Honesty:} Strict grouped cross-validation prevents data leakage, and data limitations (such as missing temporal weather labels) are reported explicitly rather than masked with synthetic data.
+    \item \textbf{Reproducible MLOps:} Modular script pipelines, automated unit/smoke testing, versioned REST \glspl{api}, and comprehensive technical documentation.
+\end{itemize}

@@ -1,0 +1,59 @@
+\chapter{Project Artifacts and Implementation Snippets}
+
+\section{Project Directory and Artifact Inventory}
+Table~\ref{tab:artifacts} summarizes the primary directories and deliverables produced across the 21 phases of the Maize AI/ML Digitalization Project.
+
+\begin{table}[H]
+\centering
+\caption{Project Directory and Model Artifact Summary}
+\label{tab:artifacts}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Directory} & \textbf{Key Deliverables} \\
+\midrule
+\texttt{00\_SOURCE\_DOCUMENTS/} & Four raw maize research PDFs preserved for traceability \\
+\texttt{08\_AUTOMATED\_PIPELINE/} & 9-stage pipeline, 31 baseline models, 5 tuned \texttt{.joblib} models \\
+\texttt{10\_12\_NEXT\_PHASES/} & Genotype identity review, strict CSVs, LOEO validation \\
+\texttt{MAIZE\_PHASES\_13\_15\_DROP\_IN/} & 5 selected production models, PCA, 14 Pareto hybrids \\
+\texttt{MAIZE\_PHASES\_16\_18\_DROP\_IN/} & Weather gatekeeper, permutation explainability, runtime engine \\
+\texttt{19\_FASTAPI\_BACKEND/} & FastAPI server (port 9095), 83/83 tests, \texttt{PERFORMANCE\_MATRIX.md} \\
+\texttt{MAIZE\_PHASE21\_AI\_RESEARCH\_ASSISTANT\_DROP\_IN\_V2/} & Local TF-IDF + LLM grounded research assistant \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Biological Feature Engineering and Pipeline Snippet}
+The following Python snippet illustrates the leakage-safe feature engineering and Extra Trees pipeline configuration used in Phase~13/18:
+
+\begin{tcblisting}{listing only,colback=gray!10!white, breakable, boxsep=0pt,top=0.5mm,bottom=0.5mm,left=1mm,right=1mm,
+listing options={
+language=Python,
+basicstyle=\scriptsize\ttfamily,
+keywordstyle=\color{blue},
+commentstyle=\color{gray},
+backgroundcolor=\color{gray!15}
+}}
+from sklearn.pipeline import Pipeline
+from sklearn.impute import SimpleImputer
+from sklearn.ensemble import ExtraTreesRegressor
+
+def add_biological_features(df):
+    df = df.copy()
+    df["silking_to_pollen_gap"] = (
+        df["days_to_50_percent_silking"]
+        - df["days_to_50_percent_pollen_shedding"]
+    )
+    df["ear_height_ratio"] = df["ear_height"] / df["plant_height"]
+    df["dry_husk_after_silking"] = (
+        df["days_to_75_percent_dry_husk"]
+        - df["days_to_50_percent_silking"]
+    )
+    return df
+
+yield_pipeline = Pipeline([
+    ("imputer", SimpleImputer(strategy="median")),
+    ("model", ExtraTreesRegressor(n_estimators=300, random_state=42))
+])
+\end{tcblisting}

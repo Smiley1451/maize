@@ -29,3 +29,7 @@ Analytics,GET,/api/v1/model-metrics,Model metric tables
 Analytics,GET,/api/v1/dataset-summary/{domain},Dataset numeric summary
 Project,GET,/api/v1/project/verification,Final project verification artifacts
 Project,GET,/api/v1/project/files,Project file inventory
+AI Assistant,POST,/api/v1/chat,Grounded AI research assistant chat
+AI Assistant,POST,/api/v1/assistant/chat,Grounded AI research assistant chat (compatibility alias)
+AI Assistant,GET,/api/v1/chat/status,AI assistant readiness and index status
+AI Assistant,GET,/api/v1/assistant/status,AI assistant status (frontend compatibility alias)

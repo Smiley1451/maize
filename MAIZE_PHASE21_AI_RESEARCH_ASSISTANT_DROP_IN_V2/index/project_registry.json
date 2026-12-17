@@ -1,9 +1,33 @@
 {
   "project_root": "D:\\MAIZE_AI_ML_DIGITALIZATION_PROJECT_FINAL\\MAIZE_AI_ML_DIGITALIZATION_PROJECT",
-  "file_count": 636,
+  "file_count": 664,
   "files": [
     {
       "file_id": "F000001",
+      "path": ".env",
+      "extension": "",
+      "stage": "ROOT",
+      "source_type": "other",
+      "size_bytes": 273,
+      "modified_time": 1791995408.350954,
+      "sha256_16": "d2c0f8904633135d",
+      "indexable": false,
+      "exists": true
+    },
+    {
+      "file_id": "F000002",
+      "path": ".gitignore",
+      "extension": "",
+      "stage": "ROOT",
+      "source_type": "other",
+      "size_bytes": 6,
+      "modified_time": 1791992065.1850984,
+      "sha256_16": "90a31dd239ab4658",
+      "indexable": false,
+      "exists": true
+    },
+    {
+      "file_id": "F000003",
       "path": ".idea/.gitignore",
       "extension": "",
       "stage": ".idea",
@@ -15,7 +39,7 @@
       "exists": true
     },
     {
-      "file_id": "F000002",
+      "file_id": "F000004",
       "path": ".idea/copilot.data.migration.ask2agent.xml",
       "extension": ".xml",
       "stage": ".idea",
@@ -27,7 +51,7 @@
       "exists": true
     },
     {
-      "file_id": "F000003",
+      "file_id": "F000005",
       "path": ".idea/libraries/07_STAGE_ARCHIVES.xml",
       "extension": ".xml",
       "stage": ".idea",
@@ -39,7 +63,7 @@
       "exists": true
     },
     {
-      "file_id": "F000004",
+      "file_id": "F000006",
       "path": ".idea/libraries/SDM_maize_all_digitized_CSVs.xml",
       "extension": ".xml",
       "stage": ".idea",
@@ -51,7 +75,7 @@
       "exists": true
     },
     {
-      "file_id": "F000005",
+      "file_id": "F000007",
       "path": ".idea/MAIZE_AI_ML_DIGITALIZATION_PROJECT.iml",
       "extension": ".iml",
       "stage": ".idea",
@@ -63,7 +87,7 @@
       "exists": true
     },
     {
-      "file_id": "F000006",
+      "file_id": "F000008",
       "path": ".idea/misc.xml",
       "extension": ".xml",
       "stage": ".idea",
@@ -75,7 +99,7 @@
       "exists": true
     },
     {
-      "file_id": "F000007",
+      "file_id": "F000009",
       "path": ".idea/modules.xml",
       "extension": ".xml",
       "stage": ".idea",
@@ -87,19 +111,31 @@
       "exists": true
     },
     {
-      "file_id": "F000008",
-      "path": ".idea/workspace.xml",
+      "file_id": "F000010",
+      "path": ".idea/vcs.xml",
       "extension": ".xml",
       "stage": ".idea",
       "source_type": "other",
-      "size_bytes": 3232,
-      "modified_time": 1790746469.6152618,
-      "sha256_16": "ac0273bd78027bd6",
+      "size_bytes": 185,
+      "modified_time": 1791993180.284294,
+      "sha256_16": "136f8b0a20e3e16f",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000009",
+      "file_id": "F000011",
+      "path": ".idea/workspace.xml",
+      "extension": ".xml",
+      "stage": ".idea",
+      "source_type": "other",
+      "size_bytes": 7990,
+      "modified_time": 1791998528.2682848,
+      "sha256_16": "91e89597020121db",
+      "indexable": false,
+      "exists": true
+    },
+    {
+      "file_id": "F000012",
       "path": "00_SOURCE_DOCUMENTS/01_Rabi_Yield_2022_23.pdf",
       "extension": ".pdf",
       "stage": "00_SOURCE_DOCUMENTS",
@@ -111,7 +147,7 @@
       "exists": true
     },
     {
-      "file_id": "F000010",
+      "file_id": "F000013",
       "path": "00_SOURCE_DOCUMENTS/02_Annual_Progress_Report_2023_24.pdf",
       "extension": ".pdf",
       "stage": "00_SOURCE_DOCUMENTS",
@@ -123,7 +159,7 @@
       "exists": true
     },
     {
-      "file_id": "F000011",
+      "file_id": "F000014",
       "path": "00_SOURCE_DOCUMENTS/03_TLB_Rabi_2022_23.pdf",
       "extension": ".pdf",
       "stage": "00_SOURCE_DOCUMENTS",
@@ -135,7 +171,7 @@
       "exists": true
     },
     {
-      "file_id": "F000012",
+      "file_id": "F000015",
       "path": "00_SOURCE_DOCUMENTS/04_SDM_Rabi_2022_23.pdf",
       "extension": ".pdf",
       "stage": "00_SOURCE_DOCUMENTS",
@@ -147,7 +183,7 @@
       "exists": true
     },
     {
-      "file_id": "F000013",
+      "file_id": "F000016",
       "path": "00_SOURCE_DOCUMENTS/SOURCE_DOCUMENT_MANIFEST.csv",
       "extension": ".csv",
       "stage": "00_SOURCE_DOCUMENTS",
@@ -159,7 +195,7 @@
       "exists": true
     },
     {
-      "file_id": "F000014",
+      "file_id": "F000017",
       "path": "01_DIGITIZATION/Annual_Report_2023_24/p4.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -171,7 +207,7 @@
       "exists": true
     },
     {
-      "file_id": "F000015",
+      "file_id": "F000018",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_01_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -183,7 +219,7 @@
       "exists": true
     },
     {
-      "file_id": "F000016",
+      "file_id": "F000019",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_02_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -195,7 +231,7 @@
       "exists": true
     },
     {
-      "file_id": "F000017",
+      "file_id": "F000020",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_03_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -207,7 +243,7 @@
       "exists": true
     },
     {
-      "file_id": "F000018",
+      "file_id": "F000021",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_04_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -219,7 +255,7 @@
       "exists": true
     },
     {
-      "file_id": "F000019",
+      "file_id": "F000022",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_05_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -231,7 +267,7 @@
       "exists": true
     },
     {
-      "file_id": "F000020",
+      "file_id": "F000023",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_06_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -243,7 +279,7 @@
       "exists": true
     },
     {
-      "file_id": "F000021",
+      "file_id": "F000024",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_07_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -255,7 +291,7 @@
       "exists": true
     },
     {
-      "file_id": "F000022",
+      "file_id": "F000025",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_08_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -267,7 +303,7 @@
       "exists": true
     },
     {
-      "file_id": "F000023",
+      "file_id": "F000026",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_09_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -279,7 +315,7 @@
       "exists": true
     },
     {
-      "file_id": "F000024",
+      "file_id": "F000027",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_10_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -291,7 +327,7 @@
       "exists": true
     },
     {
-      "file_id": "F000025",
+      "file_id": "F000028",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_11_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -303,7 +339,7 @@
       "exists": true
     },
     {
-      "file_id": "F000026",
+      "file_id": "F000029",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_12_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -315,7 +351,7 @@
       "exists": true
     },
     {
-      "file_id": "F000027",
+      "file_id": "F000030",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_13_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -327,7 +363,7 @@
       "exists": true
     },
     {
-      "file_id": "F000028",
+      "file_id": "F000031",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/experiment_14_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -339,7 +375,7 @@
       "exists": true
     },
     {
-      "file_id": "F000029",
+      "file_id": "F000032",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_all_tables_long.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -351,7 +387,7 @@
       "exists": true
     },
     {
-      "file_id": "F000030",
+      "file_id": "F000033",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_all_tables_wide.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -363,7 +399,7 @@
       "exists": true
     },
     {
-      "file_id": "F000031",
+      "file_id": "F000034",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_genotype_level_model_ready.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -375,7 +411,7 @@
       "exists": true
     },
     {
-      "file_id": "F000032",
+      "file_id": "F000035",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_narrative_info.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -387,7 +423,7 @@
       "exists": true
     },
     {
-      "file_id": "F000033",
+      "file_id": "F000036",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_source_text_by_page.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -399,7 +435,7 @@
       "exists": true
     },
     {
-      "file_id": "F000034",
+      "file_id": "F000037",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_source_text_lines.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -411,7 +447,7 @@
       "exists": true
     },
     {
-      "file_id": "F000035",
+      "file_id": "F000038",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_summary_statistics.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -423,7 +459,7 @@
       "exists": true
     },
     {
-      "file_id": "F000036",
+      "file_id": "F000039",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_2022_23_validation.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -435,7 +471,7 @@
       "exists": true
     },
     {
-      "file_id": "F000037",
+      "file_id": "F000040",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/maize_rabi_experiment_metadata.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -447,7 +483,7 @@
       "exists": true
     },
     {
-      "file_id": "F000038",
+      "file_id": "F000041",
       "path": "01_DIGITIZATION/Rabi_Yield_2022_23/MANIFEST.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -459,7 +495,7 @@
       "exists": true
     },
     {
-      "file_id": "F000039",
+      "file_id": "F000042",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_CIMMYT_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -471,7 +507,7 @@
       "exists": true
     },
     {
-      "file_id": "F000040",
+      "file_id": "F000043",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_CRPAB_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -483,7 +519,7 @@
       "exists": true
     },
     {
-      "file_id": "F000041",
+      "file_id": "F000044",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_IIMR-WNC_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -495,7 +531,7 @@
       "exists": true
     },
     {
-      "file_id": "F000042",
+      "file_id": "F000045",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_all_digitized_CSVs.zip",
       "extension": ".zip",
       "stage": "01_DIGITIZATION",
@@ -507,7 +543,7 @@
       "exists": true
     },
     {
-      "file_id": "F000043",
+      "file_id": "F000046",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_all_tables_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -519,7 +555,7 @@
       "exists": true
     },
     {
-      "file_id": "F000044",
+      "file_id": "F000047",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_digitization_notes.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -531,7 +567,7 @@
       "exists": true
     },
     {
-      "file_id": "F000045",
+      "file_id": "F000048",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_experiment_metadata.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -543,7 +579,7 @@
       "exists": true
     },
     {
-      "file_id": "F000046",
+      "file_id": "F000049",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_full_digitization_flat.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -555,7 +591,7 @@
       "exists": true
     },
     {
-      "file_id": "F000047",
+      "file_id": "F000050",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_source_discrepancies.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -567,7 +603,7 @@
       "exists": true
     },
     {
-      "file_id": "F000048",
+      "file_id": "F000051",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_maize_table_validation_summary.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -579,7 +615,7 @@
       "exists": true
     },
     {
-      "file_id": "F000049",
+      "file_id": "F000052",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_MPT-1_1099__digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -591,7 +627,7 @@
       "exists": true
     },
     {
-      "file_id": "F000050",
+      "file_id": "F000053",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_MPT-2_1098__digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -603,7 +639,7 @@
       "exists": true
     },
     {
-      "file_id": "F000051",
+      "file_id": "F000054",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_MPT-3_1100__digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -615,7 +651,7 @@
       "exists": true
     },
     {
-      "file_id": "F000052",
+      "file_id": "F000055",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_Station_Hybrids_and_Parents_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -627,7 +663,7 @@
       "exists": true
     },
     {
-      "file_id": "F000053",
+      "file_id": "F000056",
       "path": "01_DIGITIZATION/SDM_Rabi_2022_23/SDM_Station_Inbred_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -639,7 +675,7 @@
       "exists": true
     },
     {
-      "file_id": "F000054",
+      "file_id": "F000057",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/Maize_Turcicum_Leaf_Blight_Digitized.xlsx",
       "extension": ".xlsx",
       "stage": "01_DIGITIZATION",
@@ -651,7 +687,7 @@
       "exists": true
     },
     {
-      "file_id": "F000055",
+      "file_id": "F000058",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/MPT-1-1099_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -663,7 +699,7 @@
       "exists": true
     },
     {
-      "file_id": "F000056",
+      "file_id": "F000059",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/MPT-2-1098_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -675,7 +711,7 @@
       "exists": true
     },
     {
-      "file_id": "F000057",
+      "file_id": "F000060",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/MPT-3-1100_digitized.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -687,7 +723,7 @@
       "exists": true
     },
     {
-      "file_id": "F000058",
+      "file_id": "F000061",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/TLB_digitized_preview.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -699,7 +735,7 @@
       "exists": true
     },
     {
-      "file_id": "F000059",
+      "file_id": "F000062",
       "path": "01_DIGITIZATION/TLB_Rabi_2022_23/TLB_maize_digitized_all_results.csv",
       "extension": ".csv",
       "stage": "01_DIGITIZATION",
@@ -711,7 +747,7 @@
       "exists": true
     },
     {
-      "file_id": "F000060",
+      "file_id": "F000063",
       "path": "01_DIGITIZATION/Working_Renders/page11_right.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -723,7 +759,7 @@
       "exists": true
     },
     {
-      "file_id": "F000061",
+      "file_id": "F000064",
       "path": "01_DIGITIZATION/Working_Renders/page11_rot2.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -735,7 +771,7 @@
       "exists": true
     },
     {
-      "file_id": "F000062",
+      "file_id": "F000065",
       "path": "01_DIGITIZATION/Working_Renders/page11_rot_crop.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -747,7 +783,7 @@
       "exists": true
     },
     {
-      "file_id": "F000063",
+      "file_id": "F000066",
       "path": "01_DIGITIZATION/Working_Renders/page12_right2.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -759,7 +795,7 @@
       "exists": true
     },
     {
-      "file_id": "F000064",
+      "file_id": "F000067",
       "path": "01_DIGITIZATION/Working_Renders/page12_rot.png",
       "extension": ".png",
       "stage": "01_DIGITIZATION",
@@ -771,7 +807,7 @@
       "exists": true
     },
     {
-      "file_id": "F000065",
+      "file_id": "F000068",
       "path": "02_MASTER_DATA/00_MANIFEST.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -783,7 +819,7 @@
       "exists": true
     },
     {
-      "file_id": "F000066",
+      "file_id": "F000069",
       "path": "02_MASTER_DATA/01_documents_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -795,7 +831,7 @@
       "exists": true
     },
     {
-      "file_id": "F000067",
+      "file_id": "F000070",
       "path": "02_MASTER_DATA/02_experiments_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -807,7 +843,7 @@
       "exists": true
     },
     {
-      "file_id": "F000068",
+      "file_id": "F000071",
       "path": "02_MASTER_DATA/03_observations_long_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -819,7 +855,7 @@
       "exists": true
     },
     {
-      "file_id": "F000069",
+      "file_id": "F000072",
       "path": "02_MASTER_DATA/04_observations_wide_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -831,7 +867,7 @@
       "exists": true
     },
     {
-      "file_id": "F000070",
+      "file_id": "F000073",
       "path": "02_MASTER_DATA/05_genotype_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -843,7 +879,7 @@
       "exists": true
     },
     {
-      "file_id": "F000071",
+      "file_id": "F000074",
       "path": "02_MASTER_DATA/06_annual_report_facts.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -855,7 +891,7 @@
       "exists": true
     },
     {
-      "file_id": "F000072",
+      "file_id": "F000075",
       "path": "02_MASTER_DATA/07_weather_monthly_2023.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -867,7 +903,7 @@
       "exists": true
     },
     {
-      "file_id": "F000073",
+      "file_id": "F000076",
       "path": "02_MASTER_DATA/08_karnataka_maize_5year.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -879,7 +915,7 @@
       "exists": true
     },
     {
-      "file_id": "F000074",
+      "file_id": "F000077",
       "path": "02_MASTER_DATA/09_drought_district_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -891,7 +927,7 @@
       "exists": true
     },
     {
-      "file_id": "F000075",
+      "file_id": "F000078",
       "path": "02_MASTER_DATA/10_staff_position_master.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -903,7 +939,7 @@
       "exists": true
     },
     {
-      "file_id": "F000076",
+      "file_id": "F000079",
       "path": "02_MASTER_DATA/11_budget_and_program_utilization.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -915,7 +951,7 @@
       "exists": true
     },
     {
-      "file_id": "F000077",
+      "file_id": "F000080",
       "path": "02_MASTER_DATA/12_source_text_by_page_all_pdfs.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -927,7 +963,7 @@
       "exists": true
     },
     {
-      "file_id": "F000078",
+      "file_id": "F000081",
       "path": "02_MASTER_DATA/13_data_quality_flags.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -939,7 +975,7 @@
       "exists": true
     },
     {
-      "file_id": "F000079",
+      "file_id": "F000082",
       "path": "02_MASTER_DATA/14_DATA_DICTIONARY.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -951,7 +987,7 @@
       "exists": true
     },
     {
-      "file_id": "F000080",
+      "file_id": "F000083",
       "path": "02_MASTER_DATA/MASTER_MAIZE_ALL_DATA.csv",
       "extension": ".csv",
       "stage": "02_MASTER_DATA",
@@ -963,7 +999,7 @@
       "exists": true
     },
     {
-      "file_id": "F000081",
+      "file_id": "F000084",
       "path": "03_VALIDATION/DUPLICATE_REVIEW.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -975,7 +1011,7 @@
       "exists": true
     },
     {
-      "file_id": "F000082",
+      "file_id": "F000085",
       "path": "03_VALIDATION/GENOTYPE_NAME_MATCH_CANDIDATES.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -987,7 +1023,7 @@
       "exists": true
     },
     {
-      "file_id": "F000083",
+      "file_id": "F000086",
       "path": "03_VALIDATION/MASTER_MAIZE_EXACT_DEDUP_CANDIDATE.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -999,7 +1035,7 @@
       "exists": true
     },
     {
-      "file_id": "F000084",
+      "file_id": "F000087",
       "path": "03_VALIDATION/MASTER_MAIZE_VALIDATED.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -1011,7 +1047,7 @@
       "exists": true
     },
     {
-      "file_id": "F000085",
+      "file_id": "F000088",
       "path": "03_VALIDATION/ML_FILTER_RECOMMENDATIONS.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -1023,7 +1059,7 @@
       "exists": true
     },
     {
-      "file_id": "F000086",
+      "file_id": "F000089",
       "path": "03_VALIDATION/VALIDATION_ISSUES.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -1035,7 +1071,7 @@
       "exists": true
     },
     {
-      "file_id": "F000087",
+      "file_id": "F000090",
       "path": "03_VALIDATION/VALIDATION_SUMMARY.csv",
       "extension": ".csv",
       "stage": "03_VALIDATION",
@@ -1047,7 +1083,7 @@
       "exists": true
     },
     {
-      "file_id": "F000088",
+      "file_id": "F000091",
       "path": "04_NORMALIZATION/GENOTYPE_ALIASES.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1059,7 +1095,7 @@
       "exists": true
     },
     {
-      "file_id": "F000089",
+      "file_id": "F000092",
       "path": "04_NORMALIZATION/GENOTYPE_MASTER.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1071,7 +1107,7 @@
       "exists": true
     },
     {
-      "file_id": "F000090",
+      "file_id": "F000093",
       "path": "04_NORMALIZATION/NORMALIZATION_REVIEW_QUEUE.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1083,7 +1119,7 @@
       "exists": true
     },
     {
-      "file_id": "F000091",
+      "file_id": "F000094",
       "path": "04_NORMALIZATION/NORMALIZATION_SUMMARY.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1095,7 +1131,7 @@
       "exists": true
     },
     {
-      "file_id": "F000092",
+      "file_id": "F000095",
       "path": "04_NORMALIZATION/STANDARDIZED_OBSERVATIONS.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1107,7 +1143,7 @@
       "exists": true
     },
     {
-      "file_id": "F000093",
+      "file_id": "F000096",
       "path": "04_NORMALIZATION/TRAIT_ALIASES.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1119,7 +1155,7 @@
       "exists": true
     },
     {
-      "file_id": "F000094",
+      "file_id": "F000097",
       "path": "04_NORMALIZATION/TRAIT_MASTER.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1131,7 +1167,7 @@
       "exists": true
     },
     {
-      "file_id": "F000095",
+      "file_id": "F000098",
       "path": "04_NORMALIZATION/UNIT_CONVERSION_RULES.csv",
       "extension": ".csv",
       "stage": "04_NORMALIZATION",
@@ -1143,7 +1179,7 @@
       "exists": true
     },
     {
-      "file_id": "F000096",
+      "file_id": "F000099",
       "path": "05_ANALYSIS_MASTER/ANALYSIS_MASTER_CONFLICTS.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1155,7 +1191,7 @@
       "exists": true
     },
     {
-      "file_id": "F000097",
+      "file_id": "F000100",
       "path": "05_ANALYSIS_MASTER/ANALYSIS_MASTER_SUMMARY.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1167,7 +1203,7 @@
       "exists": true
     },
     {
-      "file_id": "F000098",
+      "file_id": "F000101",
       "path": "05_ANALYSIS_MASTER/DATASET_INVENTORY.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1179,7 +1215,7 @@
       "exists": true
     },
     {
-      "file_id": "F000099",
+      "file_id": "F000102",
       "path": "05_ANALYSIS_MASTER/MAIZE_ANALYSIS_MASTER.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1191,7 +1227,7 @@
       "exists": true
     },
     {
-      "file_id": "F000100",
+      "file_id": "F000103",
       "path": "05_ANALYSIS_MASTER/MAIZE_ANALYSIS_MASTER_LONG.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1203,7 +1239,7 @@
       "exists": true
     },
     {
-      "file_id": "F000101",
+      "file_id": "F000104",
       "path": "05_ANALYSIS_MASTER/ML_SDM_CANDIDATE.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1215,7 +1251,7 @@
       "exists": true
     },
     {
-      "file_id": "F000102",
+      "file_id": "F000105",
       "path": "05_ANALYSIS_MASTER/ML_TLB_CANDIDATE.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1227,7 +1263,7 @@
       "exists": true
     },
     {
-      "file_id": "F000103",
+      "file_id": "F000106",
       "path": "05_ANALYSIS_MASTER/ML_YIELD_CANDIDATE.csv",
       "extension": ".csv",
       "stage": "05_ANALYSIS_MASTER",
@@ -1239,7 +1275,7 @@
       "exists": true
     },
     {
-      "file_id": "F000104",
+      "file_id": "F000107",
       "path": "05_ANALYSIS_MASTER/README.txt",
       "extension": ".txt",
       "stage": "05_ANALYSIS_MASTER",
@@ -1251,7 +1287,7 @@
       "exists": true
     },
     {
-      "file_id": "F000105",
+      "file_id": "F000108",
       "path": "06_ML_DATASETS/ML_DATASET_SUMMARY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1263,7 +1299,7 @@
       "exists": true
     },
     {
-      "file_id": "F000106",
+      "file_id": "F000109",
       "path": "06_ML_DATASETS/ML_FEATURE_DICTIONARY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1275,7 +1311,7 @@
       "exists": true
     },
     {
-      "file_id": "F000107",
+      "file_id": "F000110",
       "path": "06_ML_DATASETS/ML_GROUP_LEAKAGE_CHECK.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1287,7 +1323,7 @@
       "exists": true
     },
     {
-      "file_id": "F000108",
+      "file_id": "F000111",
       "path": "06_ML_DATASETS/ML_MULTI_TRAIT_EXPLORATORY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1299,7 +1335,7 @@
       "exists": true
     },
     {
-      "file_id": "F000109",
+      "file_id": "F000112",
       "path": "06_ML_DATASETS/ML_SDM_CLASSIFICATION_READY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1311,7 +1347,7 @@
       "exists": true
     },
     {
-      "file_id": "F000110",
+      "file_id": "F000113",
       "path": "06_ML_DATASETS/ML_SDM_READY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1323,7 +1359,7 @@
       "exists": true
     },
     {
-      "file_id": "F000111",
+      "file_id": "F000114",
       "path": "06_ML_DATASETS/ML_SDM_test.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1335,7 +1371,7 @@
       "exists": true
     },
     {
-      "file_id": "F000112",
+      "file_id": "F000115",
       "path": "06_ML_DATASETS/ML_SDM_train.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1347,7 +1383,7 @@
       "exists": true
     },
     {
-      "file_id": "F000113",
+      "file_id": "F000116",
       "path": "06_ML_DATASETS/ML_SDM_validation.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1359,7 +1395,7 @@
       "exists": true
     },
     {
-      "file_id": "F000114",
+      "file_id": "F000117",
       "path": "06_ML_DATASETS/ML_TLB_CLASSIFICATION_READY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1371,7 +1407,7 @@
       "exists": true
     },
     {
-      "file_id": "F000115",
+      "file_id": "F000118",
       "path": "06_ML_DATASETS/ML_TLB_READY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1383,7 +1419,7 @@
       "exists": true
     },
     {
-      "file_id": "F000116",
+      "file_id": "F000119",
       "path": "06_ML_DATASETS/ML_TLB_test.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1395,7 +1431,7 @@
       "exists": true
     },
     {
-      "file_id": "F000117",
+      "file_id": "F000120",
       "path": "06_ML_DATASETS/ML_TLB_train.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1407,7 +1443,7 @@
       "exists": true
     },
     {
-      "file_id": "F000118",
+      "file_id": "F000121",
       "path": "06_ML_DATASETS/ML_TLB_validation.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1419,7 +1455,7 @@
       "exists": true
     },
     {
-      "file_id": "F000119",
+      "file_id": "F000122",
       "path": "06_ML_DATASETS/ML_YIELD_READY.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1431,7 +1467,7 @@
       "exists": true
     },
     {
-      "file_id": "F000120",
+      "file_id": "F000123",
       "path": "06_ML_DATASETS/ML_YIELD_test.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1443,7 +1479,7 @@
       "exists": true
     },
     {
-      "file_id": "F000121",
+      "file_id": "F000124",
       "path": "06_ML_DATASETS/ML_YIELD_train.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1455,7 +1491,7 @@
       "exists": true
     },
     {
-      "file_id": "F000122",
+      "file_id": "F000125",
       "path": "06_ML_DATASETS/ML_YIELD_validation.csv",
       "extension": ".csv",
       "stage": "06_ML_DATASETS",
@@ -1467,7 +1503,7 @@
       "exists": true
     },
     {
-      "file_id": "F000123",
+      "file_id": "F000126",
       "path": "06_ML_DATASETS/README.txt",
       "extension": ".txt",
       "stage": "06_ML_DATASETS",
@@ -1479,7 +1515,7 @@
       "exists": true
     },
     {
-      "file_id": "F000124",
+      "file_id": "F000127",
       "path": "07_MODELING/00_MODEL_READINESS_AUDIT/MODEL_READINESS_FINDINGS.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1491,7 +1527,7 @@
       "exists": true
     },
     {
-      "file_id": "F000125",
+      "file_id": "F000128",
       "path": "07_MODELING/00_MODEL_READINESS_AUDIT/MODEL_READINESS_SUMMARY.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1503,7 +1539,7 @@
       "exists": true
     },
     {
-      "file_id": "F000126",
+      "file_id": "F000129",
       "path": "07_MODELING/00_MODEL_READINESS_AUDIT/MODELING_ROADMAP.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1515,7 +1551,7 @@
       "exists": true
     },
     {
-      "file_id": "F000127",
+      "file_id": "F000130",
       "path": "07_MODELING/00_MODEL_READINESS_AUDIT/README.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1527,7 +1563,7 @@
       "exists": true
     },
     {
-      "file_id": "F000128",
+      "file_id": "F000131",
       "path": "07_MODELING/00_MODEL_READINESS_AUDIT/YIELD_TARGET_UNIT_AUDIT.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1539,7 +1575,7 @@
       "exists": true
     },
     {
-      "file_id": "F000129",
+      "file_id": "F000132",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/FEATURE_IMPORTANCE_early_traits.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1551,7 +1587,7 @@
       "exists": true
     },
     {
-      "file_id": "F000130",
+      "file_id": "F000133",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/FEATURE_IMPORTANCE_extended_traits_with_shelling.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1563,7 +1599,7 @@
       "exists": true
     },
     {
-      "file_id": "F000131",
+      "file_id": "F000134",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/README.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1575,7 +1611,7 @@
       "exists": true
     },
     {
-      "file_id": "F000132",
+      "file_id": "F000135",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/requirements.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1587,7 +1623,7 @@
       "exists": true
     },
     {
-      "file_id": "F000133",
+      "file_id": "F000136",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_BASELINE_DATA_PROFILE.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1599,7 +1635,7 @@
       "exists": true
     },
     {
-      "file_id": "F000134",
+      "file_id": "F000137",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/yield_early_traits_XGBoost.joblib",
       "extension": ".joblib",
       "stage": "07_MODELING",
@@ -1611,7 +1647,7 @@
       "exists": true
     },
     {
-      "file_id": "F000135",
+      "file_id": "F000138",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/yield_extended_traits_with_shelling_XGBoost.joblib",
       "extension": ".joblib",
       "stage": "07_MODELING",
@@ -1623,7 +1659,7 @@
       "exists": true
     },
     {
-      "file_id": "F000136",
+      "file_id": "F000139",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_GROUP_SPLIT_AUDIT.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1635,7 +1671,7 @@
       "exists": true
     },
     {
-      "file_id": "F000137",
+      "file_id": "F000140",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_TEST_PREDICTIONS_early_traits.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1647,7 +1683,7 @@
       "exists": true
     },
     {
-      "file_id": "F000138",
+      "file_id": "F000141",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_TEST_PREDICTIONS_extended_traits_with_shelling.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1659,7 +1695,7 @@
       "exists": true
     },
     {
-      "file_id": "F000139",
+      "file_id": "F000142",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_VALIDATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1671,7 +1707,7 @@
       "exists": true
     },
     {
-      "file_id": "F000140",
+      "file_id": "F000143",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_VALIDATION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1683,7 +1719,7 @@
       "exists": true
     },
     {
-      "file_id": "F000141",
+      "file_id": "F000144",
       "path": "07_MODELING/01_YIELD_BASELINE_DIAGNOSTIC/YIELD_WINNER_SUMMARY.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1695,7 +1731,7 @@
       "exists": true
     },
     {
-      "file_id": "F000142",
+      "file_id": "F000145",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/ML_YIELD_CORRECTED_MODEL_READY.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1707,7 +1743,7 @@
       "exists": true
     },
     {
-      "file_id": "F000143",
+      "file_id": "F000146",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/ML_YIELD_CORRECTED_test.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1719,7 +1755,7 @@
       "exists": true
     },
     {
-      "file_id": "F000144",
+      "file_id": "F000147",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/ML_YIELD_CORRECTED_train.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1731,7 +1767,7 @@
       "exists": true
     },
     {
-      "file_id": "F000145",
+      "file_id": "F000148",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/ML_YIELD_CORRECTED_validation.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1743,7 +1779,7 @@
       "exists": true
     },
     {
-      "file_id": "F000146",
+      "file_id": "F000149",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/README.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1755,7 +1791,7 @@
       "exists": true
     },
     {
-      "file_id": "F000147",
+      "file_id": "F000150",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/requirements.txt",
       "extension": ".txt",
       "stage": "07_MODELING",
@@ -1767,7 +1803,7 @@
       "exists": true
     },
     {
-      "file_id": "F000148",
+      "file_id": "F000151",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_CORRECTED_DATA_PROFILE.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1779,7 +1815,7 @@
       "exists": true
     },
     {
-      "file_id": "F000149",
+      "file_id": "F000152",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/yield_early_traits_DummyMean.joblib",
       "extension": ".joblib",
       "stage": "07_MODELING",
@@ -1791,7 +1827,7 @@
       "exists": true
     },
     {
-      "file_id": "F000150",
+      "file_id": "F000153",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/yield_extended_traits_with_shelling_DummyMean.joblib",
       "extension": ".joblib",
       "stage": "07_MODELING",
@@ -1803,7 +1839,7 @@
       "exists": true
     },
     {
-      "file_id": "F000151",
+      "file_id": "F000154",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_GROUP_SPLIT_AUDIT.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1815,7 +1851,7 @@
       "exists": true
     },
     {
-      "file_id": "F000152",
+      "file_id": "F000155",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_TEST_PREDICTIONS_early_traits.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1827,7 +1863,7 @@
       "exists": true
     },
     {
-      "file_id": "F000153",
+      "file_id": "F000156",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_TEST_PREDICTIONS_extended_traits_with_shelling.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1839,7 +1875,7 @@
       "exists": true
     },
     {
-      "file_id": "F000154",
+      "file_id": "F000157",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_UNIT_CORRECTION_AUDIT.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1851,7 +1887,7 @@
       "exists": true
     },
     {
-      "file_id": "F000155",
+      "file_id": "F000158",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_VALIDATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1863,7 +1899,7 @@
       "exists": true
     },
     {
-      "file_id": "F000156",
+      "file_id": "F000159",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_VALIDATION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1875,7 +1911,7 @@
       "exists": true
     },
     {
-      "file_id": "F000157",
+      "file_id": "F000160",
       "path": "07_MODELING/02_YIELD_BASELINE_CORRECTED/YIELD_WINNER_SUMMARY.csv",
       "extension": ".csv",
       "stage": "07_MODELING",
@@ -1887,7 +1923,7 @@
       "exists": true
     },
     {
-      "file_id": "F000158",
+      "file_id": "F000161",
       "path": "07_STAGE_ARCHIVES/maize_analysis_master_outputs.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1899,7 +1935,7 @@
       "exists": true
     },
     {
-      "file_id": "F000159",
+      "file_id": "F000162",
       "path": "07_STAGE_ARCHIVES/maize_master_data_all_csvs.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1911,7 +1947,7 @@
       "exists": true
     },
     {
-      "file_id": "F000160",
+      "file_id": "F000163",
       "path": "07_STAGE_ARCHIVES/maize_master_validation_outputs.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1923,7 +1959,7 @@
       "exists": true
     },
     {
-      "file_id": "F000161",
+      "file_id": "F000164",
       "path": "07_STAGE_ARCHIVES/maize_ml_datasets.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1935,7 +1971,7 @@
       "exists": true
     },
     {
-      "file_id": "F000162",
+      "file_id": "F000165",
       "path": "07_STAGE_ARCHIVES/maize_normalized_data.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1947,7 +1983,7 @@
       "exists": true
     },
     {
-      "file_id": "F000163",
+      "file_id": "F000166",
       "path": "07_STAGE_ARCHIVES/maize_rabi_yield_digitized_all_csvs.zip",
       "extension": ".zip",
       "stage": "07_STAGE_ARCHIVES",
@@ -1959,7 +1995,7 @@
       "exists": true
     },
     {
-      "file_id": "F000164",
+      "file_id": "F000167",
       "path": "08_AUTOMATED_PIPELINE/config/pipeline_config.json",
       "extension": ".json",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -1971,7 +2007,7 @@
       "exists": true
     },
     {
-      "file_id": "F000165",
+      "file_id": "F000168",
       "path": "08_AUTOMATED_PIPELINE/config/WEATHER_DISEASE_LINKED_TEMPLATE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -1983,7 +2019,7 @@
       "exists": true
     },
     {
-      "file_id": "F000166",
+      "file_id": "F000169",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_1_20260929_224334.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -1995,7 +2031,7 @@
       "exists": true
     },
     {
-      "file_id": "F000167",
+      "file_id": "F000170",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_2_20260929_224335.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2007,7 +2043,7 @@
       "exists": true
     },
     {
-      "file_id": "F000168",
+      "file_id": "F000171",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_2_20260929_224639.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2019,7 +2055,7 @@
       "exists": true
     },
     {
-      "file_id": "F000169",
+      "file_id": "F000172",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_3_20260929_224835.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2031,7 +2067,7 @@
       "exists": true
     },
     {
-      "file_id": "F000170",
+      "file_id": "F000173",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_4_20260929_225006.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2043,7 +2079,7 @@
       "exists": true
     },
     {
-      "file_id": "F000171",
+      "file_id": "F000174",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_5_20260929_225059.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2055,7 +2091,7 @@
       "exists": true
     },
     {
-      "file_id": "F000172",
+      "file_id": "F000175",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_6_20260929_225205.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2067,7 +2103,7 @@
       "exists": true
     },
     {
-      "file_id": "F000173",
+      "file_id": "F000176",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_7_20260929_225302.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2079,7 +2115,7 @@
       "exists": true
     },
     {
-      "file_id": "F000174",
+      "file_id": "F000177",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_8_20260929_225334.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2091,7 +2127,7 @@
       "exists": true
     },
     {
-      "file_id": "F000175",
+      "file_id": "F000178",
       "path": "08_AUTOMATED_PIPELINE/logs/stage_9_20260929_225414.log",
       "extension": ".log",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2103,7 +2139,7 @@
       "exists": true
     },
     {
-      "file_id": "F000176",
+      "file_id": "F000179",
       "path": "08_AUTOMATED_PIPELINE/models/sdm_tuned_extratrees.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2115,7 +2151,7 @@
       "exists": true
     },
     {
-      "file_id": "F000177",
+      "file_id": "F000180",
       "path": "08_AUTOMATED_PIPELINE/models/sdm_tuned_random_forest_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2127,7 +2163,7 @@
       "exists": true
     },
     {
-      "file_id": "F000178",
+      "file_id": "F000181",
       "path": "08_AUTOMATED_PIPELINE/models/tlb_tuned_extratrees.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2139,7 +2175,7 @@
       "exists": true
     },
     {
-      "file_id": "F000179",
+      "file_id": "F000182",
       "path": "08_AUTOMATED_PIPELINE/models/tlb_tuned_random_forest_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2151,7 +2187,7 @@
       "exists": true
     },
     {
-      "file_id": "F000180",
+      "file_id": "F000183",
       "path": "08_AUTOMATED_PIPELINE/models/yield_tuned_random_forest.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2163,7 +2199,7 @@
       "exists": true
     },
     {
-      "file_id": "F000181",
+      "file_id": "F000184",
       "path": "08_AUTOMATED_PIPELINE/outputs/01_READINESS/MODEL_READINESS_FINDINGS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2175,7 +2211,7 @@
       "exists": true
     },
     {
-      "file_id": "F000182",
+      "file_id": "F000185",
       "path": "08_AUTOMATED_PIPELINE/outputs/01_READINESS/README.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2187,7 +2223,7 @@
       "exists": true
     },
     {
-      "file_id": "F000183",
+      "file_id": "F000186",
       "path": "08_AUTOMATED_PIPELINE/outputs/01_READINESS/REQUIRED_INPUTS_AUDIT.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2199,7 +2235,7 @@
       "exists": true
     },
     {
-      "file_id": "F000184",
+      "file_id": "F000187",
       "path": "08_AUTOMATED_PIPELINE/outputs/01_READINESS/YIELD_UNIT_AUDIT.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2211,7 +2247,7 @@
       "exists": true
     },
     {
-      "file_id": "F000185",
+      "file_id": "F000188",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/ML_YIELD_PIPELINE_READY.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2223,7 +2259,7 @@
       "exists": true
     },
     {
-      "file_id": "F000186",
+      "file_id": "F000189",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/ML_YIELD_test.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2235,7 +2271,7 @@
       "exists": true
     },
     {
-      "file_id": "F000187",
+      "file_id": "F000190",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/ML_YIELD_train.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2247,7 +2283,7 @@
       "exists": true
     },
     {
-      "file_id": "F000188",
+      "file_id": "F000191",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/ML_YIELD_validation.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2259,7 +2295,7 @@
       "exists": true
     },
     {
-      "file_id": "F000189",
+      "file_id": "F000192",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/README.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2271,7 +2307,7 @@
       "exists": true
     },
     {
-      "file_id": "F000190",
+      "file_id": "F000193",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/YIELD_BASELINE_SELECTED.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2283,7 +2319,7 @@
       "exists": true
     },
     {
-      "file_id": "F000191",
+      "file_id": "F000194",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_DummyMean.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2295,7 +2331,7 @@
       "exists": true
     },
     {
-      "file_id": "F000192",
+      "file_id": "F000195",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_ExtraTrees.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2307,7 +2343,7 @@
       "exists": true
     },
     {
-      "file_id": "F000193",
+      "file_id": "F000196",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_GradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2319,7 +2355,7 @@
       "exists": true
     },
     {
-      "file_id": "F000194",
+      "file_id": "F000197",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_HistGradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2331,7 +2367,7 @@
       "exists": true
     },
     {
-      "file_id": "F000195",
+      "file_id": "F000198",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/YIELD_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2343,7 +2379,7 @@
       "exists": true
     },
     {
-      "file_id": "F000196",
+      "file_id": "F000199",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_RandomForest.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2355,7 +2391,7 @@
       "exists": true
     },
     {
-      "file_id": "F000197",
+      "file_id": "F000200",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_Ridge.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2367,7 +2403,7 @@
       "exists": true
     },
     {
-      "file_id": "F000198",
+      "file_id": "F000201",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/YIELD_TEST_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2379,7 +2415,7 @@
       "exists": true
     },
     {
-      "file_id": "F000199",
+      "file_id": "F000202",
       "path": "08_AUTOMATED_PIPELINE/outputs/02_YIELD_BASELINE/yield_XGBoost.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2391,7 +2427,7 @@
       "exists": true
     },
     {
-      "file_id": "F000200",
+      "file_id": "F000203",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/README.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2403,7 +2439,7 @@
       "exists": true
     },
     {
-      "file_id": "F000201",
+      "file_id": "F000204",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_CLASSIFICATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2415,7 +2451,7 @@
       "exists": true
     },
     {
-      "file_id": "F000202",
+      "file_id": "F000205",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_DummyMean.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2427,7 +2463,7 @@
       "exists": true
     },
     {
-      "file_id": "F000203",
+      "file_id": "F000206",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_DummyMean_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2439,7 +2475,7 @@
       "exists": true
     },
     {
-      "file_id": "F000204",
+      "file_id": "F000207",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_ExtraTrees.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2451,7 +2487,7 @@
       "exists": true
     },
     {
-      "file_id": "F000205",
+      "file_id": "F000208",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_ExtraTrees_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2463,7 +2499,7 @@
       "exists": true
     },
     {
-      "file_id": "F000206",
+      "file_id": "F000209",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_ExtraTrees_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2475,7 +2511,7 @@
       "exists": true
     },
     {
-      "file_id": "F000207",
+      "file_id": "F000210",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_GradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2487,7 +2523,7 @@
       "exists": true
     },
     {
-      "file_id": "F000208",
+      "file_id": "F000211",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_GradientBoosting_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2499,7 +2535,7 @@
       "exists": true
     },
     {
-      "file_id": "F000209",
+      "file_id": "F000212",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_HistGradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2511,7 +2547,7 @@
       "exists": true
     },
     {
-      "file_id": "F000210",
+      "file_id": "F000213",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_HistGradientBoosting_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2523,7 +2559,7 @@
       "exists": true
     },
     {
-      "file_id": "F000211",
+      "file_id": "F000214",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_HistGradientBoosting_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2535,7 +2571,7 @@
       "exists": true
     },
     {
-      "file_id": "F000212",
+      "file_id": "F000215",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_LINK_AUDIT.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2547,7 +2583,7 @@
       "exists": true
     },
     {
-      "file_id": "F000213",
+      "file_id": "F000216",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_LogisticRegression_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2559,7 +2595,7 @@
       "exists": true
     },
     {
-      "file_id": "F000214",
+      "file_id": "F000217",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_RandomForest.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2571,7 +2607,7 @@
       "exists": true
     },
     {
-      "file_id": "F000215",
+      "file_id": "F000218",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_RandomForest_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2583,7 +2619,7 @@
       "exists": true
     },
     {
-      "file_id": "F000216",
+      "file_id": "F000219",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_RandomForest_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2595,7 +2631,7 @@
       "exists": true
     },
     {
-      "file_id": "F000217",
+      "file_id": "F000220",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_REGRESSION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2607,7 +2643,7 @@
       "exists": true
     },
     {
-      "file_id": "F000218",
+      "file_id": "F000221",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_REGRESSION_READY.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2619,7 +2655,7 @@
       "exists": true
     },
     {
-      "file_id": "F000219",
+      "file_id": "F000222",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_Ridge.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2631,7 +2667,7 @@
       "exists": true
     },
     {
-      "file_id": "F000220",
+      "file_id": "F000223",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_Ridge_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2643,7 +2679,7 @@
       "exists": true
     },
     {
-      "file_id": "F000221",
+      "file_id": "F000224",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_SVM_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2655,7 +2691,7 @@
       "exists": true
     },
     {
-      "file_id": "F000222",
+      "file_id": "F000225",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_test.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2667,7 +2703,7 @@
       "exists": true
     },
     {
-      "file_id": "F000223",
+      "file_id": "F000226",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_train.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2679,7 +2715,7 @@
       "exists": true
     },
     {
-      "file_id": "F000224",
+      "file_id": "F000227",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_validation.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2691,7 +2727,7 @@
       "exists": true
     },
     {
-      "file_id": "F000225",
+      "file_id": "F000228",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_XGBoost.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2703,7 +2739,7 @@
       "exists": true
     },
     {
-      "file_id": "F000226",
+      "file_id": "F000229",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/SDM_XGBoost_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2715,7 +2751,7 @@
       "exists": true
     },
     {
-      "file_id": "F000227",
+      "file_id": "F000230",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_CLASSIFICATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2727,7 +2763,7 @@
       "exists": true
     },
     {
-      "file_id": "F000228",
+      "file_id": "F000231",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_DummyMean.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2739,7 +2775,7 @@
       "exists": true
     },
     {
-      "file_id": "F000229",
+      "file_id": "F000232",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_DummyMean_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2751,7 +2787,7 @@
       "exists": true
     },
     {
-      "file_id": "F000230",
+      "file_id": "F000233",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_ExtraTrees.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2763,7 +2799,7 @@
       "exists": true
     },
     {
-      "file_id": "F000231",
+      "file_id": "F000234",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_ExtraTrees_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2775,7 +2811,7 @@
       "exists": true
     },
     {
-      "file_id": "F000232",
+      "file_id": "F000235",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_ExtraTrees_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2787,7 +2823,7 @@
       "exists": true
     },
     {
-      "file_id": "F000233",
+      "file_id": "F000236",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_GradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2799,7 +2835,7 @@
       "exists": true
     },
     {
-      "file_id": "F000234",
+      "file_id": "F000237",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_GradientBoosting_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2811,7 +2847,7 @@
       "exists": true
     },
     {
-      "file_id": "F000235",
+      "file_id": "F000238",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_HistGradientBoosting.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2823,7 +2859,7 @@
       "exists": true
     },
     {
-      "file_id": "F000236",
+      "file_id": "F000239",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_HistGradientBoosting_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2835,7 +2871,7 @@
       "exists": true
     },
     {
-      "file_id": "F000237",
+      "file_id": "F000240",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_HistGradientBoosting_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2847,7 +2883,7 @@
       "exists": true
     },
     {
-      "file_id": "F000238",
+      "file_id": "F000241",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_LINK_AUDIT.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2859,7 +2895,7 @@
       "exists": true
     },
     {
-      "file_id": "F000239",
+      "file_id": "F000242",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_LogisticRegression_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2871,7 +2907,7 @@
       "exists": true
     },
     {
-      "file_id": "F000240",
+      "file_id": "F000243",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_RandomForest.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2883,7 +2919,7 @@
       "exists": true
     },
     {
-      "file_id": "F000241",
+      "file_id": "F000244",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_RandomForest_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2895,7 +2931,7 @@
       "exists": true
     },
     {
-      "file_id": "F000242",
+      "file_id": "F000245",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_RandomForest_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2907,7 +2943,7 @@
       "exists": true
     },
     {
-      "file_id": "F000243",
+      "file_id": "F000246",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_REGRESSION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2919,7 +2955,7 @@
       "exists": true
     },
     {
-      "file_id": "F000244",
+      "file_id": "F000247",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_REGRESSION_READY.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2931,7 +2967,7 @@
       "exists": true
     },
     {
-      "file_id": "F000245",
+      "file_id": "F000248",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_Ridge.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2943,7 +2979,7 @@
       "exists": true
     },
     {
-      "file_id": "F000246",
+      "file_id": "F000249",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_Ridge_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2955,7 +2991,7 @@
       "exists": true
     },
     {
-      "file_id": "F000247",
+      "file_id": "F000250",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_SVM_classifier.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2967,7 +3003,7 @@
       "exists": true
     },
     {
-      "file_id": "F000248",
+      "file_id": "F000251",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_test.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2979,7 +3015,7 @@
       "exists": true
     },
     {
-      "file_id": "F000249",
+      "file_id": "F000252",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_train.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -2991,7 +3027,7 @@
       "exists": true
     },
     {
-      "file_id": "F000250",
+      "file_id": "F000253",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_validation.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3003,7 +3039,7 @@
       "exists": true
     },
     {
-      "file_id": "F000251",
+      "file_id": "F000254",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_XGBoost.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3015,7 +3051,7 @@
       "exists": true
     },
     {
-      "file_id": "F000252",
+      "file_id": "F000255",
       "path": "08_AUTOMATED_PIPELINE/outputs/03_DISEASE_MODELS/TLB_XGBoost_test_predictions.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3027,7 +3063,7 @@
       "exists": true
     },
     {
-      "file_id": "F000253",
+      "file_id": "F000256",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/CLUSTER_PROFILES_MEDIAN.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3039,7 +3075,7 @@
       "exists": true
     },
     {
-      "file_id": "F000254",
+      "file_id": "F000257",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/GENOTYPE_CLUSTERS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3051,7 +3087,7 @@
       "exists": true
     },
     {
-      "file_id": "F000255",
+      "file_id": "F000258",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/KMEANS_SILHOUETTE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3063,7 +3099,7 @@
       "exists": true
     },
     {
-      "file_id": "F000256",
+      "file_id": "F000259",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/PCA_PC1_PC2.png",
       "extension": ".png",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3075,7 +3111,7 @@
       "exists": true
     },
     {
-      "file_id": "F000257",
+      "file_id": "F000260",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/PCA_SCORES.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3087,7 +3123,7 @@
       "exists": true
     },
     {
-      "file_id": "F000258",
+      "file_id": "F000261",
       "path": "08_AUTOMATED_PIPELINE/outputs/04_CLUSTERING/PCA_VARIANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3099,7 +3135,7 @@
       "exists": true
     },
     {
-      "file_id": "F000259",
+      "file_id": "F000262",
       "path": "08_AUTOMATED_PIPELINE/outputs/05_WEATHER_RISK/NEXT_DATA_NEEDED.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3111,7 +3147,7 @@
       "exists": true
     },
     {
-      "file_id": "F000260",
+      "file_id": "F000263",
       "path": "08_AUTOMATED_PIPELINE/outputs/05_WEATHER_RISK/WEATHER_2023_SUMMARY_FEATURES.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3123,7 +3159,7 @@
       "exists": true
     },
     {
-      "file_id": "F000261",
+      "file_id": "F000264",
       "path": "08_AUTOMATED_PIPELINE/outputs/05_WEATHER_RISK/WEATHER_MODEL_BLOCKER.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3135,7 +3171,7 @@
       "exists": true
     },
     {
-      "file_id": "F000262",
+      "file_id": "F000265",
       "path": "08_AUTOMATED_PIPELINE/outputs/05_WEATHER_RISK/WEATHER_MONTHLY_2023_FEATURES.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3147,7 +3183,7 @@
       "exists": true
     },
     {
-      "file_id": "F000263",
+      "file_id": "F000266",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/DISEASE_CLASSIFICATION_TUNING_RESULTS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3159,7 +3195,7 @@
       "exists": true
     },
     {
-      "file_id": "F000264",
+      "file_id": "F000267",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/DISEASE_TUNING_RESULTS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3171,7 +3207,7 @@
       "exists": true
     },
     {
-      "file_id": "F000265",
+      "file_id": "F000268",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/SDM_TUNED_EXTRATREES.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3183,7 +3219,7 @@
       "exists": true
     },
     {
-      "file_id": "F000266",
+      "file_id": "F000269",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/SDM_TUNED_RANDOM_FOREST_CLASSIFIER.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3195,7 +3231,7 @@
       "exists": true
     },
     {
-      "file_id": "F000267",
+      "file_id": "F000270",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/TLB_TUNED_EXTRATREES.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3207,7 +3243,7 @@
       "exists": true
     },
     {
-      "file_id": "F000268",
+      "file_id": "F000271",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/TLB_TUNED_RANDOM_FOREST_CLASSIFIER.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3219,7 +3255,7 @@
       "exists": true
     },
     {
-      "file_id": "F000269",
+      "file_id": "F000272",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/TUNING_RESULTS.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3231,7 +3267,7 @@
       "exists": true
     },
     {
-      "file_id": "F000270",
+      "file_id": "F000273",
       "path": "08_AUTOMATED_PIPELINE/outputs/06_TUNING/YIELD_TUNED_RANDOM_FOREST.joblib",
       "extension": ".joblib",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3243,7 +3279,7 @@
       "exists": true
     },
     {
-      "file_id": "F000271",
+      "file_id": "F000274",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/INTERPRETATION_GUIDE.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3255,7 +3291,7 @@
       "exists": true
     },
     {
-      "file_id": "F000272",
+      "file_id": "F000275",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/SDM_CLASSIFIER_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3267,7 +3303,7 @@
       "exists": true
     },
     {
-      "file_id": "F000273",
+      "file_id": "F000276",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/SDM_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3279,7 +3315,7 @@
       "exists": true
     },
     {
-      "file_id": "F000274",
+      "file_id": "F000277",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/TLB_CLASSIFIER_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3291,7 +3327,7 @@
       "exists": true
     },
     {
-      "file_id": "F000275",
+      "file_id": "F000278",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/TLB_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3303,7 +3339,7 @@
       "exists": true
     },
     {
-      "file_id": "F000276",
+      "file_id": "F000279",
       "path": "08_AUTOMATED_PIPELINE/outputs/07_EXPLAINABILITY/YIELD_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3315,7 +3351,7 @@
       "exists": true
     },
     {
-      "file_id": "F000277",
+      "file_id": "F000280",
       "path": "08_AUTOMATED_PIPELINE/outputs/08_MODEL_PACKAGE/MODEL_METADATA.json",
       "extension": ".json",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3327,7 +3363,7 @@
       "exists": true
     },
     {
-      "file_id": "F000278",
+      "file_id": "F000281",
       "path": "08_AUTOMATED_PIPELINE/outputs/08_MODEL_PACKAGE/MODEL_PACKAGE_MANIFEST.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3339,7 +3375,7 @@
       "exists": true
     },
     {
-      "file_id": "F000279",
+      "file_id": "F000282",
       "path": "08_AUTOMATED_PIPELINE/outputs/08_MODEL_PACKAGE/predict_example.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3351,7 +3387,7 @@
       "exists": true
     },
     {
-      "file_id": "F000280",
+      "file_id": "F000283",
       "path": "08_AUTOMATED_PIPELINE/outputs/09_FINAL_VERIFICATION/FINAL_STATUS.json",
       "extension": ".json",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3363,7 +3399,7 @@
       "exists": true
     },
     {
-      "file_id": "F000281",
+      "file_id": "F000284",
       "path": "08_AUTOMATED_PIPELINE/outputs/09_FINAL_VERIFICATION/FINAL_VERIFICATION.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3375,7 +3411,7 @@
       "exists": true
     },
     {
-      "file_id": "F000282",
+      "file_id": "F000285",
       "path": "08_AUTOMATED_PIPELINE/outputs/09_FINAL_VERIFICATION/PROJECT_VERIFICATION.csv",
       "extension": ".csv",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3387,7 +3423,7 @@
       "exists": true
     },
     {
-      "file_id": "F000283",
+      "file_id": "F000286",
       "path": "08_AUTOMATED_PIPELINE/outputs/README_OUTPUTS.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3399,7 +3435,7 @@
       "exists": true
     },
     {
-      "file_id": "F000284",
+      "file_id": "F000287",
       "path": "08_AUTOMATED_PIPELINE/pipeline_state.example.json",
       "extension": ".json",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3411,7 +3447,7 @@
       "exists": true
     },
     {
-      "file_id": "F000285",
+      "file_id": "F000288",
       "path": "08_AUTOMATED_PIPELINE/pipeline_state.json",
       "extension": ".json",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3423,7 +3459,7 @@
       "exists": true
     },
     {
-      "file_id": "F000286",
+      "file_id": "F000289",
       "path": "08_AUTOMATED_PIPELINE/README_PIPELINE.md",
       "extension": ".md",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3435,7 +3471,7 @@
       "exists": true
     },
     {
-      "file_id": "F000287",
+      "file_id": "F000290",
       "path": "08_AUTOMATED_PIPELINE/requirements.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3447,7 +3483,7 @@
       "exists": true
     },
     {
-      "file_id": "F000288",
+      "file_id": "F000291",
       "path": "08_AUTOMATED_PIPELINE/run_pipeline.ps1",
       "extension": ".ps1",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3459,7 +3495,7 @@
       "exists": true
     },
     {
-      "file_id": "F000289",
+      "file_id": "F000292",
       "path": "08_AUTOMATED_PIPELINE/run_pipeline.sh",
       "extension": ".sh",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3471,7 +3507,7 @@
       "exists": true
     },
     {
-      "file_id": "F000290",
+      "file_id": "F000293",
       "path": "08_AUTOMATED_PIPELINE/scripts/common.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3483,7 +3519,7 @@
       "exists": true
     },
     {
-      "file_id": "F000291",
+      "file_id": "F000294",
       "path": "08_AUTOMATED_PIPELINE/scripts/pipeline_controller.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3495,7 +3531,7 @@
       "exists": true
     },
     {
-      "file_id": "F000292",
+      "file_id": "F000295",
       "path": "08_AUTOMATED_PIPELINE/scripts/predict.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3507,7 +3543,7 @@
       "exists": true
     },
     {
-      "file_id": "F000293",
+      "file_id": "F000296",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_01_readiness.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3519,7 +3555,7 @@
       "exists": true
     },
     {
-      "file_id": "F000294",
+      "file_id": "F000297",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_02_yield_baseline.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3531,7 +3567,7 @@
       "exists": true
     },
     {
-      "file_id": "F000295",
+      "file_id": "F000298",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_03_disease_models.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3543,7 +3579,7 @@
       "exists": true
     },
     {
-      "file_id": "F000296",
+      "file_id": "F000299",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_04_clustering.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3555,7 +3591,7 @@
       "exists": true
     },
     {
-      "file_id": "F000297",
+      "file_id": "F000300",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_05_weather_readiness.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3567,7 +3603,7 @@
       "exists": true
     },
     {
-      "file_id": "F000298",
+      "file_id": "F000301",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_06_tuning.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3579,7 +3615,7 @@
       "exists": true
     },
     {
-      "file_id": "F000299",
+      "file_id": "F000302",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_07_explainability.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3591,7 +3627,7 @@
       "exists": true
     },
     {
-      "file_id": "F000300",
+      "file_id": "F000303",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_08_packaging.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3603,7 +3639,7 @@
       "exists": true
     },
     {
-      "file_id": "F000301",
+      "file_id": "F000304",
       "path": "08_AUTOMATED_PIPELINE/scripts/stage_09_verify.py",
       "extension": ".py",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3615,7 +3651,7 @@
       "exists": true
     },
     {
-      "file_id": "F000302",
+      "file_id": "F000305",
       "path": "08_AUTOMATED_PIPELINE/START_HERE_WINDOWS.txt",
       "extension": ".txt",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3627,7 +3663,7 @@
       "exists": true
     },
     {
-      "file_id": "F000303",
+      "file_id": "F000306",
       "path": "08_AUTOMATED_PIPELINE/START_PIPELINE.bat",
       "extension": ".bat",
       "stage": "08_AUTOMATED_PIPELINE",
@@ -3639,7 +3675,7 @@
       "exists": true
     },
     {
-      "file_id": "F000304",
+      "file_id": "F000307",
       "path": "09_FINAL_PROJECT_STATUS.md",
       "extension": ".md",
       "stage": "ROOT",
@@ -3651,7 +3687,7 @@
       "exists": true
     },
     {
-      "file_id": "F000305",
+      "file_id": "F000308",
       "path": "10_12_NEXT_PHASES/config/phase_config.json",
       "extension": ".json",
       "stage": "10_12_NEXT_PHASES",
@@ -3663,7 +3699,7 @@
       "exists": true
     },
     {
-      "file_id": "F000306",
+      "file_id": "F000309",
       "path": "10_12_NEXT_PHASES/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "10_12_NEXT_PHASES",
@@ -3675,7 +3711,7 @@
       "exists": true
     },
     {
-      "file_id": "F000307",
+      "file_id": "F000310",
       "path": "10_12_NEXT_PHASES/DROP_IN_MANIFEST.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -3687,7 +3723,7 @@
       "exists": true
     },
     {
-      "file_id": "F000308",
+      "file_id": "F000311",
       "path": "10_12_NEXT_PHASES/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "10_12_NEXT_PHASES",
@@ -3699,7 +3735,7 @@
       "exists": true
     },
     {
-      "file_id": "F000309",
+      "file_id": "F000312",
       "path": "10_12_NEXT_PHASES/logs/phase_10_20260929_232416.log",
       "extension": ".log",
       "stage": "10_12_NEXT_PHASES",
@@ -3711,7 +3747,7 @@
       "exists": true
     },
     {
-      "file_id": "F000310",
+      "file_id": "F000313",
       "path": "10_12_NEXT_PHASES/logs/phase_11_20260929_232419.log",
       "extension": ".log",
       "stage": "10_12_NEXT_PHASES",
@@ -3723,7 +3759,7 @@
       "exists": true
     },
     {
-      "file_id": "F000311",
+      "file_id": "F000314",
       "path": "10_12_NEXT_PHASES/logs/phase_12_20260929_232422.log",
       "extension": ".log",
       "stage": "10_12_NEXT_PHASES",
@@ -3735,7 +3771,7 @@
       "exists": true
     },
     {
-      "file_id": "F000312",
+      "file_id": "F000315",
       "path": "10_12_NEXT_PHASES/logs/phase_12_20260929_233633.log",
       "extension": ".log",
       "stage": "10_12_NEXT_PHASES",
@@ -3747,7 +3783,7 @@
       "exists": true
     },
     {
-      "file_id": "F000313",
+      "file_id": "F000316",
       "path": "10_12_NEXT_PHASES/logs/README.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -3759,7 +3795,7 @@
       "exists": true
     },
     {
-      "file_id": "F000314",
+      "file_id": "F000317",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/GENOTYPE_DOMAIN_IDENTITY_AUDIT.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3771,7 +3807,7 @@
       "exists": true
     },
     {
-      "file_id": "F000315",
+      "file_id": "F000318",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/GENOTYPE_IDENTITY_DECISIONS.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3783,7 +3819,7 @@
       "exists": true
     },
     {
-      "file_id": "F000316",
+      "file_id": "F000319",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/GENOTYPE_IDENTITY_DOMAIN_MASTER.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3795,7 +3831,7 @@
       "exists": true
     },
     {
-      "file_id": "F000317",
+      "file_id": "F000320",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/GENOTYPE_IDENTITY_MASTER.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3807,7 +3843,7 @@
       "exists": true
     },
     {
-      "file_id": "F000318",
+      "file_id": "F000321",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/PHASE10_SUMMARY.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3819,7 +3855,7 @@
       "exists": true
     },
     {
-      "file_id": "F000319",
+      "file_id": "F000322",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_10_GENOTYPE_REVIEW/REVIEW_INSTRUCTIONS.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -3831,7 +3867,7 @@
       "exists": true
     },
     {
-      "file_id": "F000320",
+      "file_id": "F000323",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/DATASET_RULES.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -3843,7 +3879,7 @@
       "exists": true
     },
     {
-      "file_id": "F000321",
+      "file_id": "F000324",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/MULTI_TRAIT_PRODUCTION_SUMMARY.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3855,7 +3891,7 @@
       "exists": true
     },
     {
-      "file_id": "F000322",
+      "file_id": "F000325",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/PHASE11_DATASET_MANIFEST.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3867,7 +3903,7 @@
       "exists": true
     },
     {
-      "file_id": "F000323",
+      "file_id": "F000326",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/SDM_EXPLORATORY_ALL_IDENTITIES.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3879,7 +3915,7 @@
       "exists": true
     },
     {
-      "file_id": "F000324",
+      "file_id": "F000327",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/SDM_PRODUCTION_STRICT.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3891,7 +3927,7 @@
       "exists": true
     },
     {
-      "file_id": "F000325",
+      "file_id": "F000328",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/TLB_EXPLORATORY_ALL_IDENTITIES.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3903,7 +3939,7 @@
       "exists": true
     },
     {
-      "file_id": "F000326",
+      "file_id": "F000329",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/TLB_PRODUCTION_STRICT.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3915,7 +3951,7 @@
       "exists": true
     },
     {
-      "file_id": "F000327",
+      "file_id": "F000330",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/YIELD_EXPLORATORY_ALL_IDENTITIES.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3927,7 +3963,7 @@
       "exists": true
     },
     {
-      "file_id": "F000328",
+      "file_id": "F000331",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_11_PRODUCTION_DATASETS/YIELD_PRODUCTION_STRICT.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3939,7 +3975,7 @@
       "exists": true
     },
     {
-      "file_id": "F000329",
+      "file_id": "F000332",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/ALL_FOLD_LEVEL_RESULTS.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3951,7 +3987,7 @@
       "exists": true
     },
     {
-      "file_id": "F000330",
+      "file_id": "F000333",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/CLASSIFICATION_GENERALIZATION_SUMMARY.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3963,7 +3999,7 @@
       "exists": true
     },
     {
-      "file_id": "F000331",
+      "file_id": "F000334",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/GENERALIZATION_AVAILABILITY.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3975,7 +4011,7 @@
       "exists": true
     },
     {
-      "file_id": "F000332",
+      "file_id": "F000335",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/GENERALIZATION_MODEL_CANDIDATES.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -3987,7 +4023,7 @@
       "exists": true
     },
     {
-      "file_id": "F000333",
+      "file_id": "F000336",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/INTERPRETATION.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -3999,7 +4035,7 @@
       "exists": true
     },
     {
-      "file_id": "F000334",
+      "file_id": "F000337",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/PHASE10_12_FINAL_STATUS.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -4011,7 +4047,7 @@
       "exists": true
     },
     {
-      "file_id": "F000335",
+      "file_id": "F000338",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/PHASE10_12_VERIFICATION.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -4023,7 +4059,7 @@
       "exists": true
     },
     {
-      "file_id": "F000336",
+      "file_id": "F000339",
       "path": "10_12_NEXT_PHASES/outputs/PHASE_12_GENERALIZATION_VALIDATION/REGRESSION_GENERALIZATION_SUMMARY.csv",
       "extension": ".csv",
       "stage": "10_12_NEXT_PHASES",
@@ -4035,7 +4071,7 @@
       "exists": true
     },
     {
-      "file_id": "F000337",
+      "file_id": "F000340",
       "path": "10_12_NEXT_PHASES/outputs/README.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -4047,7 +4083,7 @@
       "exists": true
     },
     {
-      "file_id": "F000338",
+      "file_id": "F000341",
       "path": "10_12_NEXT_PHASES/phase_state.example.json",
       "extension": ".json",
       "stage": "10_12_NEXT_PHASES",
@@ -4059,7 +4095,7 @@
       "exists": true
     },
     {
-      "file_id": "F000339",
+      "file_id": "F000342",
       "path": "10_12_NEXT_PHASES/phase_state.json",
       "extension": ".json",
       "stage": "10_12_NEXT_PHASES",
@@ -4071,7 +4107,7 @@
       "exists": true
     },
     {
-      "file_id": "F000340",
+      "file_id": "F000343",
       "path": "10_12_NEXT_PHASES/README.md",
       "extension": ".md",
       "stage": "10_12_NEXT_PHASES",
@@ -4083,7 +4119,7 @@
       "exists": true
     },
     {
-      "file_id": "F000341",
+      "file_id": "F000344",
       "path": "10_12_NEXT_PHASES/requirements.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -4095,7 +4131,7 @@
       "exists": true
     },
     {
-      "file_id": "F000342",
+      "file_id": "F000345",
       "path": "10_12_NEXT_PHASES/RUN_PHASES_10_12.ps1",
       "extension": ".ps1",
       "stage": "10_12_NEXT_PHASES",
@@ -4107,7 +4143,7 @@
       "exists": true
     },
     {
-      "file_id": "F000343",
+      "file_id": "F000346",
       "path": "10_12_NEXT_PHASES/RUN_THIS_ONLY.txt",
       "extension": ".txt",
       "stage": "10_12_NEXT_PHASES",
@@ -4119,7 +4155,7 @@
       "exists": true
     },
     {
-      "file_id": "F000344",
+      "file_id": "F000347",
       "path": "10_12_NEXT_PHASES/scripts/common_next.py",
       "extension": ".py",
       "stage": "10_12_NEXT_PHASES",
@@ -4131,7 +4167,7 @@
       "exists": true
     },
     {
-      "file_id": "F000345",
+      "file_id": "F000348",
       "path": "10_12_NEXT_PHASES/scripts/phase10_genotype_review.py",
       "extension": ".py",
       "stage": "10_12_NEXT_PHASES",
@@ -4143,7 +4179,7 @@
       "exists": true
     },
     {
-      "file_id": "F000346",
+      "file_id": "F000349",
       "path": "10_12_NEXT_PHASES/scripts/phase11_production_datasets.py",
       "extension": ".py",
       "stage": "10_12_NEXT_PHASES",
@@ -4155,7 +4191,7 @@
       "exists": true
     },
     {
-      "file_id": "F000347",
+      "file_id": "F000350",
       "path": "10_12_NEXT_PHASES/scripts/phase12_generalization_validation.py",
       "extension": ".py",
       "stage": "10_12_NEXT_PHASES",
@@ -4167,7 +4203,7 @@
       "exists": true
     },
     {
-      "file_id": "F000348",
+      "file_id": "F000351",
       "path": "10_12_NEXT_PHASES/scripts/verify_phase10_12.py",
       "extension": ".py",
       "stage": "10_12_NEXT_PHASES",
@@ -4179,19 +4215,19 @@
       "exists": true
     },
     {
-      "file_id": "F000349",
+      "file_id": "F000352",
       "path": "19_FASTAPI_BACKEND/.env.example",
       "extension": ".example",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "other",
       "size_bytes": 402,
-      "modified_time": 1790740176.3903959,
-      "sha256_16": "cee2dbed29b05123",
+      "modified_time": 1791992775.9726565,
+      "sha256_16": "415d6f07a36671b7",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000350",
+      "file_id": "F000353",
       "path": "19_FASTAPI_BACKEND/.gitignore",
       "extension": "",
       "stage": "19_FASTAPI_BACKEND",
@@ -4203,7 +4239,7 @@
       "exists": true
     },
     {
-      "file_id": "F000351",
+      "file_id": "F000354",
       "path": "19_FASTAPI_BACKEND/API_ROUTE_CATALOG.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
@@ -4215,7 +4251,7 @@
       "exists": true
     },
     {
-      "file_id": "F000352",
+      "file_id": "F000355",
       "path": "19_FASTAPI_BACKEND/app/__init__.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4227,7 +4263,7 @@
       "exists": true
     },
     {
-      "file_id": "F000353",
+      "file_id": "F000356",
       "path": "19_FASTAPI_BACKEND/app/api/__init__.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4239,7 +4275,7 @@
       "exists": true
     },
     {
-      "file_id": "F000354",
+      "file_id": "F000357",
       "path": "19_FASTAPI_BACKEND/app/api/routes_analytics.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4251,7 +4287,19 @@
       "exists": true
     },
     {
-      "file_id": "F000355",
+      "file_id": "F000358",
+      "path": "19_FASTAPI_BACKEND/app/api/routes_chat.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 1913,
+      "modified_time": 1791995992.8811734,
+      "sha256_16": "5e572bb54ff3a6df",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000359",
       "path": "19_FASTAPI_BACKEND/app/api/routes_data.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4263,7 +4311,7 @@
       "exists": true
     },
     {
-      "file_id": "F000356",
+      "file_id": "F000360",
       "path": "19_FASTAPI_BACKEND/app/api/routes_docs.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4275,7 +4323,7 @@
       "exists": true
     },
     {
-      "file_id": "F000357",
+      "file_id": "F000361",
       "path": "19_FASTAPI_BACKEND/app/api/routes_health.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4287,7 +4335,7 @@
       "exists": true
     },
     {
-      "file_id": "F000358",
+      "file_id": "F000362",
       "path": "19_FASTAPI_BACKEND/app/api/routes_info.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4299,7 +4347,7 @@
       "exists": true
     },
     {
-      "file_id": "F000359",
+      "file_id": "F000363",
       "path": "19_FASTAPI_BACKEND/app/api/routes_models.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4311,7 +4359,7 @@
       "exists": true
     },
     {
-      "file_id": "F000360",
+      "file_id": "F000364",
       "path": "19_FASTAPI_BACKEND/app/api/routes_predict.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4323,7 +4371,7 @@
       "exists": true
     },
     {
-      "file_id": "F000361",
+      "file_id": "F000365",
       "path": "19_FASTAPI_BACKEND/app/api/routes_project.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4335,7 +4383,7 @@
       "exists": true
     },
     {
-      "file_id": "F000362",
+      "file_id": "F000366",
       "path": "19_FASTAPI_BACKEND/app/core/__init__.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4347,19 +4395,19 @@
       "exists": true
     },
     {
-      "file_id": "F000363",
+      "file_id": "F000367",
       "path": "19_FASTAPI_BACKEND/app/core/config.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 2416,
-      "modified_time": 1790740177.0137348,
-      "sha256_16": "5bd2a3c870764456",
+      "size_bytes": 2547,
+      "modified_time": 1791992761.7475293,
+      "sha256_16": "aa7bb787910f6591",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000364",
+      "file_id": "F000368",
       "path": "19_FASTAPI_BACKEND/app/core/logging_setup.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4371,7 +4419,7 @@
       "exists": true
     },
     {
-      "file_id": "F000365",
+      "file_id": "F000369",
       "path": "19_FASTAPI_BACKEND/app/core/security.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4383,19 +4431,19 @@
       "exists": true
     },
     {
-      "file_id": "F000366",
+      "file_id": "F000370",
       "path": "19_FASTAPI_BACKEND/app/main.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 2477,
-      "modified_time": 1790740176.7635937,
-      "sha256_16": "c0f5ce162e3aa86b",
+      "size_bytes": 2548,
+      "modified_time": 1791989632.0130973,
+      "sha256_16": "c71ed625a7076d64",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000367",
+      "file_id": "F000371",
       "path": "19_FASTAPI_BACKEND/app/schemas/__init__.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4407,7 +4455,7 @@
       "exists": true
     },
     {
-      "file_id": "F000368",
+      "file_id": "F000372",
       "path": "19_FASTAPI_BACKEND/app/schemas/common.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4419,7 +4467,7 @@
       "exists": true
     },
     {
-      "file_id": "F000369",
+      "file_id": "F000373",
       "path": "19_FASTAPI_BACKEND/app/schemas/prediction.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4431,7 +4479,7 @@
       "exists": true
     },
     {
-      "file_id": "F000370",
+      "file_id": "F000374",
       "path": "19_FASTAPI_BACKEND/app/schemas/query.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4443,7 +4491,7 @@
       "exists": true
     },
     {
-      "file_id": "F000371",
+      "file_id": "F000375",
       "path": "19_FASTAPI_BACKEND/app/services/__init__.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4455,7 +4503,7 @@
       "exists": true
     },
     {
-      "file_id": "F000372",
+      "file_id": "F000376",
       "path": "19_FASTAPI_BACKEND/app/services/artifact_service.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4467,7 +4515,115 @@
       "exists": true
     },
     {
-      "file_id": "F000373",
+      "file_id": "F000377",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/__init__.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 0,
+      "modified_time": 1791994484.9375575,
+      "sha256_16": "e3b0c44298fc1c14",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000378",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/assistant.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 2603,
+      "modified_time": 1791996001.0043323,
+      "sha256_16": "53b833c642dd6a98",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000379",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/data_tools.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 1933,
+      "modified_time": 1791994549.0811706,
+      "sha256_16": "0042b60f98409170",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000380",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/indexer.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 958,
+      "modified_time": 1791994507.872217,
+      "sha256_16": "d813b344a3e670f2",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000381",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/llm/__init__.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 0,
+      "modified_time": 1791994484.9410932,
+      "sha256_16": "e3b0c44298fc1c14",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000382",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/llm/prompts.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 3011,
+      "modified_time": 1791995987.6650932,
+      "sha256_16": "dc62aa2255b22099",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000383",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/llm/provider.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 2854,
+      "modified_time": 1791996115.8400774,
+      "sha256_16": "58010464c151c87c",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000384",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/model_tools.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 2907,
+      "modified_time": 1791994538.7884142,
+      "sha256_16": "b534d122274b7bbe",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000385",
+      "path": "19_FASTAPI_BACKEND/app/services/chat/retrieval.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 2211,
+      "modified_time": 1791996012.9299474,
+      "sha256_16": "3f2eeef597cd8d72",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000386",
       "path": "19_FASTAPI_BACKEND/app/services/data_service.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4479,7 +4635,7 @@
       "exists": true
     },
     {
-      "file_id": "F000374",
+      "file_id": "F000387",
       "path": "19_FASTAPI_BACKEND/app/services/model_service.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4491,7 +4647,7 @@
       "exists": true
     },
     {
-      "file_id": "F000375",
+      "file_id": "F000388",
       "path": "19_FASTAPI_BACKEND/app/services/path_registry.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4503,7 +4659,7 @@
       "exists": true
     },
     {
-      "file_id": "F000376",
+      "file_id": "F000389",
       "path": "19_FASTAPI_BACKEND/BUILD_NOTES.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4515,19 +4671,19 @@
       "exists": true
     },
     {
-      "file_id": "F000377",
+      "file_id": "F000390",
       "path": "19_FASTAPI_BACKEND/config/api_config.json",
       "extension": ".json",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
       "size_bytes": 232,
-      "modified_time": 1790740177.1876838,
-      "sha256_16": "0faa9aa3dffa3a4d",
+      "modified_time": 1791992804.850979,
+      "sha256_16": "89a603f3a56e1457",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000378",
+      "file_id": "F000391",
       "path": "19_FASTAPI_BACKEND/config/README_CONFIG.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4539,7 +4695,7 @@
       "exists": true
     },
     {
-      "file_id": "F000379",
+      "file_id": "F000392",
       "path": "19_FASTAPI_BACKEND/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4551,31 +4707,31 @@
       "exists": true
     },
     {
-      "file_id": "F000380",
+      "file_id": "F000393",
       "path": "19_FASTAPI_BACKEND/docker-compose.yml",
       "extension": ".yml",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
       "size_bytes": 240,
-      "modified_time": 1790740176.4670706,
-      "sha256_16": "3cae9e06ed6f894b",
+      "modified_time": 1791992816.2067528,
+      "sha256_16": "182caf18b037c942",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000381",
+      "file_id": "F000394",
       "path": "19_FASTAPI_BACKEND/Dockerfile",
       "extension": "",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "other",
       "size_bytes": 347,
-      "modified_time": 1790740176.3442886,
-      "sha256_16": "cafad43eb5063820",
+      "modified_time": 1791992808.967478,
+      "sha256_16": "1f537f83f3619d5c",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000382",
+      "file_id": "F000395",
       "path": "19_FASTAPI_BACKEND/DROP_IN_MANIFEST.txt",
       "extension": ".txt",
       "stage": "19_FASTAPI_BACKEND",
@@ -4587,7 +4743,43 @@
       "exists": true
     },
     {
-      "file_id": "F000383",
+      "file_id": "F000396",
+      "path": "19_FASTAPI_BACKEND/index/chunks.jsonl",
+      "extension": ".jsonl",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "other",
+      "size_bytes": 35186502,
+      "modified_time": 1791988813.4627056,
+      "sha256_16": "05adcd54600ec99a",
+      "indexable": false,
+      "exists": true
+    },
+    {
+      "file_id": "F000397",
+      "path": "19_FASTAPI_BACKEND/index/index_manifest.json",
+      "extension": ".json",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 312,
+      "modified_time": 1791988813.4642165,
+      "sha256_16": "3080a2beaf48d7cc",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000398",
+      "path": "19_FASTAPI_BACKEND/index/project_registry.json",
+      "extension": ".json",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 246228,
+      "modified_time": 1791988802.5328505,
+      "sha256_16": "7b9ae28a90447771",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000399",
       "path": "19_FASTAPI_BACKEND/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "19_FASTAPI_BACKEND",
@@ -4599,43 +4791,55 @@
       "exists": true
     },
     {
-      "file_id": "F000384",
+      "file_id": "F000400",
       "path": "19_FASTAPI_BACKEND/logs/api.log",
       "extension": ".log",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 361787,
-      "modified_time": 1791987870.1686878,
-      "sha256_16": "3a84029fb7ec4b71",
+      "size_bytes": 439740,
+      "modified_time": 1792029075.049722,
+      "sha256_16": "570b113fd7b96abc",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000385",
+      "file_id": "F000401",
       "path": "19_FASTAPI_BACKEND/logs/server.stderr.log",
       "extension": ".log",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 1674,
-      "modified_time": 1791987823.2715695,
-      "sha256_16": "dd482b18a4752eb5",
+      "size_bytes": 3319,
+      "modified_time": 1791988194.2500706,
+      "sha256_16": "a0746efcfea1253e",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000386",
+      "file_id": "F000402",
       "path": "19_FASTAPI_BACKEND/logs/server.stdout.log",
       "extension": ".log",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 66,
-      "modified_time": 1791987841.458417,
-      "sha256_16": "0ab5d91f6dbfc757",
+      "size_bytes": 7329,
+      "modified_time": 1791989669.9952962,
+      "sha256_16": "e6f9460b3e13fee2",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000387",
+      "file_id": "F000403",
+      "path": "19_FASTAPI_BACKEND/openapi_check.json",
+      "extension": ".json",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 357658,
+      "modified_time": 1791988960.6764102,
+      "sha256_16": "0b93944a88da3d82",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000404",
       "path": "19_FASTAPI_BACKEND/outputs/API_TEST_CASES.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
@@ -4647,7 +4851,7 @@
       "exists": true
     },
     {
-      "file_id": "F000388",
+      "file_id": "F000405",
       "path": "19_FASTAPI_BACKEND/outputs/API_TEST_REPORT.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4659,7 +4863,7 @@
       "exists": true
     },
     {
-      "file_id": "F000389",
+      "file_id": "F000406",
       "path": "19_FASTAPI_BACKEND/outputs/API_TEST_RESULTS.xml",
       "extension": ".xml",
       "stage": "19_FASTAPI_BACKEND",
@@ -4671,7 +4875,7 @@
       "exists": true
     },
     {
-      "file_id": "F000390",
+      "file_id": "F000407",
       "path": "19_FASTAPI_BACKEND/outputs/openapi.json",
       "extension": ".json",
       "stage": "19_FASTAPI_BACKEND",
@@ -4683,7 +4887,7 @@
       "exists": true
     },
     {
-      "file_id": "F000391",
+      "file_id": "F000408",
       "path": "19_FASTAPI_BACKEND/outputs/PHASE19_VERIFICATION.txt",
       "extension": ".txt",
       "stage": "19_FASTAPI_BACKEND",
@@ -4695,7 +4899,7 @@
       "exists": true
     },
     {
-      "file_id": "F000392",
+      "file_id": "F000409",
       "path": "19_FASTAPI_BACKEND/PHASE19_SCOPE.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4707,43 +4911,43 @@
       "exists": true
     },
     {
-      "file_id": "F000393",
+      "file_id": "F000410",
       "path": "19_FASTAPI_BACKEND/README.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
       "size_bytes": 4392,
-      "modified_time": 1790740176.3833582,
-      "sha256_16": "5ed605cd9508e778",
+      "modified_time": 1791992782.9256063,
+      "sha256_16": "8293f047e8908b9b",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000394",
+      "file_id": "F000411",
       "path": "19_FASTAPI_BACKEND/requirements.txt",
       "extension": ".txt",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
-      "size_bytes": 301,
-      "modified_time": 1790740176.4133577,
-      "sha256_16": "0979d7c39ddbecae",
+      "size_bytes": 358,
+      "modified_time": 1791994573.7766347,
+      "sha256_16": "f299f2345c1b9b5e",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000395",
+      "file_id": "F000412",
       "path": "19_FASTAPI_BACKEND/RUN_PHASE19.ps1",
       "extension": ".ps1",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
       "size_bytes": 5265,
-      "modified_time": 1790740176.4620702,
-      "sha256_16": "1b8daea8cfb9eda6",
+      "modified_time": 1791992765.4326644,
+      "sha256_16": "db23c4d57e938a3c",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000396",
+      "file_id": "F000413",
       "path": "19_FASTAPI_BACKEND/RUN_THIS_ONLY.txt",
       "extension": ".txt",
       "stage": "19_FASTAPI_BACKEND",
@@ -4755,7 +4959,7 @@
       "exists": true
     },
     {
-      "file_id": "F000397",
+      "file_id": "F000414",
       "path": "19_FASTAPI_BACKEND/sample_prediction_input.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
@@ -4767,7 +4971,7 @@
       "exists": true
     },
     {
-      "file_id": "F000398",
+      "file_id": "F000415",
       "path": "19_FASTAPI_BACKEND/sample_prediction_input.json",
       "extension": ".json",
       "stage": "19_FASTAPI_BACKEND",
@@ -4779,7 +4983,7 @@
       "exists": true
     },
     {
-      "file_id": "F000399",
+      "file_id": "F000416",
       "path": "19_FASTAPI_BACKEND/scripts/export_openapi.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4791,7 +4995,7 @@
       "exists": true
     },
     {
-      "file_id": "F000400",
+      "file_id": "F000417",
       "path": "19_FASTAPI_BACKEND/scripts/run_full_tests.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4803,7 +5007,7 @@
       "exists": true
     },
     {
-      "file_id": "F000401",
+      "file_id": "F000418",
       "path": "19_FASTAPI_BACKEND/scripts/smoke_test.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4815,7 +5019,7 @@
       "exists": true
     },
     {
-      "file_id": "F000402",
+      "file_id": "F000419",
       "path": "19_FASTAPI_BACKEND/scripts/verify_phase19.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4827,19 +5031,19 @@
       "exists": true
     },
     {
-      "file_id": "F000403",
+      "file_id": "F000420",
       "path": "19_FASTAPI_BACKEND/START_FASTAPI.ps1",
       "extension": ".ps1",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "text",
       "size_bytes": 1148,
-      "modified_time": 1790740176.3613572,
-      "sha256_16": "e3c36915b4c05d47",
+      "modified_time": 1791992769.163972,
+      "sha256_16": "d34fbc7312bf931d",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000404",
+      "file_id": "F000421",
       "path": "19_FASTAPI_BACKEND/TESTING_SCOPE.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4851,67 +5055,67 @@
       "exists": true
     },
     {
-      "file_id": "F000405",
+      "file_id": "F000422",
       "path": "19_FASTAPI_BACKEND/tests/.fake_artifacts/SDM_CLASSIFICATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "csv",
       "size_bytes": 50,
-      "modified_time": 1791987870.1596951,
+      "modified_time": 1792029073.7500267,
       "sha256_16": "077186f8188d678c",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000406",
+      "file_id": "F000423",
       "path": "19_FASTAPI_BACKEND/tests/.fake_artifacts/SDM_REGRESSION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "csv",
       "size_bytes": 39,
-      "modified_time": 1791987870.1596951,
+      "modified_time": 1792029073.7500267,
       "sha256_16": "2add72d1339dc531",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000407",
+      "file_id": "F000424",
       "path": "19_FASTAPI_BACKEND/tests/.fake_artifacts/TLB_CLASSIFICATION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "csv",
       "size_bytes": 50,
-      "modified_time": 1791987870.158696,
+      "modified_time": 1792029073.7489374,
       "sha256_16": "81759d5976361d04",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000408",
+      "file_id": "F000425",
       "path": "19_FASTAPI_BACKEND/tests/.fake_artifacts/TLB_REGRESSION_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "csv",
       "size_bytes": 39,
-      "modified_time": 1791987870.158696,
+      "modified_time": 1792029073.7479248,
       "sha256_16": "e3609bb75b9602e2",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000409",
+      "file_id": "F000426",
       "path": "19_FASTAPI_BACKEND/tests/.fake_artifacts/YIELD_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "19_FASTAPI_BACKEND",
       "source_type": "csv",
       "size_bytes": 36,
-      "modified_time": 1791987870.158696,
+      "modified_time": 1792029073.7466886,
       "sha256_16": "b143d68d03550c53",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000410",
+      "file_id": "F000427",
       "path": "19_FASTAPI_BACKEND/tests/conftest.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4923,7 +5127,7 @@
       "exists": true
     },
     {
-      "file_id": "F000411",
+      "file_id": "F000428",
       "path": "19_FASTAPI_BACKEND/tests/README_TESTS.md",
       "extension": ".md",
       "stage": "19_FASTAPI_BACKEND",
@@ -4935,7 +5139,7 @@
       "exists": true
     },
     {
-      "file_id": "F000412",
+      "file_id": "F000429",
       "path": "19_FASTAPI_BACKEND/tests/test_analytics_project.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4947,7 +5151,7 @@
       "exists": true
     },
     {
-      "file_id": "F000413",
+      "file_id": "F000430",
       "path": "19_FASTAPI_BACKEND/tests/test_api.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4959,7 +5163,19 @@
       "exists": true
     },
     {
-      "file_id": "F000414",
+      "file_id": "F000431",
+      "path": "19_FASTAPI_BACKEND/tests/test_chat.py",
+      "extension": ".py",
+      "stage": "19_FASTAPI_BACKEND",
+      "source_type": "text",
+      "size_bytes": 3152,
+      "modified_time": 1791996076.3567173,
+      "sha256_16": "06ef801f16e898f0",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000432",
       "path": "19_FASTAPI_BACKEND/tests/test_data_endpoints.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4971,7 +5187,7 @@
       "exists": true
     },
     {
-      "file_id": "F000415",
+      "file_id": "F000433",
       "path": "19_FASTAPI_BACKEND/tests/test_health_and_meta.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4983,7 +5199,7 @@
       "exists": true
     },
     {
-      "file_id": "F000416",
+      "file_id": "F000434",
       "path": "19_FASTAPI_BACKEND/tests/test_models.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -4995,7 +5211,7 @@
       "exists": true
     },
     {
-      "file_id": "F000417",
+      "file_id": "F000435",
       "path": "19_FASTAPI_BACKEND/tests/test_predictions.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -5007,7 +5223,7 @@
       "exists": true
     },
     {
-      "file_id": "F000418",
+      "file_id": "F000436",
       "path": "19_FASTAPI_BACKEND/tests/test_project_and_security.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -5019,7 +5235,7 @@
       "exists": true
     },
     {
-      "file_id": "F000419",
+      "file_id": "F000437",
       "path": "19_FASTAPI_BACKEND/tests/test_route_coverage.py",
       "extension": ".py",
       "stage": "19_FASTAPI_BACKEND",
@@ -5031,7 +5247,31 @@
       "exists": true
     },
     {
-      "file_id": "F000420",
+      "file_id": "F000438",
+      "path": "chatreadme.md",
+      "extension": ".md",
+      "stage": "ROOT",
+      "source_type": "text",
+      "size_bytes": 2639,
+      "modified_time": 1791996094.9241002,
+      "sha256_16": "34a742f96b366809",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000439",
+      "path": "FRONTEND_AI_IMPLEMENTATION.md",
+      "extension": ".md",
+      "stage": "ROOT",
+      "source_type": "text",
+      "size_bytes": 2030,
+      "modified_time": 1791994636.7852256,
+      "sha256_16": "31c827176f5fc08b",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000440",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/API_ROUTE_CATALOG.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5043,7 +5283,7 @@
       "exists": true
     },
     {
-      "file_id": "F000421",
+      "file_id": "F000441",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/__init__.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5055,7 +5295,7 @@
       "exists": true
     },
     {
-      "file_id": "F000422",
+      "file_id": "F000442",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/assistant.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5067,7 +5307,7 @@
       "exists": true
     },
     {
-      "file_id": "F000423",
+      "file_id": "F000443",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/cli.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5079,19 +5319,19 @@
       "exists": true
     },
     {
-      "file_id": "F000424",
+      "file_id": "F000444",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/config.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 876,
-      "modified_time": 1790742583.5160758,
-      "sha256_16": "d489071f8c5c75a1",
+      "size_bytes": 1007,
+      "modified_time": 1791991998.2322407,
+      "sha256_16": "daaa7e9270085be6",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000425",
+      "file_id": "F000445",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/data_tools.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5103,7 +5343,7 @@
       "exists": true
     },
     {
-      "file_id": "F000426",
+      "file_id": "F000446",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/indexer.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5115,7 +5355,7 @@
       "exists": true
     },
     {
-      "file_id": "F000427",
+      "file_id": "F000447",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/llm/__init__.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5127,7 +5367,7 @@
       "exists": true
     },
     {
-      "file_id": "F000428",
+      "file_id": "F000448",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/llm/prompts.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5139,19 +5379,19 @@
       "exists": true
     },
     {
-      "file_id": "F000429",
+      "file_id": "F000449",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/llm/provider.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 1436,
-      "modified_time": 1790742583.6581337,
-      "sha256_16": "c4ca7d0ced9c5769",
+      "size_bytes": 3468,
+      "modified_time": 1791988768.9226527,
+      "sha256_16": "c499b687eef76472",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000430",
+      "file_id": "F000450",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/main.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5163,7 +5403,7 @@
       "exists": true
     },
     {
-      "file_id": "F000431",
+      "file_id": "F000451",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/model_tools.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5175,7 +5415,7 @@
       "exists": true
     },
     {
-      "file_id": "F000432",
+      "file_id": "F000452",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/parsers.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5187,7 +5427,7 @@
       "exists": true
     },
     {
-      "file_id": "F000433",
+      "file_id": "F000453",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/registry.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5199,7 +5439,7 @@
       "exists": true
     },
     {
-      "file_id": "F000434",
+      "file_id": "F000454",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/retrieval.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5211,7 +5451,7 @@
       "exists": true
     },
     {
-      "file_id": "F000435",
+      "file_id": "F000455",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/app/schemas.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5223,7 +5463,7 @@
       "exists": true
     },
     {
-      "file_id": "F000436",
+      "file_id": "F000456",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/ARCHITECTURE.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5235,7 +5475,7 @@
       "exists": true
     },
     {
-      "file_id": "F000437",
+      "file_id": "F000457",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/config/benchmark_questions.json",
       "extension": ".json",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5247,19 +5487,19 @@
       "exists": true
     },
     {
-      "file_id": "F000438",
+      "file_id": "F000458",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/config/config.json",
       "extension": ".json",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
       "size_bytes": 300,
-      "modified_time": 1790742583.7198055,
-      "sha256_16": "f8ddae521c33eb58",
+      "modified_time": 1791992772.676401,
+      "sha256_16": "8d01852a27e656fa",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000439",
+      "file_id": "F000459",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5271,43 +5511,43 @@
       "exists": true
     },
     {
-      "file_id": "F000440",
+      "file_id": "F000460",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/index/chunks.jsonl",
       "extension": ".jsonl",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "other",
-      "size_bytes": 35037037,
-      "modified_time": 1791987883.1179447,
-      "sha256_16": "7edb76fc104a4ab5",
+      "size_bytes": 35186502,
+      "modified_time": 1791988813.4627056,
+      "sha256_16": "05adcd54600ec99a",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000441",
+      "file_id": "F000461",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/index/index_manifest.json",
       "extension": ".json",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
       "size_bytes": 312,
-      "modified_time": 1791987883.1179447,
-      "sha256_16": "67e6aca1bc16a80d",
+      "modified_time": 1791988813.4642165,
+      "sha256_16": "3080a2beaf48d7cc",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000442",
+      "file_id": "F000462",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/index/project_registry.json",
       "extension": ".json",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 244077,
-      "modified_time": 1791987873.0361292,
-      "sha256_16": "67bdd6bf3258c16d",
+      "size_bytes": 246228,
+      "modified_time": 1791988802.5328505,
+      "sha256_16": "7b9ae28a90447771",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000443",
+      "file_id": "F000463",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5319,7 +5559,7 @@
       "exists": true
     },
     {
-      "file_id": "F000444",
+      "file_id": "F000464",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/LLM_SETUP.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5331,7 +5571,7 @@
       "exists": true
     },
     {
-      "file_id": "F000445",
+      "file_id": "F000465",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/build_index_20260930_100318.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5343,7 +5583,7 @@
       "exists": true
     },
     {
-      "file_id": "F000446",
+      "file_id": "F000466",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/build_index_20260930_100336.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5355,7 +5595,7 @@
       "exists": true
     },
     {
-      "file_id": "F000447",
+      "file_id": "F000467",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/build_index_20260930_100446.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5367,7 +5607,7 @@
       "exists": true
     },
     {
-      "file_id": "F000448",
+      "file_id": "F000468",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/run_eval_20260930_102947.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5379,7 +5619,7 @@
       "exists": true
     },
     {
-      "file_id": "F000449",
+      "file_id": "F000469",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/run_eval_20260930_105153.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5391,7 +5631,7 @@
       "exists": true
     },
     {
-      "file_id": "F000450",
+      "file_id": "F000470",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/run_eval_20260930_105711.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5403,7 +5643,7 @@
       "exists": true
     },
     {
-      "file_id": "F000451",
+      "file_id": "F000471",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/run_eval_20260930_110158.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5415,7 +5655,19 @@
       "exists": true
     },
     {
-      "file_id": "F000452",
+      "file_id": "F000472",
+      "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/run_eval_20261014_195553.log",
+      "extension": ".log",
+      "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
+      "source_type": "text",
+      "size_bytes": 2736,
+      "modified_time": 1791987984.348714,
+      "sha256_16": "6b70887c405236b2",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000473",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20260930_100524.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5427,7 +5679,7 @@
       "exists": true
     },
     {
-      "file_id": "F000453",
+      "file_id": "F000474",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20260930_102830.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5439,7 +5691,7 @@
       "exists": true
     },
     {
-      "file_id": "F000454",
+      "file_id": "F000475",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20260930_105041.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5451,7 +5703,7 @@
       "exists": true
     },
     {
-      "file_id": "F000455",
+      "file_id": "F000476",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20260930_105602.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5463,7 +5715,7 @@
       "exists": true
     },
     {
-      "file_id": "F000456",
+      "file_id": "F000477",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20260930_105940.log",
       "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5475,31 +5727,43 @@
       "exists": true
     },
     {
-      "file_id": "F000457",
-      "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/AI_EVALUATION_RESULTS.csv",
-      "extension": ".csv",
+      "file_id": "F000478",
+      "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/logs/verify_phase21_20261014_195431.log",
+      "extension": ".log",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
-      "source_type": "csv",
-      "size_bytes": 979,
-      "modified_time": 1790746365.8089173,
-      "sha256_16": "852169f5c2baf2d8",
+      "source_type": "text",
+      "size_bytes": 900,
+      "modified_time": 1791987953.508006,
+      "sha256_16": "a589eb0668e14b01",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000458",
+      "file_id": "F000479",
+      "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/AI_EVALUATION_RESULTS.csv",
+      "extension": ".csv",
+      "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
+      "source_type": "csv",
+      "size_bytes": 983,
+      "modified_time": 1791987984.067715,
+      "sha256_16": "4eeb33cb1315d164",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000480",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/AI_EVALUATION_SUMMARY.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
       "size_bytes": 221,
-      "modified_time": 1790746365.8098786,
+      "modified_time": 1791987984.068717,
       "sha256_16": "e53270b1fc2372bc",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000459",
+      "file_id": "F000481",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/BUILD_VERIFICATION.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5511,31 +5775,31 @@
       "exists": true
     },
     {
-      "file_id": "F000460",
+      "file_id": "F000482",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/PHASE21_VERIFICATION.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 466,
-      "modified_time": 1790746317.5665827,
-      "sha256_16": "eddab499ea6b6339",
+      "size_bytes": 455,
+      "modified_time": 1791987953.1630535,
+      "sha256_16": "35f22ff5a80bd5b1",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000461",
+      "file_id": "F000483",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/outputs/PYTEST_OUTPUT.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 1527,
-      "modified_time": 1790746317.5665827,
-      "sha256_16": "679e7dcc816753e8",
+      "size_bytes": 1516,
+      "modified_time": 1791987953.1630535,
+      "sha256_16": "052f839e45f31568",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000462",
+      "file_id": "F000484",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/README.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5547,7 +5811,7 @@
       "exists": true
     },
     {
-      "file_id": "F000463",
+      "file_id": "F000485",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/requirements.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5559,7 +5823,7 @@
       "exists": true
     },
     {
-      "file_id": "F000464",
+      "file_id": "F000486",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/RUN_ASSISTANT_API.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5571,19 +5835,19 @@
       "exists": true
     },
     {
-      "file_id": "F000465",
+      "file_id": "F000487",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/RUN_PHASE21.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
       "source_type": "text",
-      "size_bytes": 5936,
-      "modified_time": 1790742583.156595,
-      "sha256_16": "de7fd8f583a9ad0b",
+      "size_bytes": 6111,
+      "modified_time": 1791994075.3291507,
+      "sha256_16": "968f84e25f90465d",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000466",
+      "file_id": "F000488",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/RUN_THIS_ONLY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5595,7 +5859,7 @@
       "exists": true
     },
     {
-      "file_id": "F000467",
+      "file_id": "F000489",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/build_index.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5607,7 +5871,7 @@
       "exists": true
     },
     {
-      "file_id": "F000468",
+      "file_id": "F000490",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/check_powerShell_files.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5619,7 +5883,7 @@
       "exists": true
     },
     {
-      "file_id": "F000469",
+      "file_id": "F000491",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/run_chat.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5631,7 +5895,7 @@
       "exists": true
     },
     {
-      "file_id": "F000470",
+      "file_id": "F000492",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/run_eval.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5643,7 +5907,7 @@
       "exists": true
     },
     {
-      "file_id": "F000471",
+      "file_id": "F000493",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/run_server.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5655,7 +5919,7 @@
       "exists": true
     },
     {
-      "file_id": "F000472",
+      "file_id": "F000494",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/scripts/verify_phase21.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5667,7 +5931,7 @@
       "exists": true
     },
     {
-      "file_id": "F000473",
+      "file_id": "F000495",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/SECURITY.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5679,7 +5943,7 @@
       "exists": true
     },
     {
-      "file_id": "F000474",
+      "file_id": "F000496",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/TESTING_SCOPE.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5691,7 +5955,7 @@
       "exists": true
     },
     {
-      "file_id": "F000475",
+      "file_id": "F000497",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/conftest.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5703,7 +5967,7 @@
       "exists": true
     },
     {
-      "file_id": "F000476",
+      "file_id": "F000498",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_assistant.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5715,7 +5979,7 @@
       "exists": true
     },
     {
-      "file_id": "F000477",
+      "file_id": "F000499",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_data_tools.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5727,7 +5991,7 @@
       "exists": true
     },
     {
-      "file_id": "F000478",
+      "file_id": "F000500",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_fastapi.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5739,7 +6003,7 @@
       "exists": true
     },
     {
-      "file_id": "F000479",
+      "file_id": "F000501",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_indexer_retrieval.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5751,7 +6015,7 @@
       "exists": true
     },
     {
-      "file_id": "F000480",
+      "file_id": "F000502",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_manifest_and_safety.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5763,7 +6027,7 @@
       "exists": true
     },
     {
-      "file_id": "F000481",
+      "file_id": "F000503",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_model_tools.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5775,7 +6039,7 @@
       "exists": true
     },
     {
-      "file_id": "F000482",
+      "file_id": "F000504",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/tests/test_parsers.py",
       "extension": ".py",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5787,7 +6051,7 @@
       "exists": true
     },
     {
-      "file_id": "F000483",
+      "file_id": "F000505",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2/WINDOWS_POWERSHELL_FIX.md",
       "extension": ".md",
       "stage": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2",
@@ -5799,7 +6063,7 @@
       "exists": true
     },
     {
-      "file_id": "F000484",
+      "file_id": "F000506",
       "path": "MAIZE_PHASE21_AI_RESEARCH_ASSISTANT_DROP_IN_V2.zip",
       "extension": ".zip",
       "stage": "ROOT",
@@ -5811,7 +6075,7 @@
       "exists": true
     },
     {
-      "file_id": "F000485",
+      "file_id": "F000507",
       "path": "MAIZE_PHASES_13_15_DROP_IN/config/phase_config.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5823,7 +6087,7 @@
       "exists": true
     },
     {
-      "file_id": "F000486",
+      "file_id": "F000508",
       "path": "MAIZE_PHASES_13_15_DROP_IN/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5835,7 +6099,7 @@
       "exists": true
     },
     {
-      "file_id": "F000487",
+      "file_id": "F000509",
       "path": "MAIZE_PHASES_13_15_DROP_IN/DROP_IN_MANIFEST.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5847,7 +6111,7 @@
       "exists": true
     },
     {
-      "file_id": "F000488",
+      "file_id": "F000510",
       "path": "MAIZE_PHASES_13_15_DROP_IN/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5859,7 +6123,7 @@
       "exists": true
     },
     {
-      "file_id": "F000489",
+      "file_id": "F000511",
       "path": "MAIZE_PHASES_13_15_DROP_IN/logs/phase_13_20260930_084831.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5871,7 +6135,7 @@
       "exists": true
     },
     {
-      "file_id": "F000490",
+      "file_id": "F000512",
       "path": "MAIZE_PHASES_13_15_DROP_IN/logs/phase_14_20260930_084856.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5883,7 +6147,7 @@
       "exists": true
     },
     {
-      "file_id": "F000491",
+      "file_id": "F000513",
       "path": "MAIZE_PHASES_13_15_DROP_IN/logs/phase_15_20260930_085005.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5895,7 +6159,7 @@
       "exists": true
     },
     {
-      "file_id": "F000492",
+      "file_id": "F000514",
       "path": "MAIZE_PHASES_13_15_DROP_IN/logs/README_LOGS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5907,7 +6171,7 @@
       "exists": true
     },
     {
-      "file_id": "F000493",
+      "file_id": "F000515",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/README_MODELS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5919,7 +6183,7 @@
       "exists": true
     },
     {
-      "file_id": "F000494",
+      "file_id": "F000516",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/sdm_advanced_classifier_selected.joblib",
       "extension": ".joblib",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5931,7 +6195,7 @@
       "exists": true
     },
     {
-      "file_id": "F000495",
+      "file_id": "F000517",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/sdm_advanced_regression_selected.joblib",
       "extension": ".joblib",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5943,7 +6207,7 @@
       "exists": true
     },
     {
-      "file_id": "F000496",
+      "file_id": "F000518",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/tlb_advanced_classifier_selected.joblib",
       "extension": ".joblib",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5955,7 +6219,7 @@
       "exists": true
     },
     {
-      "file_id": "F000497",
+      "file_id": "F000519",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/tlb_advanced_regression_selected.joblib",
       "extension": ".joblib",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5967,7 +6231,7 @@
       "exists": true
     },
     {
-      "file_id": "F000498",
+      "file_id": "F000520",
       "path": "MAIZE_PHASES_13_15_DROP_IN/models/yield_advanced_selected.joblib",
       "extension": ".joblib",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5979,7 +6243,7 @@
       "exists": true
     },
     {
-      "file_id": "F000499",
+      "file_id": "F000521",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/ADVANCED_YIELD_FOLD_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -5991,7 +6255,7 @@
       "exists": true
     },
     {
-      "file_id": "F000500",
+      "file_id": "F000522",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/ADVANCED_YIELD_MODEL_COMPARISON.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6003,7 +6267,7 @@
       "exists": true
     },
     {
-      "file_id": "F000501",
+      "file_id": "F000523",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/PHASE13_SUMMARY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6015,7 +6279,7 @@
       "exists": true
     },
     {
-      "file_id": "F000502",
+      "file_id": "F000524",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/SELECTED_YIELD_MODEL.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6027,7 +6291,7 @@
       "exists": true
     },
     {
-      "file_id": "F000503",
+      "file_id": "F000525",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/YIELD_ADVANCED_READY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6039,7 +6303,7 @@
       "exists": true
     },
     {
-      "file_id": "F000504",
+      "file_id": "F000526",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/YIELD_EXPERIMENT_SUMMARY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6051,7 +6315,7 @@
       "exists": true
     },
     {
-      "file_id": "F000505",
+      "file_id": "F000527",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_13_ADVANCED_YIELD/YIELD_UNIT_REAUDIT.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6063,7 +6327,7 @@
       "exists": true
     },
     {
-      "file_id": "F000506",
+      "file_id": "F000528",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/PHASE14_SUMMARY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6075,7 +6339,7 @@
       "exists": true
     },
     {
-      "file_id": "F000507",
+      "file_id": "F000529",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_ADVANCED_READY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6087,7 +6351,7 @@
       "exists": true
     },
     {
-      "file_id": "F000508",
+      "file_id": "F000530",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_CLASS_SUPPORT.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6099,7 +6363,7 @@
       "exists": true
     },
     {
-      "file_id": "F000509",
+      "file_id": "F000531",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_CLASSIFICATION_COMPARISON.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6111,7 +6375,7 @@
       "exists": true
     },
     {
-      "file_id": "F000510",
+      "file_id": "F000532",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_CLASSIFICATION_FOLD_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6123,7 +6387,7 @@
       "exists": true
     },
     {
-      "file_id": "F000511",
+      "file_id": "F000533",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_CONFUSION_MATRICES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6135,7 +6399,7 @@
       "exists": true
     },
     {
-      "file_id": "F000512",
+      "file_id": "F000534",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_REGRESSION_COMPARISON.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6147,7 +6411,7 @@
       "exists": true
     },
     {
-      "file_id": "F000513",
+      "file_id": "F000535",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_REGRESSION_FOLD_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6159,7 +6423,7 @@
       "exists": true
     },
     {
-      "file_id": "F000514",
+      "file_id": "F000536",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_SELECTED_CLASSIFICATION.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6171,7 +6435,7 @@
       "exists": true
     },
     {
-      "file_id": "F000515",
+      "file_id": "F000537",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/SDM_SELECTED_REGRESSION.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6183,7 +6447,7 @@
       "exists": true
     },
     {
-      "file_id": "F000516",
+      "file_id": "F000538",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_ADVANCED_READY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6195,7 +6459,7 @@
       "exists": true
     },
     {
-      "file_id": "F000517",
+      "file_id": "F000539",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_CLASS_SUPPORT.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6207,7 +6471,7 @@
       "exists": true
     },
     {
-      "file_id": "F000518",
+      "file_id": "F000540",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_CLASSIFICATION_COMPARISON.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6219,7 +6483,7 @@
       "exists": true
     },
     {
-      "file_id": "F000519",
+      "file_id": "F000541",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_CLASSIFICATION_FOLD_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6231,7 +6495,7 @@
       "exists": true
     },
     {
-      "file_id": "F000520",
+      "file_id": "F000542",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_CONFUSION_MATRICES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6243,7 +6507,7 @@
       "exists": true
     },
     {
-      "file_id": "F000521",
+      "file_id": "F000543",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_REGRESSION_COMPARISON.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6255,7 +6519,7 @@
       "exists": true
     },
     {
-      "file_id": "F000522",
+      "file_id": "F000544",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_REGRESSION_FOLD_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6267,7 +6531,7 @@
       "exists": true
     },
     {
-      "file_id": "F000523",
+      "file_id": "F000545",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_SELECTED_CLASSIFICATION.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6279,7 +6543,7 @@
       "exists": true
     },
     {
-      "file_id": "F000524",
+      "file_id": "F000546",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_14_ADVANCED_DISEASE/TLB_SELECTED_REGRESSION.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6291,7 +6555,7 @@
       "exists": true
     },
     {
-      "file_id": "F000525",
+      "file_id": "F000547",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/BREEDING_INDEX_CONFIG.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6303,7 +6567,7 @@
       "exists": true
     },
     {
-      "file_id": "F000526",
+      "file_id": "F000548",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/CLUSTER_PROFILES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6315,7 +6579,7 @@
       "exists": true
     },
     {
-      "file_id": "F000527",
+      "file_id": "F000549",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/GENOTYPE_CLUSTERS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6327,7 +6591,7 @@
       "exists": true
     },
     {
-      "file_id": "F000528",
+      "file_id": "F000550",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/GENOTYPE_SCREENING_PROFILES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6339,7 +6603,7 @@
       "exists": true
     },
     {
-      "file_id": "F000529",
+      "file_id": "F000551",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/KMEANS_SILHOUETTE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6351,7 +6615,7 @@
       "exists": true
     },
     {
-      "file_id": "F000530",
+      "file_id": "F000552",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/MULTI_TRAIT_GENOTYPE_PROFILE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6363,7 +6627,7 @@
       "exists": true
     },
     {
-      "file_id": "F000531",
+      "file_id": "F000553",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PARETO_FRONT_GENOTYPES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6375,7 +6639,7 @@
       "exists": true
     },
     {
-      "file_id": "F000532",
+      "file_id": "F000554",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PCA_LOADINGS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6387,7 +6651,7 @@
       "exists": true
     },
     {
-      "file_id": "F000533",
+      "file_id": "F000555",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PCA_PC1_PC2.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6399,7 +6663,7 @@
       "exists": true
     },
     {
-      "file_id": "F000534",
+      "file_id": "F000556",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PCA_SCORES.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6411,7 +6675,7 @@
       "exists": true
     },
     {
-      "file_id": "F000535",
+      "file_id": "F000557",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PCA_VARIANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6423,7 +6687,7 @@
       "exists": true
     },
     {
-      "file_id": "F000536",
+      "file_id": "F000558",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/PHASE15_SUMMARY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6435,7 +6699,7 @@
       "exists": true
     },
     {
-      "file_id": "F000537",
+      "file_id": "F000559",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/PHASE_15_BREEDING_INTELLIGENCE/TRAIT_CORRELATIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6447,7 +6711,7 @@
       "exists": true
     },
     {
-      "file_id": "F000538",
+      "file_id": "F000560",
       "path": "MAIZE_PHASES_13_15_DROP_IN/outputs/README_OUTPUTS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6459,7 +6723,7 @@
       "exists": true
     },
     {
-      "file_id": "F000539",
+      "file_id": "F000561",
       "path": "MAIZE_PHASES_13_15_DROP_IN/phase_state.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6471,7 +6735,7 @@
       "exists": true
     },
     {
-      "file_id": "F000540",
+      "file_id": "F000562",
       "path": "MAIZE_PHASES_13_15_DROP_IN/README.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6483,7 +6747,7 @@
       "exists": true
     },
     {
-      "file_id": "F000541",
+      "file_id": "F000563",
       "path": "MAIZE_PHASES_13_15_DROP_IN/requirements.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6495,7 +6759,7 @@
       "exists": true
     },
     {
-      "file_id": "F000542",
+      "file_id": "F000564",
       "path": "MAIZE_PHASES_13_15_DROP_IN/RUN_PHASES_13_15.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6507,7 +6771,7 @@
       "exists": true
     },
     {
-      "file_id": "F000543",
+      "file_id": "F000565",
       "path": "MAIZE_PHASES_13_15_DROP_IN/RUN_THIS_ONLY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6519,7 +6783,7 @@
       "exists": true
     },
     {
-      "file_id": "F000544",
+      "file_id": "F000566",
       "path": "MAIZE_PHASES_13_15_DROP_IN/scripts/common_13_15.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6531,7 +6795,7 @@
       "exists": true
     },
     {
-      "file_id": "F000545",
+      "file_id": "F000567",
       "path": "MAIZE_PHASES_13_15_DROP_IN/scripts/phase13_advanced_yield.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6543,7 +6807,7 @@
       "exists": true
     },
     {
-      "file_id": "F000546",
+      "file_id": "F000568",
       "path": "MAIZE_PHASES_13_15_DROP_IN/scripts/phase14_advanced_disease.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6555,7 +6819,7 @@
       "exists": true
     },
     {
-      "file_id": "F000547",
+      "file_id": "F000569",
       "path": "MAIZE_PHASES_13_15_DROP_IN/scripts/phase15_breeding_intelligence.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6567,7 +6831,7 @@
       "exists": true
     },
     {
-      "file_id": "F000548",
+      "file_id": "F000570",
       "path": "MAIZE_PHASES_13_15_DROP_IN/scripts/verify_phase13_15.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6579,7 +6843,7 @@
       "exists": true
     },
     {
-      "file_id": "F000549",
+      "file_id": "F000571",
       "path": "MAIZE_PHASES_13_15_DROP_IN/V3_FIXES.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN",
@@ -6591,7 +6855,7 @@
       "exists": true
     },
     {
-      "file_id": "F000550",
+      "file_id": "F000572",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/config/phase_config.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6603,7 +6867,7 @@
       "exists": true
     },
     {
-      "file_id": "F000551",
+      "file_id": "F000573",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6615,7 +6879,7 @@
       "exists": true
     },
     {
-      "file_id": "F000552",
+      "file_id": "F000574",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/DROP_IN_MANIFEST.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6627,7 +6891,7 @@
       "exists": true
     },
     {
-      "file_id": "F000553",
+      "file_id": "F000575",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6639,7 +6903,7 @@
       "exists": true
     },
     {
-      "file_id": "F000554",
+      "file_id": "F000576",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/logs/phase_13_20260929_234907.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6651,7 +6915,7 @@
       "exists": true
     },
     {
-      "file_id": "F000555",
+      "file_id": "F000577",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/logs/phase_14_20260929_234907.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6663,7 +6927,7 @@
       "exists": true
     },
     {
-      "file_id": "F000556",
+      "file_id": "F000578",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/logs/phase_15_20260929_234908.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6675,7 +6939,7 @@
       "exists": true
     },
     {
-      "file_id": "F000557",
+      "file_id": "F000579",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/logs/README_LOGS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6687,7 +6951,7 @@
       "exists": true
     },
     {
-      "file_id": "F000558",
+      "file_id": "F000580",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/models/README_MODELS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6699,7 +6963,7 @@
       "exists": true
     },
     {
-      "file_id": "F000559",
+      "file_id": "F000581",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/outputs/README_OUTPUTS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6711,7 +6975,7 @@
       "exists": true
     },
     {
-      "file_id": "F000560",
+      "file_id": "F000582",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/phase_state.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6723,7 +6987,7 @@
       "exists": true
     },
     {
-      "file_id": "F000561",
+      "file_id": "F000583",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/README.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6735,7 +6999,7 @@
       "exists": true
     },
     {
-      "file_id": "F000562",
+      "file_id": "F000584",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/requirements.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6747,7 +7011,7 @@
       "exists": true
     },
     {
-      "file_id": "F000563",
+      "file_id": "F000585",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/RUN_PHASES_13_15.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6759,7 +7023,7 @@
       "exists": true
     },
     {
-      "file_id": "F000564",
+      "file_id": "F000586",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/RUN_THIS_ONLY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6771,7 +7035,7 @@
       "exists": true
     },
     {
-      "file_id": "F000565",
+      "file_id": "F000587",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/scripts/common_13_15.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6783,7 +7047,7 @@
       "exists": true
     },
     {
-      "file_id": "F000566",
+      "file_id": "F000588",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/scripts/phase13_advanced_yield.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6795,7 +7059,7 @@
       "exists": true
     },
     {
-      "file_id": "F000567",
+      "file_id": "F000589",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/scripts/phase14_advanced_disease.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6807,7 +7071,7 @@
       "exists": true
     },
     {
-      "file_id": "F000568",
+      "file_id": "F000590",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/scripts/phase15_breeding_intelligence.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6819,7 +7083,7 @@
       "exists": true
     },
     {
-      "file_id": "F000569",
+      "file_id": "F000591",
       "path": "MAIZE_PHASES_13_15_DROP_IN_OLD/scripts/verify_phase13_15.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_13_15_DROP_IN_OLD",
@@ -6831,7 +7095,7 @@
       "exists": true
     },
     {
-      "file_id": "F000570",
+      "file_id": "F000592",
       "path": "MAIZE_PHASES_16_18_DROP_IN/config/phase_config.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6843,7 +7107,7 @@
       "exists": true
     },
     {
-      "file_id": "F000571",
+      "file_id": "F000593",
       "path": "MAIZE_PHASES_16_18_DROP_IN/config/PREDICTION_INPUT_TEMPLATE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6855,7 +7119,7 @@
       "exists": true
     },
     {
-      "file_id": "F000572",
+      "file_id": "F000594",
       "path": "MAIZE_PHASES_16_18_DROP_IN/config/WEATHER_DISEASE_LINKED_TEMPLATE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6867,7 +7131,7 @@
       "exists": true
     },
     {
-      "file_id": "F000573",
+      "file_id": "F000595",
       "path": "MAIZE_PHASES_16_18_DROP_IN/CONTINGENCY_PLAN.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6879,7 +7143,7 @@
       "exists": true
     },
     {
-      "file_id": "F000574",
+      "file_id": "F000596",
       "path": "MAIZE_PHASES_16_18_DROP_IN/DROP_IN_MANIFEST.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6891,7 +7155,7 @@
       "exists": true
     },
     {
-      "file_id": "F000575",
+      "file_id": "F000597",
       "path": "MAIZE_PHASES_16_18_DROP_IN/INSTALL_REQUIREMENTS.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6903,7 +7167,7 @@
       "exists": true
     },
     {
-      "file_id": "F000576",
+      "file_id": "F000598",
       "path": "MAIZE_PHASES_16_18_DROP_IN/logs/phase_16_20260930_085815.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6915,7 +7179,7 @@
       "exists": true
     },
     {
-      "file_id": "F000577",
+      "file_id": "F000599",
       "path": "MAIZE_PHASES_16_18_DROP_IN/logs/phase_17_20260930_085820.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6927,7 +7191,7 @@
       "exists": true
     },
     {
-      "file_id": "F000578",
+      "file_id": "F000600",
       "path": "MAIZE_PHASES_16_18_DROP_IN/logs/phase_18_20260930_090125.log",
       "extension": ".log",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6939,7 +7203,7 @@
       "exists": true
     },
     {
-      "file_id": "F000579",
+      "file_id": "F000601",
       "path": "MAIZE_PHASES_16_18_DROP_IN/models/README_MODELS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6951,7 +7215,7 @@
       "exists": true
     },
     {
-      "file_id": "F000580",
+      "file_id": "F000602",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/16_WEATHER_DISEASE/WEATHER_LINKAGE_AUDIT.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6963,7 +7227,7 @@
       "exists": true
     },
     {
-      "file_id": "F000581",
+      "file_id": "F000603",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/16_WEATHER_DISEASE/WEATHER_MODEL_STATUS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6975,7 +7239,7 @@
       "exists": true
     },
     {
-      "file_id": "F000582",
+      "file_id": "F000604",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/ERROR_ANALYSIS_SUMMARY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6987,7 +7251,7 @@
       "exists": true
     },
     {
-      "file_id": "F000583",
+      "file_id": "F000605",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/EXPLAINABILITY_STATUS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -6999,7 +7263,7 @@
       "exists": true
     },
     {
-      "file_id": "F000584",
+      "file_id": "F000606",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/PHASE17_SUMMARY.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7011,7 +7275,7 @@
       "exists": true
     },
     {
-      "file_id": "F000585",
+      "file_id": "F000607",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_CLASSIFICATION_IMPORTANCE.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7023,7 +7287,7 @@
       "exists": true
     },
     {
-      "file_id": "F000586",
+      "file_id": "F000608",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_CLASSIFICATION_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7035,7 +7299,7 @@
       "exists": true
     },
     {
-      "file_id": "F000587",
+      "file_id": "F000609",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_CLASSIFICATION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7047,7 +7311,7 @@
       "exists": true
     },
     {
-      "file_id": "F000588",
+      "file_id": "F000610",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_REGRESSION_IMPORTANCE.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7059,7 +7323,7 @@
       "exists": true
     },
     {
-      "file_id": "F000589",
+      "file_id": "F000611",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_REGRESSION_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7071,7 +7335,7 @@
       "exists": true
     },
     {
-      "file_id": "F000590",
+      "file_id": "F000612",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/SDM_REGRESSION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7083,7 +7347,7 @@
       "exists": true
     },
     {
-      "file_id": "F000591",
+      "file_id": "F000613",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_CLASSIFICATION_IMPORTANCE.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7095,7 +7359,7 @@
       "exists": true
     },
     {
-      "file_id": "F000592",
+      "file_id": "F000614",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_CLASSIFICATION_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7107,7 +7371,7 @@
       "exists": true
     },
     {
-      "file_id": "F000593",
+      "file_id": "F000615",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_CLASSIFICATION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7119,7 +7383,7 @@
       "exists": true
     },
     {
-      "file_id": "F000594",
+      "file_id": "F000616",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_REGRESSION_IMPORTANCE.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7131,7 +7395,7 @@
       "exists": true
     },
     {
-      "file_id": "F000595",
+      "file_id": "F000617",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_REGRESSION_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7143,7 +7407,7 @@
       "exists": true
     },
     {
-      "file_id": "F000596",
+      "file_id": "F000618",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/TLB_REGRESSION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7155,7 +7419,7 @@
       "exists": true
     },
     {
-      "file_id": "F000597",
+      "file_id": "F000619",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/YIELD_REGRESSION_IMPORTANCE.png",
       "extension": ".png",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7167,7 +7431,7 @@
       "exists": true
     },
     {
-      "file_id": "F000598",
+      "file_id": "F000620",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/YIELD_REGRESSION_PERMUTATION_IMPORTANCE.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7179,7 +7443,7 @@
       "exists": true
     },
     {
-      "file_id": "F000599",
+      "file_id": "F000621",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/17_EXPLAINABILITY/YIELD_REGRESSION_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7191,7 +7455,7 @@
       "exists": true
     },
     {
-      "file_id": "F000600",
+      "file_id": "F000622",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/18_PREDICTION_ENGINE/MODEL_AVAILABILITY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7203,7 +7467,7 @@
       "exists": true
     },
     {
-      "file_id": "F000601",
+      "file_id": "F000623",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/18_PREDICTION_ENGINE/MODEL_RUNTIME_REGISTRY.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7215,7 +7479,7 @@
       "exists": true
     },
     {
-      "file_id": "F000602",
+      "file_id": "F000624",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/18_PREDICTION_ENGINE/PREDICTION_ENGINE_USAGE.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7227,7 +7491,7 @@
       "exists": true
     },
     {
-      "file_id": "F000603",
+      "file_id": "F000625",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/18_PREDICTION_ENGINE/PREDICTION_INPUT_SCHEMA.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7239,7 +7503,7 @@
       "exists": true
     },
     {
-      "file_id": "F000604",
+      "file_id": "F000626",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/18_PREDICTION_ENGINE/SAMPLE_PREDICTIONS.csv",
       "extension": ".csv",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7251,7 +7515,7 @@
       "exists": true
     },
     {
-      "file_id": "F000605",
+      "file_id": "F000627",
       "path": "MAIZE_PHASES_16_18_DROP_IN/outputs/README_OUTPUTS.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7263,7 +7527,7 @@
       "exists": true
     },
     {
-      "file_id": "F000606",
+      "file_id": "F000628",
       "path": "MAIZE_PHASES_16_18_DROP_IN/phase_state.json",
       "extension": ".json",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7275,7 +7539,7 @@
       "exists": true
     },
     {
-      "file_id": "F000607",
+      "file_id": "F000629",
       "path": "MAIZE_PHASES_16_18_DROP_IN/README.md",
       "extension": ".md",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7287,7 +7551,7 @@
       "exists": true
     },
     {
-      "file_id": "F000608",
+      "file_id": "F000630",
       "path": "MAIZE_PHASES_16_18_DROP_IN/requirements.txt",
       "extension": ".txt",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7299,7 +7563,7 @@
       "exists": true
     },
     {
-      "file_id": "F000609",
+      "file_id": "F000631",
       "path": "MAIZE_PHASES_16_18_DROP_IN/RUN_PHASES_16_18.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7311,7 +7575,7 @@
       "exists": true
     },
     {
-      "file_id": "F000610",
+      "file_id": "F000632",
       "path": "MAIZE_PHASES_16_18_DROP_IN/RUN_PREDICTION.ps1",
       "extension": ".ps1",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7323,7 +7587,7 @@
       "exists": true
     },
     {
-      "file_id": "F000611",
+      "file_id": "F000633",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/common_16_18.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7335,7 +7599,7 @@
       "exists": true
     },
     {
-      "file_id": "F000612",
+      "file_id": "F000634",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/phase16_weather_disease.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7347,7 +7611,7 @@
       "exists": true
     },
     {
-      "file_id": "F000613",
+      "file_id": "F000635",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/phase17_explainability.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7359,7 +7623,7 @@
       "exists": true
     },
     {
-      "file_id": "F000614",
+      "file_id": "F000636",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/phase18_prediction_engine.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7371,7 +7635,7 @@
       "exists": true
     },
     {
-      "file_id": "F000615",
+      "file_id": "F000637",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/predict_new.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7383,7 +7647,7 @@
       "exists": true
     },
     {
-      "file_id": "F000616",
+      "file_id": "F000638",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/prediction_engine.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7395,7 +7659,7 @@
       "exists": true
     },
     {
-      "file_id": "F000617",
+      "file_id": "F000639",
       "path": "MAIZE_PHASES_16_18_DROP_IN/scripts/verify_phase16_18.py",
       "extension": ".py",
       "stage": "MAIZE_PHASES_16_18_DROP_IN",
@@ -7407,7 +7671,7 @@
       "exists": true
     },
     {
-      "file_id": "F000618",
+      "file_id": "F000640",
       "path": "MAIZE_PROJECT_MASTER_RUNNER_FINAL.ps1",
       "extension": ".ps1",
       "stage": "ROOT",
@@ -7419,31 +7683,31 @@
       "exists": true
     },
     {
-      "file_id": "F000619",
+      "file_id": "F000641",
       "path": "MAIZE_PROJECT_MASTER_RUNNER_FINAL_v4.ps1",
       "extension": ".ps1",
       "stage": "ROOT",
       "source_type": "text",
-      "size_bytes": 32851,
-      "modified_time": 1790746650.5799954,
-      "sha256_16": "ba629ca286b9850e",
+      "size_bytes": 30898,
+      "modified_time": 1791994602.9615586,
+      "sha256_16": "101db05b05be1997",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000620",
+      "file_id": "F000642",
       "path": "MASTER_RUN_LOGS/MASTER_PROJECT_STATUS.json",
       "extension": ".json",
       "stage": "MASTER_RUN_LOGS",
       "source_type": "text",
       "size_bytes": 4290,
-      "modified_time": 1791987785.3602092,
-      "sha256_16": "59042d7a00dc5de2",
+      "modified_time": 1791987984.534913,
+      "sha256_16": "d5274c26091195f5",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000621",
+      "file_id": "F000643",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_102812.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7455,7 +7719,7 @@
       "exists": true
     },
     {
-      "file_id": "F000622",
+      "file_id": "F000644",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_105025.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7467,7 +7731,7 @@
       "exists": true
     },
     {
-      "file_id": "F000623",
+      "file_id": "F000645",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_105546.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7479,7 +7743,7 @@
       "exists": true
     },
     {
-      "file_id": "F000624",
+      "file_id": "F000646",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_105919.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7491,7 +7755,7 @@
       "exists": true
     },
     {
-      "file_id": "F000625",
+      "file_id": "F000647",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_110845.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7503,7 +7767,7 @@
       "exists": true
     },
     {
-      "file_id": "F000626",
+      "file_id": "F000648",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_123214.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7515,7 +7779,7 @@
       "exists": true
     },
     {
-      "file_id": "F000627",
+      "file_id": "F000649",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20260930_140524.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7527,7 +7791,7 @@
       "exists": true
     },
     {
-      "file_id": "F000628",
+      "file_id": "F000650",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_194621.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7539,7 +7803,7 @@
       "exists": true
     },
     {
-      "file_id": "F000629",
+      "file_id": "F000651",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_195304.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
@@ -7551,43 +7815,91 @@
       "exists": true
     },
     {
-      "file_id": "F000630",
+      "file_id": "F000652",
       "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_195413.log",
       "extension": ".log",
       "stage": "MASTER_RUN_LOGS",
       "source_type": "text",
-      "size_bytes": 2919,
-      "modified_time": 1791987871.038388,
-      "sha256_16": "8c03e72e8e971d3d",
+      "size_bytes": 5347,
+      "modified_time": 1791987984.7309237,
+      "sha256_16": "3affb4fd208a702e",
       "indexable": true,
       "exists": true
     },
     {
-      "file_id": "F000631",
+      "file_id": "F000653",
+      "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_213039.log",
+      "extension": ".log",
+      "stage": "MASTER_RUN_LOGS",
+      "source_type": "text",
+      "size_bytes": 957,
+      "modified_time": 1791993641.9585252,
+      "sha256_16": "9dc2901e91870f5e",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000654",
+      "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_214841.log",
+      "extension": ".log",
+      "stage": "MASTER_RUN_LOGS",
+      "source_type": "text",
+      "size_bytes": 959,
+      "modified_time": 1791994723.3444443,
+      "sha256_16": "0b33108dbd5c72cb",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000655",
+      "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_215634.log",
+      "extension": ".log",
+      "stage": "MASTER_RUN_LOGS",
+      "source_type": "text",
+      "size_bytes": 959,
+      "modified_time": 1791995196.8081026,
+      "sha256_16": "e80c1a8d141a9c3e",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000656",
+      "path": "MASTER_RUN_LOGS/MASTER_RUN_20261014_220201.log",
+      "extension": ".log",
+      "stage": "MASTER_RUN_LOGS",
+      "source_type": "text",
+      "size_bytes": 959,
+      "modified_time": 1791995523.4751432,
+      "sha256_16": "914cf843b62b7845",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000657",
       "path": "MASTER_RUN_LOGS/SERVICE_LAUNCHERS/START_AI_ASSISTANT.cmd",
       "extension": ".cmd",
       "stage": "MASTER_RUN_LOGS",
       "source_type": "other",
       "size_bytes": 1020,
-      "modified_time": 1790757324.100392,
+      "modified_time": 1791993639.7261467,
       "sha256_16": "d23e9c315362f6bc",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000632",
+      "file_id": "F000658",
       "path": "MASTER_RUN_LOGS/SERVICE_LAUNCHERS/START_FASTAPI.cmd",
       "extension": ".cmd",
       "stage": "MASTER_RUN_LOGS",
       "source_type": "other",
-      "size_bytes": 766,
-      "modified_time": 1790757324.0994253,
-      "sha256_16": "77d145f9c2e93a4d",
+      "size_bytes": 831,
+      "modified_time": 1791995521.2807555,
+      "sha256_16": "8d826e4416119b64",
       "indexable": false,
       "exists": true
     },
     {
-      "file_id": "F000633",
+      "file_id": "F000659",
       "path": "PROJECT_FILE_MANIFEST.csv",
       "extension": ".csv",
       "stage": "ROOT",
@@ -7599,7 +7911,19 @@
       "exists": true
     },
     {
-      "file_id": "F000634",
+      "file_id": "F000660",
+      "path": "README.md",
+      "extension": ".md",
+      "stage": "ROOT",
+      "source_type": "text",
+      "size_bytes": 20,
+      "modified_time": 1791988632.0632486,
+      "sha256_16": "9af83f16139dd520",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000661",
       "path": "README_PROJECT.txt",
       "extension": ".txt",
       "stage": "ROOT",
@@ -7611,7 +7935,7 @@
       "exists": true
     },
     {
-      "file_id": "F000635",
+      "file_id": "F000662",
       "path": "RUN_ALL_MAIZE_PROJECT.ps1",
       "extension": ".ps1",
       "stage": "ROOT",
@@ -7623,7 +7947,7 @@
       "exists": true
     },
     {
-      "file_id": "F000636",
+      "file_id": "F000663",
       "path": "sample_prediction_input.csv",
       "extension": ".csv",
       "stage": "ROOT",
@@ -7631,6 +7955,18 @@
       "size_bytes": 202,
       "modified_time": 1790739087.8921287,
       "sha256_16": "6084b466b5ce2854",
+      "indexable": true,
+      "exists": true
+    },
+    {
+      "file_id": "F000664",
+      "path": "test_openai.py",
+      "extension": ".py",
+      "stage": "ROOT",
+      "source_type": "text",
+      "size_bytes": 392,
+      "modified_time": 1791988736.4309707,
+      "sha256_16": "5344ea719dc3e6ed",
       "indexable": true,
       "exists": true
     }

@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [string]$ApiHost = '127.0.0.1',
-    [int]$Port = 8000,
+    [int]$Port = 9095,
     [switch]$Reload
 )
 $ErrorActionPreference = 'Stop'

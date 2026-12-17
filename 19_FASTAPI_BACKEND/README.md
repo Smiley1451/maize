@@ -32,10 +32,10 @@ A direct start is also available:
 
 Default URLs:
 
-- API: http://127.0.0.1:8000
-- Swagger: http://127.0.0.1:8000/docs
-- ReDoc: http://127.0.0.1:8000/redoc
-- OpenAPI JSON: http://127.0.0.1:8000/openapi.json
+- API: http://127.0.0.1:9095
+- Swagger: http://127.0.0.1:9095/docs
+- ReDoc: http://127.0.0.1:9095/redoc
+- OpenAPI JSON: http://127.0.0.1:9095/openapi.json
 
 ## API groups
 

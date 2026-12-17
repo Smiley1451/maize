@@ -7,6 +7,6 @@
   "retrieval_top_k": 8,
   "csv_search_top_k": 12,
   "llm_max_evidence_chars": 30000,
-  "phase19_url": "http://127.0.0.1:8000",
+  "phase19_url": "http://127.0.0.1:9095",
   "assistant_port": 8010
 }

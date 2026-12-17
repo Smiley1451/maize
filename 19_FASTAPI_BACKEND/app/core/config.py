@@ -2,6 +2,11 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parents[3] / ".env")
+except ImportError:
+    pass
 
 
 def discover_project_root() -> Path:
@@ -40,7 +45,7 @@ LOG_DIR = BACKEND_ROOT / "logs"
 APP_NAME = os.getenv("MAIZE_API_NAME", "Maize AI/ML Research API")
 APP_VERSION = os.getenv("MAIZE_API_VERSION", "0.1.0")
 HOST = os.getenv("MAIZE_API_HOST", "127.0.0.1")
-PORT = int(os.getenv("MAIZE_API_PORT", "8000"))
+PORT = int(os.getenv("MAIZE_API_PORT", "9095"))
 API_PREFIX = os.getenv("MAIZE_API_PREFIX", "/api/v1")
 API_KEY = os.getenv("MAIZE_API_KEY", "").strip()
 CORS_ORIGINS = [x.strip() for x in os.getenv("MAIZE_CORS_ORIGINS", "*").split(",") if x.strip()]

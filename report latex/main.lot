@@ -1,0 +1,10 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Advanced Grain Yield Regression Performance (Phase 13, 5-Fold GroupKFold)}}{7}{table.caption.11}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Baseline Grain Yield Models (Stage 02 Independent Holdout Test Split)}}{7}{table.caption.12}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces TLB Regression (5-Fold GroupKFold) and Classification Performance}}{7}{table.caption.14}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces SDM Regression (5-Fold GroupKFold) and Classification Performance}}{8}{table.caption.16}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Stage 06 Group-Aware Hyperparameter Tuning Results}}{8}{table.caption.18}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Top Pareto-Optimal Maize Genotypes Identified by Multi-Trait Screening}}{11}{table.caption.23}%
+\addvspace {10\p@ }

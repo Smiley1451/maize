@@ -2,11 +2,11 @@ services:
   maize-api:
     build: .
     ports:
-      - "8000:8000"
+      - "9095:9095"
     environment:
       MAIZE_PROJECT_ROOT: /project
       MAIZE_API_HOST: 0.0.0.0
-      MAIZE_API_PORT: 8000
+      MAIZE_API_PORT: 9095
     volumes:
       - ..:/project:ro
     restart: unless-stopped

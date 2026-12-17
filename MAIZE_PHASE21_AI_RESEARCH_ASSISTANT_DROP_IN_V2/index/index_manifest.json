@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-10-14T19:55:40",
+  "built_at": "2026-10-15T07:25:27",
   "project_root": "D:\\MAIZE_AI_ML_DIGITALIZATION_PROJECT_FINAL\\MAIZE_AI_ML_DIGITALIZATION_PROJECT",
-  "file_count": 636,
-  "chunk_count": 55202,
+  "file_count": 664,
+  "chunk_count": 55728,
   "source_counts": {
     "pdf": 4,
     "csv": 267,
-    "text": 275
+    "text": 299
   },
   "errors": [],
-  "duration_sec": 9.511
+  "duration_sec": 13.934
 }

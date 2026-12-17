@@ -1,0 +1,29 @@
+\chapter{Reflections}
+
+This chapter synthesizes the quantitative outcomes achieved during the 12-week internship at the BOSTON--RVCE Centre of Excellence and reflects on the technical competencies and professional soft skills developed throughout the project.
+
+\section{Results}
+The internship successfully delivered a verified, end-to-end \textbf{Maize AI/ML Digitalization and Predictive Breeding Intelligence Platform} spanning 21 modular phases:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Data Reliability:} Resolved yield unit inconsistencies (\texttt{t/ha} vs.\ \texttt{kg/ha}) across four raw research PDFs and produced strict, leakage-audited production datasets covering 106 cross-domain matched genotypes.
+    \item \textbf{Model Benchmarking:} Evaluated 31 baseline algorithms and serialized 50 \texttt{.joblib} artifacts, establishing \textbf{Extra Trees Regressor} for Grain Yield ($\text{RMSE}=1,645.59\text{ kg/ha}$, $R^2=0.5651$) and \gls{sdm} \gls{pdi} ($\text{MAE}=15.50$, $\text{Test } R^2=0.3885$), \textbf{Ridge Regression} for \gls{tlb} scoring ($\text{MAE}=0.8050$), and \textbf{Random Forest Classifier} for \gls{tlb} reaction classification ($\text{Macro-F1}=0.4916$).
+    \item \textbf{Breeding \& Deployment Impact:} Isolated 14 Pareto-optimal maize hybrids, deployed a FastAPI backend passing 83/83 automated tests, and delivered a grounded \gls{rag} research assistant.
+\end{itemize}
+
+\section{Learning Outcomes}
+\textbf{Technical Knowledge Acquired:}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Agricultural Data Engineering \& Leakage Prevention:} Mastered PDF table extraction, genotype alias normalization, and strict \texttt{GroupKFold} and \gls{loeo} cross-validation to prevent optimistic data leakage.
+    \item \textbf{Small-$N$ \& Imbalanced ML Modeling:} Understood why randomized ensembles (Extra Trees) and $L_2$-regularized linear models (Ridge) outperform deep boosting on noisy, small-sample biological trials, and why Balanced Accuracy and Macro-F1 are essential under severe class imbalance.
+    \item \textbf{Production MLOps \& Grounded RAG:} Built schema-validated FastAPI microservices \cite{fastapi_docs}, automated \texttt{pytest} suites, and \gls{tfidf} + LLM retrieval pipelines with verifiable source citations.
+\end{itemize}
+
+\textbf{Soft Skills Acquired:}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Team Collaboration:} Coordinated effectively as a two-member engineering team across modular pipeline phases with clear interface contracts and shared documentation.
+    \item \textbf{Scientific Integrity \& Communication:} Presented complex agronomic metrics and negative cross-environment generalization findings transparently during weekly CoE reviews.
+    \item \textbf{Time \& Milestone Management:} Delivered tested, reproducible software and comprehensive documentation within the 12-week schedule (20th August to 21st November, 2026).
+\end{itemize}
+
+\section{Conclusion}
+The 12-week Summer Internship at the BOSTON--RVCE Centre of Excellence in AI Research and Business Solutions transformed raw, unstructured maize breeding records into a reproducible, production-ready AI/ML platform. By combining strict data governance, leakage-safe modeling, multi-objective Pareto screening, and grounded conversational AI, the system provides a transparent foundation for data-driven crop improvement while clearly documenting the need for multi-season, multi-location trials prior to field-wide operational deployment.

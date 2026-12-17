@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('menu','index','chat','test','eval','verify','status','rebuild','install')]
+    [ValidateSet('menu','index','chat','test','eval','verify','status','rebuild','install','start-api')]
     [string]$Action='menu'
 )
 
@@ -115,6 +115,7 @@ switch ($Action) {
         Run-Python 'build_index.py'
     }
     'install' { Install-Deps }
+    'start-api' { Run-Python 'run_server.py' }
     'menu' {
         while ($true) {
             Write-Host ''
@@ -127,6 +128,7 @@ switch ($Action) {
             Write-Host '4 = Verify and evaluate everything'
             Write-Host '5 = Status'
             Write-Host '6 = Install requirements'
+            Write-Host '9 = Start AI API Server (Port 8010)'
             Write-Host '7 = Rebuild index from scratch'
             Write-Host '8 = Exit'
             $choice = Read-Host 'Press a number'
@@ -139,6 +141,7 @@ switch ($Action) {
                     '4' { Run-Python 'verify_phase21.py'; Run-Python 'run_eval.py' }
                     '5' { Status }
                     '6' { Install-Deps }
+                    '9' { Run-Python 'run_server.py' }
                     '7' { & $MyInvocation.MyCommand.Path -Action rebuild }
                     default { Write-Host 'Invalid option.' -ForegroundColor Red }
                 }

@@ -1,0 +1,28 @@
+\chapter{Activities of the Department}
+\sloppy
+
+Within the \textbf{Department of Computer Science and Engineering} and the \textbf{BOSTON--RVCE Centre of Excellence in AI Research and Business Solutions}, our internship pod operated at the intersection of agricultural data engineering, statistical machine learning, and production backend deployment. This chapter outlines the functional objectives of our unit, the hardware and software infrastructure utilized, and the iterative \gls{mlops} methodologies followed throughout the 12-week tenure.
+
+\section{Departmental Role and Objectives}
+The primary objective of the AI Research and Business Solutions pod is to translate unstructured domain records and raw operational data into verified, production-ready predictive systems. For the Maize Digitalization track, the unit's mandate comprised three core goals:
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Automated Document Digitization:} Converting multi-page agricultural PDF trial reports into normalized, conflict-audited relational CSV datasets.
+    \item \textbf{Leakage-Safe Predictive Modeling:} Benchmarking and tuning regression and classification models for grain yield, \gls{tlb}, and \gls{sdm} resistance under strict genotype-grouped validation.
+    \item \textbf{Deployable Decision Support:} Packaging validated models behind a versioned \gls{api} and a grounded \gls{rag} research assistant for breeders and agronomists.
+\end{enumerate}
+
+\section{Technical Infrastructure}
+Our team leveraged both institutional compute resources and a modern Python-based \gls{ml} engineering stack:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Hardware Environment:} Access to the \gls{coe}'s high-performance \textbf{Graphcore POD4 server} (1-PetaFLOP AI compute capability) alongside multi-core local workstations configured with constrained parallel worker pools (\texttt{LOKY\_MAX\_CPU\_COUNT=4}) for reproducible tree-ensemble training.
+    \item \textbf{Machine Learning \& Data Stack:} Python 3.x, \texttt{pandas}, \texttt{numpy}, \texttt{scikit-learn}, \texttt{xgboost}, \texttt{scipy}, and \texttt{joblib} for model serialization, paired with \texttt{matplotlib} for explainability and \gls{pca} visualizations.
+    \item \textbf{Backend \& AI Assistant Stack:} \texttt{FastAPI} and \texttt{Uvicorn} for RESTful serving on port \texttt{9095}, \texttt{pytest} for automated API verification, and local \gls{tfidf} vector retrieval integrated with Groq, Ollama, and OpenAI-compatible LLM endpoints.
+\end{itemize}
+
+\section{Workflow and Methodologies}
+All development followed an iterative, phase-gated \gls{mlops} lifecycle organized into 21 reproducible stages:
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Phase-Gated Execution:} Each stage (from \texttt{00\_SOURCE\_DOCUMENTS} through \texttt{21\_AI\_ASSISTANT}) is governed by idempotent Python scripts, PowerShell orchestration runners (\texttt{run\_pipeline.ps1}), and JSON state checkpoints (\texttt{pipeline\_state.json} / \texttt{phase\_state.json}).
+    \item \textbf{Strict Leakage Safeguards:} Missing-value imputation and feature scaling are encapsulated inside \texttt{scikit-learn} \texttt{Pipeline} objects fitted exclusively on training folds, preventing validation leakage.
+    \item \textbf{Continuous Verification:} Every phase emits audit logs, schema manifests, and automated verification reports before downstream integration.
+\end{itemize}

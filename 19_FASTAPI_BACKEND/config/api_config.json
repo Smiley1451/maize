@@ -1,6 +1,6 @@
 {
   "host": "127.0.0.1",
-  "port": 8000,
+  "port": 9095,
   "docs_url": "/docs",
   "redoc_url": "/redoc",
   "max_batch_rows": 500,
